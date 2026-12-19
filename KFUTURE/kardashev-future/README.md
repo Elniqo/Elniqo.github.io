@@ -1,0 +1,4 @@
+# Kardashev Future V0.1
+Open index.html in a modern browser. No installation or internet required. For more reliable local storage, run `python -m http.server 8000` in this folder and open http://localhost:8000. To deploy, upload the four website files to a GitHub repository and enable Pages from the branch root. Review before public release.
+
+Files: index.html (shell), style.css (responsive theme), curriculum.js (structured JavaScript curriculum data), app.js (routing, quizzes, progress). Curriculum is JS rather than external JSON to support direct offline opening. Add lessons by extending the lessons array. Only Variables is implemented; other subjects are explicitly planned. XP is awarded once per lesson after all answers are correct. Progress is local, not synchronized or tamper-resistant. No accounts, backend, analytics or AI API. Browser compatibility and visual accessibility require manual testing. No public deployment has been performed.
