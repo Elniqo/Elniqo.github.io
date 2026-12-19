@@ -1,0 +1,1543 @@
+[
+  {
+    "id": "observations",
+    "unit": "Questions and predictions",
+    "topic": "Observation and questions",
+    "title": "What did you actually see?",
+    "minutes": 10,
+    "goals": [
+      "Separate a recorded observation from an inference.",
+      "Turn a vague question into one someone else could investigate."
+    ],
+    "requires": "None.",
+    "intro": "You arrive at a picnic table and find a dark patch beside a tipped cup. Your friend says someone spilled juice. Which part of the story could a photograph confirm?",
+    "sections": [
+      {
+        "title": "Record first, explain second",
+        "body": "An observation is a detail you notice with your senses or measure with a tool. A dark patch is a description. Its width, 12 centimeters, is a measurement with a unit, the standard length used to express the result. Both can be useful. Recorded observations are data.\n\nAn inference is a conclusion you draw from those details and what you already know. A nearby cup makes a spill plausible. It could also be an old stain beside a cup blown over later. Recording the time, place and exact details helps another person check your reasoning.",
+        "example": "A photo shows a torn paper kite beside a tree. What belongs in the observation column?",
+        "steps": [
+          "Record a tear in the paper and the kite’s position beside the tree. Both details are visible.",
+          "Move “the branches ripped it” into the inference column. The picture gives no sequence of events.",
+          "Look for a second observation that could help, such as a matching scrap caught on a twig. Even that clue leaves room for other explanations."
+        ]
+      },
+      {
+        "title": "Ask a question with a finish line",
+        "body": "A testable question tells us what evidence would count toward an answer. Replace a judgment such as “better” with something people can record the same way. Choose what to compare, the feature to observe and a time or place. Counting and describing categories can work just as well as measuring a length.\n\nYou can also investigate by observing without changing anything. For example, you can count birds from a window at two times of day. A pattern in those counts gives you a new question about why it occurs.",
+        "example": "How could you investigate whether one picnic area is busier than another?",
+        "steps": [
+          "Choose a clear meaning for “busy,” such as the number of occupied tables. Agree that a table counts if anyone is seated at it.",
+          "Compare the north and south areas at the same time on the same day.",
+          "Ask “How many tables are occupied in each area at noon on Friday?” This measures use at one moment. Other days may differ."
+        ]
+      }
+    ],
+    "apply": "Pick an object nearby. Record three details, including one count. Write two explanations for one detail and a question that would help distinguish them. Try giving another person only the observations and compare their explanations with yours.",
+    "mistake": "A confident explanation can sound like a fact. Ask which part you could read from a photo or instrument and which part depends on a story about how it happened.",
+    "practice": [
+      {
+        "q": "A desk has a round mark. Which statement adds an inference?",
+        "answer": 1,
+        "why": "Color and width describe the mark. Identifying a mug as its cause adds an event we did not see.",
+        "options": [
+          "The mark is brown.",
+          "A mug left the mark.",
+          "The mark measures 8 centimeters across."
+        ],
+        "hint": "Underline any words about the cause."
+      },
+      {
+        "q": "Which question gives two observers the clearest counting rule?",
+        "answer": 2,
+        "why": "The count, state and time are specified. Pleasant and nice depend on personal judgment.",
+        "options": [
+          "Is our room pleasant?",
+          "Which window is nicer?",
+          "How many windows are open at noon?"
+        ],
+        "hint": "Look for a shared time and a visible feature."
+      },
+      {
+        "q": "What is the name for a conclusion drawn from observed clues?",
+        "answer": [
+          "inference",
+          "an inference"
+        ],
+        "why": "An inference interprets recorded details. An observation supplies a detail.",
+        "hint": "It begins with i."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which entry records an observation?",
+        "answer": 0,
+        "why": "The display can be read directly. Both explanations require more evidence.",
+        "options": [
+          "At noon the clock displayed 11:58.",
+          "Someone forgot to set the clock.",
+          "An old battery slowed the clock."
+        ]
+      },
+      {
+        "q": "A note says “The track is 12 long.” What is missing from this length measurement?",
+        "answer": 2,
+        "why": "Twelve steps and twelve meters could describe very different lengths. The unit gives meaning to the number.",
+        "options": [
+          "A possible cause",
+          "An opinion",
+          "A unit such as meters"
+        ]
+      },
+      {
+        "q": "You want to compare noise in two rooms without a sound meter. Which question could you answer by counting?",
+        "answer": 1,
+        "why": "A door slam can be counted over the same interval. This captures one source of noise and leaves others unmeasured.",
+        "options": [
+          "Which room feels calmer?",
+          "How many times does a door slam in each room in ten minutes?",
+          "Is quiet always good?"
+        ]
+      },
+      {
+        "q": "You counted six bicycles outside on Monday and three on Tuesday. Which claim fits the notes?",
+        "answer": 0,
+        "why": "The two counts support a comparison of these visits. They give no cause or pattern across other weeks.",
+        "options": [
+          "Fewer bicycles were there at the Tuesday count.",
+          "Rain caused the difference.",
+          "Tuesday is always quieter."
+        ]
+      },
+      {
+        "q": "A window is foggy inside. Which extra detail could a second person check directly?",
+        "answer": 1,
+        "why": "The covered area is visible. The other claims infer events that might have produced the fog.",
+        "options": [
+          "A kettle made the fog.",
+          "The fog covers the bottom half of the glass.",
+          "Someone forgot to open a door."
+        ]
+      }
+    ],
+    "summary": "Record the clues, label your explanation and ask a question with an observable outcome.",
+    "review": "Tomorrow, rewrite “the yard looks healthier” as two observations you could record on several days.",
+    "refs": [
+      [
+        "University of Waikato · Observation and science",
+        "https://www.sciencelearn.org.nz/resources/605-observation-and-science"
+      ],
+      [
+        "Science Buddies · Define your project question",
+        "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-project-question"
+      ]
+    ],
+    "stage": 1,
+    "subject": "Scientific Thinking",
+    "course": "From questions to evidence",
+    "difficulty": "Beginner",
+    "prereqs": []
+  },
+  {
+    "id": "predictions",
+    "unit": "Questions and predictions",
+    "topic": "Hypotheses and predictions",
+    "title": "What would change your mind?",
+    "minutes": 11,
+    "goals": [
+      "Propose a testable explanation.",
+      "Predict a specific result and name a result that would challenge it."
+    ],
+    "requires": "Know how an observation differs from an inference.",
+    "intro": "A toy car rolls much farther down one hallway than another. Is the floor responsible, or did someone give the car a stronger push? Use the disagreement to plan a test.",
+    "sections": [
+      {
+        "title": "Give an explanation a chance to fail",
+        "body": "A hypothesis is a possible answer to a question that evidence can test. Start with what happened. Suggest a reason that would explain it. Then ask whether you could imagine a result that would make that reason less convincing. If every possible result fits, your test cannot tell you much.\n\nOne observation can fit several hypotheses. Listing alternatives is useful because it can reveal which detail you must keep the same to compare them.",
+        "example": "A car stops sooner on a rug than on tile. What are two possible explanations?",
+        "steps": [
+          "The rug might slow this car more than the tile. That explanation concerns the surface.",
+          "The car might have started more slowly on the rug. That explanation concerns the launch.",
+          "Use the same car and release it from the same mark on a short ramp for both surfaces. This makes the launch more consistent."
+        ]
+      },
+      {
+        "title": "Write down a prediction before testing",
+        "body": "A prediction is the particular outcome you expect if a hypothesis holds under chosen conditions. Include the comparison and the direction of change, such as longer, shorter or unchanged. Decide in advance what result would count against it. This keeps an unexpected outcome from turning into an easy story after the fact.\n\nA result that fits a prediction supports the explanation to some degree. Other explanations may also fit. A result that disagrees is a reason to check the setup, test again and revise your idea if needed.",
+        "example": "If the rug slows this car more, what should we see after matched launches?",
+        "steps": [
+          "Measure from the end of the ramp to the front of the stopped car on each run.",
+          "Predict shorter distances on the rug across repeated runs with the same car.",
+          "Consistently longer distances on the rug would challenge the prediction. Check for a sloping floor or a moved ramp before drawing a conclusion."
+        ]
+      }
+    ],
+    "apply": "Imagine a library where a queue grows after school. Write one hypothesis about arrivals and one about the speed of service. For each, predict what a five-minute count would show compared with lunchtime. Keep these hypothetical results separate from observations.",
+    "mistake": "“If I test it, I will get a result” fits every outcome. Specify which outcome would make your explanation more plausible and which would surprise you.",
+    "practice": [
+      {
+        "q": "A paper model leans. Which statement suggests a testable reason?",
+        "answer": 2,
+        "why": "An uneven base could explain the lean. You could level it and check again. The other choices record a detail or ask a question.",
+        "options": [
+          "The model leans left.",
+          "Why is it crooked?",
+          "Its uneven base makes it lean."
+        ],
+        "hint": "Find a proposed cause you could change."
+      },
+      {
+        "q": "You suspect a bright window makes a screen hard to read. Which prediction follows?",
+        "answer": 0,
+        "why": "This predicts a measured change after reducing the light. The other statements give no expected outcome.",
+        "options": [
+          "With the shade closed I will read more lines correctly in one minute.",
+          "Screens are interesting.",
+          "The window is near a desk."
+        ],
+        "hint": "Imagine making the room less bright."
+      },
+      {
+        "q": "A claim says every sheet from a pack is white. What finding would challenge it?",
+        "answer": 1,
+        "why": "A single exception challenges “every.” The different pack falls outside the stated claim.",
+        "options": [
+          "Two white sheets",
+          "One blue sheet from that pack",
+          "A blue sheet from another pack"
+        ],
+        "hint": "Check exactly which sheets the claim covers."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What do scientists call a tentative, testable explanation?",
+        "answer": [
+          "hypothesis",
+          "a hypothesis"
+        ],
+        "why": "A hypothesis proposes a reason that evidence could support or challenge. A prediction states what you expect to observe."
+      },
+      {
+        "q": "Which statement is a prediction for a future comparison?",
+        "answer": 2,
+        "why": "The statement specifies a change and an expected direction. A past observation and a question play different roles.",
+        "options": [
+          "The lamp was on yesterday.",
+          "Why is the shadow wide?",
+          "Moving the card closer to the lamp will widen its shadow on the wall."
+        ]
+      },
+      {
+        "q": "Several tests match a prediction. What conclusion is warranted?",
+        "answer": 0,
+        "why": "Other causes may predict the same outcome. Support is limited to the evidence collected.",
+        "options": [
+          "The evidence supports the idea under the tested conditions.",
+          "Every other explanation is impossible.",
+          "The result must hold everywhere."
+        ]
+      },
+      {
+        "q": "You expected a folded sheet to carry more coins. In several trials it carries fewer. What is a useful next step?",
+        "answer": 1,
+        "why": "Keep the original prediction and all observations. Checking the setup helps separate an unexpected effect from a problem with the comparison.",
+        "options": [
+          "Hide the unexpected trials.",
+          "Check the support spacing and reconsider the explanation.",
+          "Change your written prediction to match."
+        ]
+      },
+      {
+        "q": "You expect a toy car to roll farther from a higher ramp. Which finding would most challenge that prediction?",
+        "answer": 0,
+        "why": "A consistent result in the opposite direction is strong reason to reconsider. The changed setup with no distances gives little evidence either way.",
+        "options": [
+          "On every matched trial it rolls a shorter distance from the higher ramp.",
+          "It rolls farther from the higher ramp in most trials.",
+          "Someone changes both the ramp and car and records no distances."
+        ]
+      }
+    ],
+    "summary": "A hypothesis proposes a testable reason. A prediction says what to look for under specific conditions. Results can change how strongly you believe the explanation.",
+    "review": "Make a two-column note for a familiar event. Put an explanation on the left and one expected and one surprising result on the right.",
+    "refs": [
+      [
+        "Science Buddies · Writing a hypothesis",
+        "https://www.sciencebuddies.org/science-fair-projects/science-fair/writing-a-hypothesis"
+      ],
+      [
+        "Science Buddies · Steps of the scientific method",
+        "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method"
+      ]
+    ],
+    "stage": 1,
+    "subject": "Scientific Thinking",
+    "course": "From questions to evidence",
+    "difficulty": "Beginner",
+    "prereqs": [
+      "observations"
+    ]
+  },
+  {
+    "id": "fair-tests",
+    "unit": "Designing and reading experiments",
+    "topic": "Variables and experimental reasoning",
+    "title": "Build a fair paper bridge test",
+    "minutes": 14,
+    "goals": [
+      "Identify the factor changed, the outcome and the controls.",
+      "Repair a comparison that mixes two changes."
+    ],
+    "requires": "Know what a testable prediction is and how to count objects.",
+    "intro": "Two teams claim their paper bridge design holds more weight. One used thicker paper and a shorter gap between supports. Which change helped? Their first test cannot tell us.",
+    "sections": [
+      {
+        "title": "Give each variable a job",
+        "body": "A variable is a feature that can take different values. In a simple experiment you deliberately change one feature, the independent variable. You measure an outcome, the dependent variable, to learn whether it responds. Other features that could affect that outcome are controlled variables. Keep these as similar as practical.\n\nChoose a baseline, the condition used for comparison. A flat sheet gives a helpful starting point when investigating a fold. Decide on the test’s stopping rule before collecting data so both designs get the same treatment.",
+        "example": "Does one lengthwise fold let a sheet across a gap hold more identical counters?",
+        "steps": [
+          "Change only the fold. Compare a flat sheet with a sheet of the same size and material folded once lengthwise.",
+          "Count the most counters held for three seconds before the bridge touches the table. This count is the dependent variable.",
+          "Keep the gap, support height, counter type, placement at the center and waiting time the same. These controls make the comparison easier to interpret."
+        ]
+      },
+      {
+        "title": "Repair the test and repeat it",
+        "body": "When two possible causes always change together, you cannot separate their effects by comparing those two results. This is called confounding. You can redesign the comparison to hold one cause steady, then investigate the other separately.\n\nOne run of a test is a trial. Repeat each condition to see how consistent the outcomes are. A fresh sheet helps when a test permanently bends the paper. Alternating which design goes first helps reduce the chance that one design always benefits from extra practice.",
+        "example": "Team A tests flat paper over a 10-centimeter gap. Team B tests folded paper over a 6-centimeter gap. How would you isolate the fold?",
+        "steps": [
+          "Mark one gap width for both designs and check it before every trial.",
+          "Use fresh matching sheets and test both designs several times. Record each result including zero.",
+          "To study gap width later, keep the fold the same and compare widths. That asks a separate question."
+        ]
+      }
+    ],
+    "apply": "On a clear tabletop, set two low, stable books a short distance apart. Try the flat and folded designs with equal-size light paper squares or flat cardboard pieces. Use three fresh sheets per design if available. Record all counts. If neither bridge touches the table before you run out of pieces, report “held at least this many” and leave the winner undecided.",
+    "mistake": "Repeating an unfair test more times preserves the original problem. First separate the changes, then look for consistency.",
+    "practice": [
+      {
+        "q": "When you change only the width of the gap, which variable is independent?",
+        "answer": 0,
+        "why": "Gap width is the chosen change. The counter count is the response. Paper type stays fixed.",
+        "options": [
+          "Gap width",
+          "Number held",
+          "Paper type kept the same"
+        ],
+        "hint": "Look for the deliberate change."
+      },
+      {
+        "q": "One team adds pieces at the edge and the other at the center. Why is this a problem?",
+        "answer": 1,
+        "why": "Placement changed along with the design, leaving a second possible cause. Use the same position for both.",
+        "options": [
+          "Both teams used paper.",
+          "One placement could affect how soon the paper bends.",
+          "Counting requires a clock."
+        ],
+        "hint": "List everything that differed between teams."
+      },
+      {
+        "q": "A test uses 4 fresh sheets for each of 2 designs. How many sheets are needed?",
+        "answer": 8,
+        "why": "Each trial uses one sheet. Four sheets for the first design plus four for the second gives eight.",
+        "hint": "Count both groups of four."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "You compare how far the same toy car travels on two surfaces. Which is the dependent variable?",
+        "answer": 2,
+        "why": "Travel distance is measured as the response. Surface type is changed and the car model is held steady.",
+        "options": [
+          "Surface type",
+          "Car model",
+          "Distance traveled"
+        ]
+      },
+      {
+        "q": "In a comparison of two paper sizes, both are dropped from the same height. What role does height play?",
+        "answer": 0,
+        "why": "Height is deliberately held steady so the size comparison is clearer.",
+        "options": [
+          "Controlled variable",
+          "Independent variable",
+          "Measured outcome"
+        ]
+      },
+      {
+        "q": "A new design was tested once and held more pieces. What would help check consistency?",
+        "answer": 1,
+        "why": "Repeating both designs reveals variation. Selecting only unusually large outcomes produces a misleading comparison.",
+        "options": [
+          "Announce it always wins.",
+          "Repeat both designs under the same conditions and record every count.",
+          "Repeat only the winning design until a bigger result appears."
+        ]
+      },
+      {
+        "q": "Two paper boats use different shapes and different paper thicknesses. How can you better test shape alone?",
+        "answer": 2,
+        "why": "Matching thickness removes one competing explanation. Renaming a design does nothing to separate the changes.",
+        "options": [
+          "Use different loads too.",
+          "Call the larger one the baseline.",
+          "Use the same thickness for both shapes."
+        ]
+      },
+      {
+        "q": "A bridge held every piece you had, all 15 of them. What can you report about the maximum it can hold?",
+        "answer": 1,
+        "why": "You observed success with 15. Without reaching failure, you have a lower bound on the maximum and no exact limit.",
+        "options": [
+          "Exactly 15",
+          "At least 15",
+          "At most 14"
+        ]
+      }
+    ],
+    "summary": "For a simple fair test, choose one change, define an outcome and keep other likely causes steady. Repeat each condition.",
+    "review": "Sketch a test with three labels from memory. Mark what changes, what you measure and what stays the same.",
+    "refs": [
+      [
+        "Science Buddies · What are variables?",
+        "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables"
+      ],
+      [
+        "Science Buddies · Steps of the scientific method",
+        "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method"
+      ]
+    ],
+    "stage": 1,
+    "subject": "Scientific Thinking",
+    "course": "From questions to evidence",
+    "difficulty": "Beginner",
+    "prereqs": [
+      "predictions"
+    ]
+  },
+  {
+    "id": "reading-data",
+    "unit": "Designing and reading experiments",
+    "topic": "Evidence and data interpretation",
+    "title": "When an average hides a difference",
+    "minutes": 13,
+    "goals": [
+      "Calculate a mean and a range from repeated measurements.",
+      "Use both summaries to explain what a test supports."
+    ],
+    "requires": "Addition, subtraction and division of small whole numbers. A trial means one run of a test.",
+    "intro": "Two paper bridges each held eight pieces on average. One held only five pieces on two of its three attempts. Which would you trust to carry six? The individual counts tell a story the average leaves out.",
+    "sections": [
+      {
+        "title": "Read the labels before the numbers",
+        "body": "Data are recorded observations. They become evidence for a claim when you explain how they bear on it. Check the labels first. What was counted or measured, in what units, and under what conditions? On a graph, each axis is a reference line with a scale or categories. A bar chart might put designs along the bottom and pieces held on the vertical axis.\n\nThe arithmetic mean is the total divided by the number of observations. Think of it as sharing the total equally across all trials. This gives a useful center even when no trial produced exactly that result.",
+        "example": "In an invented test, design A held 7, 8 and 9 pieces. Design B held 5, 5 and 14. What would bars for their means show?",
+        "steps": [
+          "Label both groups in pieces held. Each design has three trials.",
+          "For A, add 7 + 8 + 9 = 24 and divide by 3 to get 8. For B, add 5 + 5 + 14 = 24 and divide by 3 to get 8.",
+          "Both bars would reach 8. Keep the trial counts beside the chart so a reader can see their differences."
+        ]
+      },
+      {
+        "title": "Check how far the results spread",
+        "body": "The range measures the distance from the smallest value to the largest. Subtract the smallest from the largest. It has the same units as the measurements. A single unusual reading can change it sharply. The range alone leaves out every value between the ends.\n\nState the claim, point to relevant numbers and explain why they matter. Include a limit such as the number of trials. An unusual value deserves investigation. Document a reason if a measurement was recorded incorrectly, and preserve the original record.",
+        "example": "Which design was more consistent across the three trials, and which met the six-piece target more often?",
+        "steps": [
+          "A spans 9 − 7 = 2 pieces. B spans 14 − 5 = 9. The smaller range shows that A’s observed counts clustered more closely.",
+          "A carried at least six pieces in all three trials. B reached six in only one trial. The 14 pulled its mean upward.",
+          "These results favor A for this target in this test. Three trials per design leave considerable uncertainty about future performance."
+        ]
+      }
+    ],
+    "apply": "Invent two sets of three whole-number test scores with the same mean and different ranges. Start with 6, 6, 6. Move two points from the first score to the last. Sketch the individual scores and explain what a chart of means alone would miss.",
+    "mistake": "A mean of eight does not promise that each attempt reaches eight. Check the actual attempts against the target.",
+    "practice": [
+      {
+        "q": "A model holds 3, 5 and 7 pieces. What is the mean?",
+        "answer": 5,
+        "why": "Add all three results to get 15. Dividing by the three trials gives 5 pieces.",
+        "hint": "Share the total equally among three trials."
+      },
+      {
+        "q": "A second model holds 12, 7 and 11 pieces. What is the range?",
+        "answer": 5,
+        "why": "The largest count is 12 and the smallest is 7. Subtract to get 5 pieces. The first and last entries need not be the extremes.",
+        "hint": "Find both extremes before subtracting."
+      },
+      {
+        "q": "Two groups both average 10. Which extra information lets you count attempts below 9?",
+        "answer": 2,
+        "why": "Check each individual result against 9. The label and color cannot reveal which values fell below that target.",
+        "options": [
+          "The color of each bar",
+          "The name of the designer",
+          "Every individual result"
+        ],
+        "hint": "The question asks about individual attempts."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A clock records 6, 9 and 12 seconds. What is the mean in seconds?",
+        "answer": 9,
+        "why": "The total is 27 seconds across 3 trials. Dividing 27 by 3 gives 9."
+      },
+      {
+        "q": "In centimeters, what is the range of 21, 18, 24 and 17?",
+        "answer": 7,
+        "why": "Subtract the minimum, 17, from the maximum, 24. The result is 7 centimeters."
+      },
+      {
+        "q": "Group X records 4, 5, 6. Group Y records 2, 5, 8. What do these results support?",
+        "answer": 1,
+        "why": "Both totals are 15 across three trials. X has range 2 and Y has range 6.",
+        "options": [
+          "X has a larger mean.",
+          "Both average 5 and X has a smaller range.",
+          "Y has more trials."
+        ]
+      },
+      {
+        "q": "A graph shows a tall bar marked 30 with no vertical axis label or caption. What do you need before interpreting it?",
+        "answer": 0,
+        "why": "Thirty might count trials or represent a time or length. The quantity and unit determine what it means.",
+        "options": [
+          "What the bar measures and its units",
+          "A brighter color",
+          "The author’s favorite design"
+        ]
+      },
+      {
+        "q": "A bridge holds 4, 8, 10, 10 and 13 pieces across five trials. In how many trials did it hold at least 10?",
+        "answer": 3,
+        "why": "Both counts of 10 meet the target and 13 exceeds it. Count those three trials, including the ones exactly at the target."
+      }
+    ],
+    "summary": "The mean describes an equal share. The range describes the gap between extremes. Compare both with the individual results before making a claim.",
+    "review": "Explain how one large value can make an inconsistent design look strong on a chart of averages. Use numbers of your own.",
+    "refs": [
+      [
+        "Science Buddies · Data analysis and graphs",
+        "https://www.sciencebuddies.org/science-fair-projects/science-fair/data-analysis-graphs"
+      ],
+      [
+        "Australian Bureau of Statistics · Measures of spread",
+        "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/measures-spread"
+      ]
+    ],
+    "stage": 1,
+    "subject": "Scientific Thinking",
+    "course": "From questions to evidence",
+    "difficulty": "Beginner",
+    "prereqs": [
+      "fair-tests"
+    ]
+  },
+  {
+    "id": "causes",
+    "unit": "Judging claims",
+    "topic": "Correlation, causation and scientific uncertainty",
+    "title": "Do umbrellas cause wet streets?",
+    "minutes": 12,
+    "goals": [
+      "Explain why a pattern alone leaves the cause open.",
+      "Identify uncertainty from small samples, changing readings or a biased tool."
+    ],
+    "requires": "Understand a fair test and how to compare repeated measurements.",
+    "intro": "On days with more umbrellas, a street photographer records more puddles. Would closing everyone’s umbrella dry the pavement? The answer depends on what produced both observations.",
+    "sections": [
+      {
+        "title": "Look for a third factor",
+        "body": "A correlation is a pattern in how two quantities vary together. They might rise together, or one might tend to fall as the other rises. Causation means that changing one factor actually affects the other. The same pattern can fit several stories. One factor could affect the other, the direction could be reversed, a third factor could influence both, or a pattern could arise by chance.\n\nA fair experiment can sometimes help separate these stories. When changing a factor is impractical or unsafe, compare similar situations and collect more evidence before choosing an explanation.",
+        "example": "In a fictional town, neighborhoods with more libraries also have more bus stops. Should planners conclude that opening a library creates bus stops?",
+        "steps": [
+          "The counts describe a pattern. They give no information about which came first.",
+          "A neighborhood with more people might support both more libraries and more bus stops. Population is a possible shared influence.",
+          "Compare similarly populated neighborhoods and examine what changed before and after openings. Other differences can still matter."
+        ]
+      },
+      {
+        "title": "Name the uncertainty",
+        "body": "Uncertainty describes a limit on how precisely or confidently we can answer. A sample is the group of observations you studied. A few rainy mornings tell you little about an entire year. More observations across different seasons can help.\n\nRepeated readings may vary because of small changes in conditions. A systematic error pushes measurements in a consistent direction. Repeating a reading on a misaligned ruler can give nearly identical answers that are all too large. Check against a known reference to investigate that kind of error.",
+        "example": "A marked 10-centimeter strip reads 11 centimeters on each of five attempts. How should you respond?",
+        "steps": [
+          "The repeated readings agree closely. They are precise, meaning they cluster together.",
+          "They differ from the known length by 1 centimeter each time. The readings have poor accuracy, meaning poor agreement with the reference.",
+          "Check the starting mark and compare another ruler. Averaging five elevens still gives 11."
+        ]
+      }
+    ],
+    "apply": "Use an imaginary set of school days. On sunny days more people use the playground and more water bottles are filled. Draw two possible cause diagrams in words. For each one, propose an observation that could help tell the stories apart.",
+    "mistake": "A bigger sample from a single unusual day may still miss seasonal differences. Think about which situations your question covers and whether you sampled them.",
+    "practice": [
+      {
+        "q": "Which shared factor could explain both umbrella counts and puddle counts?",
+        "answer": 0,
+        "why": "Rain can wet streets and prompt people to use umbrellas. It offers a mechanism for both observations.",
+        "options": [
+          "Rainfall",
+          "The label on the camera",
+          "The photographer’s initials"
+        ],
+        "hint": "Imagine what happens before people open umbrellas."
+      },
+      {
+        "q": "A scale reads 2 grams too high every time. Which action addresses this particular problem?",
+        "answer": 1,
+        "why": "The same offset survives averaging. A zero check and known reference can reveal it.",
+        "options": [
+          "Take ten more readings and stop.",
+          "Check the zero and compare with a known mass.",
+          "Choose the neatest reading."
+        ],
+        "hint": "Look for an action that checks the measuring tool."
+      },
+      {
+        "q": "Which sample better describes the park throughout a typical week?",
+        "answer": 2,
+        "why": "Including different days and times covers more of the week. Either single visit may capture an unusual moment.",
+        "options": [
+          "One busy Saturday afternoon",
+          "Friday at noon only",
+          "Several times on weekdays and weekends"
+        ],
+        "hint": "Think about which parts of a week the observations cover."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A town records more cold drink sales and more swimmers on hotter days. What can the counts establish by themselves?",
+        "answer": 1,
+        "why": "The record supports a pattern. Temperature could influence both counts and the causal direction remains open.",
+        "options": [
+          "Buying a drink makes people swim.",
+          "The two counts vary together in the records.",
+          "Swimming always produces thirst."
+        ]
+      },
+      {
+        "q": "Which finding suggests a systematic measurement problem?",
+        "answer": 0,
+        "why": "A repeated offset against a reference points to a consistent error. Fluctuations in both directions suggest another kind of variation.",
+        "options": [
+          "A timer reads 2 seconds long on every check against a reliable reference.",
+          "A breeze changes direction several times.",
+          "One reading is slightly higher and another slightly lower."
+        ]
+      },
+      {
+        "q": "You count four buses in ten minutes at one stop. What claim fits the sample?",
+        "answer": 2,
+        "why": "The observation covers one location and interval. Ranking routes or stops requires additional observations.",
+        "options": [
+          "Every route is equally busy.",
+          "This is the busiest stop in town.",
+          "Four buses arrived here during this interval."
+        ]
+      },
+      {
+        "q": "Readings tightly grouped far from a known value show which combination?",
+        "answer": 1,
+        "why": "The readings agree with one another, so precision is high. Their distance from the known value indicates low accuracy.",
+        "options": [
+          "Low precision and high accuracy",
+          "High precision and low accuracy",
+          "High precision and high accuracy"
+        ]
+      },
+      {
+        "q": "You want to compare morning and afternoon foot traffic at the same library. Which plan reduces the chance that different days explain the result?",
+        "answer": 2,
+        "why": "Comparing within each day keeps a difference between weekdays and weekends from being mistaken for a time-of-day effect. Several days provide a broader sample.",
+        "options": [
+          "Compare Monday morning with Saturday afternoon.",
+          "Count more people only on Saturday.",
+          "Use equal morning and afternoon intervals on each of several days."
+        ]
+      }
+    ],
+    "summary": "Correlation describes a pattern. Causal explanations need evidence that separates alternatives. State where your measurements and sample leave uncertainty.",
+    "review": "Explain the umbrella example to someone. Then name one measurement problem that repeating the test cannot fix on its own.",
+    "refs": [
+      [
+        "Australian Bureau of Statistics · Correlation and causation",
+        "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/correlation-and-causation"
+      ],
+      [
+        "Rose-Hulman Institute of Technology · Measurement and error",
+        "https://www.rose-hulman.edu/Class/phao/PH/JOW/Ph113%20Labs/Physics_lab_manual/chapter_2/sect2-1/sect2-1.html"
+      ]
+    ],
+    "stage": 1,
+    "subject": "Scientific Thinking",
+    "course": "From questions to evidence",
+    "difficulty": "Beginner",
+    "prereqs": [
+      "reading-data"
+    ]
+  },
+  {
+    "id": "networks",
+    "unit": "How devices connect",
+    "topic": "Computers and networks",
+    "title": "Connected to Wi-Fi, still offline",
+    "minutes": 11,
+    "goals": [
+      "Distinguish hardware, software and data.",
+      "Trace a local task and an internet task to see which connections each needs."
+    ],
+    "requires": "None.",
+    "intro": "A tablet still prints to a nearby printer during an internet outage. A classmate says the outage must be over. Can the printer settle the question?",
+    "sections": [
+      {
+        "title": "What does a computer do?",
+        "body": "A computer is a device that follows instructions to work with information. A phone, a laptop and many library kiosks all do this. Hardware means the physical parts, such as a screen, processor or storage chip. The processor is the part that carries out instructions. Software is the set of instructions that tells those parts what to do. An app is software designed for a task.\n\nData are the information those instructions work on. A drawing, a recorded sound and the words in a note can all be data. A local file is stored on your own device. If the app and all the needed data are available there, some tasks can work with no network.",
+        "example": "You tap a key in a note-taking app and save the word “orbit” on the tablet. Which parts play each role?",
+        "steps": [
+          "The touch screen detects input. The screen and processor are hardware.",
+          "The note-taking app tells the computer how to turn taps into displayed letters and save them. Those instructions are software.",
+          "The saved letters form the data. Editing this local note can work offline if the app supports it."
+        ]
+      },
+      {
+        "title": "Follow the connection",
+        "body": "A network is a group of devices linked so they can exchange data. A local network can connect nearby devices with cables or with Wi-Fi, a wireless link using radio signals. A Wi-Fi access point gives nearby devices a way onto that network. A router moves data between networks. Home equipment often combines those jobs in one box.\n\nThe internet connects many networks around the world. An internet service provider, often shortened to ISP, connects a home or school network to other networks. Your device can still reach the local access point when the provider’s connection is down.",
+        "example": "A tablet can reach a local printer but cannot open a new page from a distant site. Where might the break be?",
+        "steps": [
+          "Trace the print job. If the printer accepts a direct local connection, the job can stay inside the local network.",
+          "Trace the new page. The request must also reach other networks and the computer serving the site.",
+          "The local success leaves the outside route untested. A problem with the provider or the site itself could explain the failure. More evidence is needed."
+        ]
+      }
+    ],
+    "apply": "Sketch a phone, an access point and router, a local printer and a distant website. Trace a direct local print job in one color and a fresh website request in another. Draw a break beyond the router and predict which path still works.",
+    "mistake": "Wi-Fi bars describe the wireless link to nearby equipment. They cannot confirm that a distant service is available.",
+    "practice": [
+      {
+        "q": "Which part of a drawing task is software?",
+        "answer": 1,
+        "why": "The app supplies instructions. The stylus is physical hardware and the sketch is the data.",
+        "options": [
+          "The stylus",
+          "The drawing app",
+          "The saved sketch"
+        ],
+        "hint": "Find the part giving instructions."
+      },
+      {
+        "q": "Which job can stay entirely on one device?",
+        "answer": 0,
+        "why": "The audio and player are already present. The other tasks require receiving new data from elsewhere.",
+        "options": [
+          "Playing a saved audio file in an offline player",
+          "Receiving a new message from another country",
+          "Fetching a new map from a remote site"
+        ],
+        "hint": "Check where all the needed data are stored."
+      },
+      {
+        "q": "What is the device that forwards data between networks called?",
+        "answer": [
+          "router",
+          "a router"
+        ],
+        "why": "A router connects networks. A wireless access point provides nearby devices a wireless connection. A single box can do both jobs.",
+        "hint": "Its name comes from the word route."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is a physical keyboard an example of?",
+        "answer": 2,
+        "why": "A keyboard is a physical device. The typed characters can become data and a program can interpret them.",
+        "options": [
+          "Data",
+          "Software",
+          "Hardware"
+        ]
+      },
+      {
+        "q": "A tablet shows a strong Wi-Fi signal. What does this establish?",
+        "answer": 0,
+        "why": "Wi-Fi describes a nearby link. Reaching distant services depends on additional connections.",
+        "options": [
+          "The local wireless signal is strong.",
+          "Every internet service is working.",
+          "The provider is reaching every network."
+        ]
+      },
+      {
+        "q": "Which best describes the internet?",
+        "answer": 1,
+        "why": "The internet connects many networks. Websites and search tools are services that can use those connections.",
+        "options": [
+          "A single large website",
+          "A worldwide connection of networks",
+          "One app that searches pages"
+        ]
+      },
+      {
+        "q": "A home has a working local network. Which organization normally provides its connection to the wider internet?",
+        "answer": 2,
+        "why": "The provider connects the home network to other networks. The printer and keyboard can function without that service.",
+        "options": [
+          "A keyboard manufacturer",
+          "A local print shop",
+          "An internet service provider"
+        ]
+      },
+      {
+        "q": "A direct local print job succeeds while a remote site fails. Which part of the path remains untested by the print job?",
+        "answer": 0,
+        "why": "A local print job can travel entirely inside one network. Reaching an outside service requires a further connection.",
+        "options": [
+          "The connection from the local network to the internet",
+          "The printer’s ability to receive this job",
+          "The tablet’s ability to send this job"
+        ]
+      }
+    ],
+    "summary": "Hardware runs software that works on data. Devices can communicate locally even while a link to the wider internet is unavailable.",
+    "review": "List a task using one device, a task using the local network and a task requiring the wider internet. Explain each path.",
+    "refs": [
+      [
+        "LearnFree · Computer basics",
+        "https://www.learnfree.org/series/computer-basics"
+      ],
+      [
+        "MDN · How does the internet work?",
+        "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work"
+      ]
+    ],
+    "stage": 1,
+    "subject": "Internet Basics",
+    "course": "From devices to digital citizenship",
+    "difficulty": "Beginner",
+    "prereqs": []
+  },
+  {
+    "id": "packets",
+    "unit": "How devices connect",
+    "topic": "Internet infrastructure and data packets",
+    "title": "How a photo crosses networks",
+    "minutes": 13,
+    "goals": [
+      "Explain what the header and payload of a packet carry.",
+      "Compare the jobs of routing and putting a transfer back in order."
+    ],
+    "requires": "Understand data, local networks, routers and an internet service provider.",
+    "intro": "A picture can cross a wireless link, travel through glass fiber and finish on a cable. How can those different links carry parts of the same picture?",
+    "sections": [
+      {
+        "title": "Small pieces can share a link",
+        "body": "Internet infrastructure is the equipment and links used to move information. Signals can travel as radio waves through air, electrical changes on copper wire or pulses of light through optical fiber, a thin strand that guides light. Each link can use a different physical method while the connected devices follow common communication rules, called protocols.\n\nA packet is a formatted unit of data sent over a network. In an Internet Protocol (IP) packet, the header carries delivery information including source and destination IP addresses. These addresses identify where data come from and where they are headed on the network. The payload is what that packet carries, which may include part of your picture along with additional delivery instructions. Breaking large transfers into pieces lets multiple transfers take turns on a link.",
+        "example": "Suppose one link can send one packet at a time. A photo needs four packets. A short message needs one. Could the message arrive before the whole photo?",
+        "steps": [
+          "Picture four small photo packets waiting to use the link.",
+          "After sending the first photo packet, the link could carry the message packet next.",
+          "The remaining photo packets can follow. This is one possible order. Sharing does not guarantee a particular waiting time."
+        ]
+      },
+      {
+        "title": "Delivery and order are different jobs",
+        "body": "A router reads the destination address and uses a list of routes to choose the next connection. That next step is called a hop. Packets can travel along different routes, arrive out of order or go missing. IP alone gives no promise that every packet will arrive.\n\nOne widely used protocol, Transmission Control Protocol (TCP), adds a way for the two ends to keep track of positions in a stream of data. The receiver reports what it has received. The sender can resend missing data, and the receiver supplies the ordered stream to the application. Other protocols can use different rules.",
+        "example": "Model a TCP transfer with three cards in positions 1, 2 and 3. Cards 3 and 1 arrive first. What is missing?",
+        "steps": [
+          "Set the cards in order and leave a gap between 1 and 3. Card 2 is missing so far.",
+          "The sender may need to send the missing part again if it does not arrive.",
+          "Once all three are present, read 1, 2, 3. Real TCP tracks positions in a stream of data. The numbered cards simplify that process."
+        ]
+      }
+    ],
+    "apply": "Write a short sentence on four numbered slips. Shuffle them and hide one. Ask a partner to identify the missing position, request the missing slip and read the result. Explain what the slips model and where the analogy stops.",
+    "mistake": "The routers along a path do not each rebuild the whole photo. They forward packets. In a TCP transfer, the end devices handle ordering and recovery.",
+    "practice": [
+      {
+        "q": "Which part of an IP packet holds the destination IP address?",
+        "answer": 0,
+        "why": "The header carries routing information. The title belongs to the content, and the screen displays it.",
+        "options": [
+          "The header",
+          "The photo’s title",
+          "The screen"
+        ],
+        "hint": "Look for delivery information."
+      },
+      {
+        "q": "A file uses 6 equal pieces. Only positions 1, 2, 4, 5 and 6 arrive. What position is missing?",
+        "answer": 3,
+        "why": "Counting in order reveals a gap after 2 and before 4. The missing position is 3.",
+        "hint": "Line the positions up in sequence."
+      },
+      {
+        "q": "Why can a short message fit into a longer transfer on a shared link?",
+        "answer": 1,
+        "why": "Small units allow turns on a shared link. They still take time and different transfers can use the same infrastructure.",
+        "options": [
+          "Every packet travels instantly.",
+          "The link can send packets from different transfers in turn.",
+          "Photos must use a separate internet."
+        ],
+        "hint": "Think of the message as one small unit waiting for a turn."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is a protocol in networking?",
+        "answer": 2,
+        "why": "Rules let devices interpret one another’s data even when the links use different materials.",
+        "options": [
+          "The name of a photograph",
+          "A material inside a cable",
+          "A set of rules for communication"
+        ]
+      },
+      {
+        "q": "Which task does a router perform for a packet?",
+        "answer": 0,
+        "why": "A router uses delivery information to forward a packet. The applications at the ends handle the content.",
+        "options": [
+          "Choose the next hop using the destination address.",
+          "Display the entire photo.",
+          "Edit the sender’s text."
+        ]
+      },
+      {
+        "q": "In a TCP transfer, parts arrive out of order. What helps the receiver restore the sequence?",
+        "answer": 1,
+        "why": "TCP uses positions in the stream to put data in order. A cable carries signals and the display shows the result.",
+        "options": [
+          "The brightness of the display",
+          "Position information in the data stream",
+          "The type of cable at the last hop"
+        ]
+      },
+      {
+        "q": "What kind of signal carries data through optical fiber?",
+        "answer": 2,
+        "why": "Optical fiber guides light. Wi-Fi uses radio waves through air.",
+        "options": [
+          "Radio waves through open air",
+          "Ink on paper",
+          "Pulses of light"
+        ]
+      },
+      {
+        "q": "A packet contains both delivery information and part of a photo. Which term describes the part carried inside the IP packet after its header?",
+        "answer": [
+          "payload",
+          "the payload",
+          "ip payload"
+        ],
+        "why": "The payload carries the data and may include other protocol information. The IP header holds addressing details."
+      }
+    ],
+    "summary": "Physical links carry packets. IP supplies addressing, routers choose hops, and TCP can provide an ordered transfer between endpoints.",
+    "review": "Explain the difference between sending a packet to the next hop and recovering a missing part of a file. Name who handles each job.",
+    "refs": [
+      [
+        "MDN · How does the internet work?",
+        "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work"
+      ],
+      [
+        "Cloudflare · What is a packet?",
+        "https://www.cloudflare.com/learning/network-layer/what-is-a-packet/"
+      ],
+      [
+        "Cloudflare · What is the Internet Protocol?",
+        "https://www.cloudflare.com/learning/network-layer/internet-protocol/"
+      ]
+    ],
+    "stage": 1,
+    "subject": "Internet Basics",
+    "course": "From devices to digital citizenship",
+    "difficulty": "Beginner",
+    "prereqs": [
+      "networks"
+    ]
+  },
+  {
+    "id": "web-pages",
+    "unit": "How devices connect",
+    "topic": "Servers, websites and browsers",
+    "title": "From an address to a webpage",
+    "minutes": 13,
+    "goals": [
+      "Identify a browser, a webpage, a website and a server.",
+      "Trace a simple web request and explain what a missing page response means."
+    ],
+    "requires": "Know how the internet connects devices and what a network address does.",
+    "intro": "A museum’s homepage opens. The link to its map returns “404.” Did the internet break? Follow a request to find out what the browser already managed to do.",
+    "sections": [
+      {
+        "title": "Separate the tool, the place and the page",
+        "body": "The web is one service that uses the internet. A webpage is a document your browser can display. A website is a collection of related pages and resources such as images. A browser is an application that asks for those resources and turns them into something you can read or interact with. In this exchange the browser is the client, the program making the request. A web server is the software that receives a request and sends a response. People also use “server” for the computer running that software.\n\nA URL is the address of a resource. In a simple web address, the first part tells the browser how to communicate, the host name identifies the destination by name and the path identifies the requested resource there.",
+        "example": "Consider the fictional address https://museum.example/maps. Which part identifies the map resource?",
+        "steps": [
+          "The https part specifies a protected form of web communication.",
+          "The host name museum.example identifies the site’s destination in this example.",
+          "The path /maps requests a particular resource. A link to /hours at the same host asks for something different."
+        ]
+      },
+      {
+        "title": "Follow a request and read the response",
+        "body": "For a fresh visit the browser needs a network address. The Domain Name System (DNS) helps find an IP address for a host name. The browser may already have that information saved. HTTP means Hypertext Transfer Protocol, the rules for web requests and responses. HTTPS protects the connection by encrypting data in transit, making the content hard for outsiders along the route to read.\n\nA server can send back a document along with a status code, a number describing what happened. The browser reads the document and may request images or other files separately. A 404 response generally means the requested resource was not found at that address.",
+        "example": "The museum homepage works but the map link returns a fresh 404 response. What can you conclude?",
+        "steps": [
+          "The browser received a response to the map request. Communication with a server happened.",
+          "An old path could explain the missing resource. The homepage and map can have different paths.",
+          "Look for a current map link on the museum’s navigation page. The response alone cannot tell us whether the map moved or was removed."
+        ]
+      }
+    ],
+    "apply": "Using the fictional host garden.example, write two HTTPS addresses for different pages. Circle the shared host, underline the two paths and describe what each server response might contain. The addresses are for practice on paper.",
+    "mistake": "A protected connection can deliver an inaccurate article. HTTPS protects data on the way to your browser. You still need to evaluate the publisher and evidence.",
+    "practice": [
+      {
+        "q": "What kind of application displays a webpage and follows links?",
+        "answer": [
+          "browser",
+          "web browser",
+          "a browser",
+          "a web browser"
+        ],
+        "why": "A browser requests and displays resources. A web server responds to those requests.",
+        "hint": "It can open several pages in tabs."
+      },
+      {
+        "q": "Which part changes between https://garden.example/trees and https://garden.example/ponds?",
+        "answer": 1,
+        "why": "The paths /trees and /ponds identify different resources. The host and HTTPS stay the same.",
+        "options": [
+          "The host name",
+          "The path",
+          "The communication protocol"
+        ],
+        "hint": "Look after the host name."
+      },
+      {
+        "q": "Which job belongs to DNS?",
+        "answer": 2,
+        "why": "DNS connects names with network information. The browser displays content and the reader evaluates it.",
+        "options": [
+          "Check an article’s sources.",
+          "Draw a map on screen.",
+          "Help find an IP address for a host name."
+        ],
+        "hint": "A name is easier for a person to remember than a numeric address."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Who usually sends the response to a browser’s request for a web document?",
+        "answer": 0,
+        "why": "Web server software receives the request and supplies a response. The keyboard may have entered the address.",
+        "options": [
+          "A web server",
+          "A local keyboard",
+          "A printed directory"
+        ]
+      },
+      {
+        "q": "A fresh request returns 404. What does that usually mean?",
+        "answer": 1,
+        "why": "A response arrived, but the resource was missing at the requested address. The status gives no verdict on truth.",
+        "options": [
+          "Every internet connection failed.",
+          "The requested resource could not be found there.",
+          "The article was verified."
+        ]
+      },
+      {
+        "q": "What protection does HTTPS provide?",
+        "answer": 2,
+        "why": "Encryption protects communication along the path. Accuracy and working links depend on the site.",
+        "options": [
+          "It checks every factual claim.",
+          "It guarantees every linked file exists.",
+          "It encrypts the exchange in transit."
+        ]
+      },
+      {
+        "q": "A site’s text appears but its photograph is missing. Which explanation fits how pages load?",
+        "answer": 0,
+        "why": "A browser may receive a document and then request its images separately. One request can succeed while another fails.",
+        "options": [
+          "An extra request for the image may have failed.",
+          "Text and pictures must always arrive together.",
+          "A website can only contain one file."
+        ]
+      },
+      {
+        "q": "Two addresses share the host museum.example but end in /tickets and /directions. What can you conclude?",
+        "answer": 1,
+        "why": "The host name is unchanged and the paths differ. The paths alone cannot tell us whether the returned pages look alike.",
+        "options": [
+          "They must return the same content.",
+          "They request different paths on the same host.",
+          "They must be using different browsers."
+        ]
+      }
+    ],
+    "summary": "The browser acts as a client. DNS helps locate the host and a web server responds to requests for individual resources.",
+    "review": "Sketch the trip from a typed URL to a displayed page. Label the name lookup, request, response and a possible extra image request.",
+    "refs": [
+      [
+        "MDN · How the web works",
+        "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"
+      ],
+      [
+        "MDN · What is a URL?",
+        "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL"
+      ],
+      [
+        "MDN · What is a web server?",
+        "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server"
+      ],
+      [
+        "MDN · 404 Not Found",
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404"
+      ],
+      [
+        "MDN · HTTPS",
+        "https://developer.mozilla.org/en-US/docs/Glossary/HTTPS"
+      ]
+    ],
+    "stage": 1,
+    "subject": "Internet Basics",
+    "course": "From devices to digital citizenship",
+    "difficulty": "Beginner",
+    "prereqs": [
+      "packets"
+    ]
+  },
+  {
+    "id": "search-engines",
+    "unit": "Finding and evaluating information",
+    "topic": "Search engines and effective queries",
+    "title": "Why did that result come up?",
+    "minutes": 11,
+    "goals": [
+      "Explain how a search engine collects, indexes and ranks pages.",
+      "Revise search terms to find a better match for a specific question."
+    ],
+    "requires": "Know the difference between a browser, a webpage and a website.",
+    "intro": "Search for “Mercury” and you could find a planet, an element or a Roman god. How can a few extra words change which page you see first?",
+    "sections": [
+      {
+        "title": "What happens before you search?",
+        "body": "A search engine is a service that helps you find information. A browser can send your words to that service from its address bar. The words you send are called a query. If you already have a page’s web address, you can enter that address directly.\n\nMany search engines use automated programs called crawlers to visit pages and discover more addresses through links. During indexing, the service processes information about pages and stores it in a searchable collection called an index. A page may be too new to appear, may require permission or may be left out for other reasons. A results list gives a limited view of the web.",
+        "example": "Your club just posted a poem. Its address works, but searching for the title gives no match. How can both be true?",
+        "steps": [
+          "Opening the address asks the site for the page directly.",
+          "Searching asks a different service to find a matching entry. It may not have discovered or indexed the page yet.",
+          "The missing result gives limited information about the page itself. Check the address separately if you have it."
+        ]
+      },
+      {
+        "title": "Give the search engine useful clues",
+        "body": "Ranking means arranging matching results in an order. A search service may consider how well pages match your words, how helpful they appear and other context, such as language. A high position gives you a place to begin checking. It cannot guarantee that a claim is true.\n\nStart with the main subject and add a detail that resolves ambiguity. Use words a good source is likely to use. When results are too narrow, remove an unnecessary word or try a related term. Read the page itself before relying on a short preview.",
+        "example": "You need a beginner diagram of Mercury’s path around the Sun. How could you revise “Mercury”?",
+        "steps": [
+          "Add “planet” to distinguish it from other meanings.",
+          "Add “orbit diagram” to name the path and the kind of resource. Try “Mercury planet orbit diagram.”",
+          "If results are too technical, add “for beginners.” Open a promising result and check its labels and source."
+        ]
+      }
+    ],
+    "apply": "Choose a word with multiple meanings, such as “bass.” Write two queries, one for a musical instrument and one for a fish. Underline the words that separate the meanings. Predict what type of source each query might return.",
+    "mistake": "A result preview may omit a date, exception or important qualification. Open the source and read the surrounding passage before quoting it.",
+    "practice": [
+      {
+        "q": "Which query best targets a beginner explanation of the programming language Python?",
+        "answer": 2,
+        "why": "Programming selects the intended meaning and beginner lesson identifies the level. Habitat suggests the animal.",
+        "options": [
+          "Python",
+          "Python habitat map",
+          "Python programming beginner lesson"
+        ],
+        "hint": "Which words remove the animal meaning?"
+      },
+      {
+        "q": "What is the searchable collection of processed page information called?",
+        "answer": [
+          "index",
+          "an index",
+          "search index",
+          "a search index"
+        ],
+        "why": "The index stores information for retrieval. A crawler discovers and visits pages.",
+        "hint": "Think of the organized list in the back of a book."
+      },
+      {
+        "q": "A query with ten extra descriptive words finds little. What could help?",
+        "answer": 0,
+        "why": "Extra requirements can hide useful matches. Keep the main idea and vary the wording before drawing conclusions.",
+        "options": [
+          "Remove unnecessary details and try a related term.",
+          "Repeat the exact same query indefinitely.",
+          "Assume no source exists."
+        ],
+        "hint": "Broaden one part of your query."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which component visits pages automatically to discover information and links?",
+        "answer": 1,
+        "why": "A crawler is the search engine’s visiting program. A tab displays a page to the user.",
+        "options": [
+          "A browser tab",
+          "A crawler",
+          "A screen"
+        ]
+      },
+      {
+        "q": "A search engine places a page first. What can you infer?",
+        "answer": 0,
+        "why": "Ranking reflects the system’s selection for the query. Factual claims still need evaluation.",
+        "options": [
+          "The system ranked it highly for that search.",
+          "Every detail has been independently checked.",
+          "All lower results are wrong."
+        ]
+      },
+      {
+        "q": "Which query most clearly seeks drawings of the parts of an animal cell?",
+        "answer": 2,
+        "why": "The word animal identifies the biological meaning and labeled diagram requests a useful format.",
+        "options": [
+          "Cell",
+          "Mobile phone coverage",
+          "Animal cell labeled diagram"
+        ]
+      },
+      {
+        "q": "Why might a public page be missing from results?",
+        "answer": 1,
+        "why": "Discovery and indexing take time and may never include a page. A known address can work independently.",
+        "options": [
+          "Search engines contain every page instantly.",
+          "The service may not have indexed it yet.",
+          "Browsers cannot open pages without search."
+        ]
+      },
+      {
+        "q": "A search preview leaves out the year of a reported event. What should you do before using the date?",
+        "answer": 2,
+        "why": "A preview can omit important context. The full source may distinguish when the event happened from when the story appeared.",
+        "options": [
+          "Treat the first result as current.",
+          "Assume the article is from this year.",
+          "Open the source and read the date and surrounding passage."
+        ]
+      }
+    ],
+    "summary": "Search services collect and index information, then rank matches for your query. Choose words that express both the subject and the kind of answer needed.",
+    "review": "Describe the difference between visiting a known address and searching by topic. Rewrite a one-word search with two useful details.",
+    "refs": [
+      [
+        "Google Search Central · How Google Search works",
+        "https://developers.google.com/search/docs/fundamentals/how-search-works"
+      ],
+      [
+        "Google Search Help · Choosing search terms",
+        "https://support.google.com/websearch/answer/134479?hl=en"
+      ]
+    ],
+    "stage": 1,
+    "subject": "Internet Basics",
+    "course": "From devices to digital citizenship",
+    "difficulty": "Beginner",
+    "prereqs": [
+      "web-pages"
+    ]
+  },
+  {
+    "id": "credibility",
+    "unit": "Finding and evaluating information",
+    "topic": "Digital literacy and information credibility",
+    "title": "Can you trace the claim?",
+    "minutes": 14,
+    "goals": [
+      "Investigate a publisher using independent sources.",
+      "Compare a headline with its original evidence and write a careful correction."
+    ],
+    "requires": "Know how to search by topic, open a result and identify a webpage.",
+    "intro": "Imagine five accounts announcing that a city doubled its library hours. All five share a cropped screenshot of the same post. How many independent confirmations do you have?",
+    "sections": [
+      {
+        "title": "Read outside the page",
+        "body": "Digital literacy includes finding, evaluating and communicating information online. Start by writing the exact claim in your own words. Identify who published it and what they want readers to do. Credibility is how much reason you have to trust a source for this particular question. Relevant knowledge, access to records and a willingness to correct mistakes can all matter.\n\nLateral reading means leaving the page to check what other reliable sources say about it or its publisher. Look for evidence collected independently. Multiple copies can spread one mistake just as easily as one accurate report.",
+        "example": "Five accounts repeat an identical screenshot. What would count as a stronger check?",
+        "steps": [
+          "Trace the screenshot back to its first available source. The five repetitions currently lead to a single piece of evidence.",
+          "Search separately for the library system’s current schedules. Those records directly address opening hours.",
+          "Look for reporting that actually checked branch schedules or interviewed staff. An article that only repeats the screenshot adds no independent confirmation."
+        ]
+      },
+      {
+        "title": "Restore the missing context",
+        "body": "Context is the surrounding information that gives a statement its meaning. Check the date, place, group covered and what was measured. A primary source gives direct evidence, such as the original notice for a schedule change. Even a genuine notice can be old or narrower than a headline suggests. Distinguish what the source states from what a person has added.\n\nIf evidence is incomplete, describe what you could verify and keep the remaining question open. When correcting a claim, give readers enough information to check your source themselves.",
+        "example": "An invented notice reads “East Branch will extend Saturday hours from two to four hours in June.” Does it support the claim that every city library doubled its hours permanently?",
+        "steps": [
+          "Four hours is twice two, so the numerical comparison works for this Saturday schedule.",
+          "The notice names one branch, one day of the week and one month. The headline changes all three limits.",
+          "A supported correction would say “The June notice doubles Saturday hours at East Branch. It gives no schedule for other branches.”"
+        ]
+      }
+    ],
+    "apply": "Use the fictional notice above. Write a headline that fits the evidence in twelve words or fewer. Beneath it, list two details you would check before using that notice to plan a visit today.",
+    "mistake": "A polished page, many shares or a protected connection can make a claim feel trustworthy. Strength comes from relevant evidence you can trace and compare.",
+    "practice": [
+      {
+        "q": "Which action is lateral reading?",
+        "answer": 0,
+        "why": "Lateral reading checks the source from outside its own page. Slogans and design give limited evidence about reliability.",
+        "options": [
+          "Searching independent sources for information about the publisher",
+          "Rereading a page’s own slogan",
+          "Counting colorful graphics"
+        ],
+        "hint": "Imagine opening another tab to investigate the source."
+      },
+      {
+        "q": "Three blogs copy one press release without checking it. How many distinct original releases do those copies cite?",
+        "answer": 1,
+        "why": "The three copies all rely on one original release. Repetition adds no new reporting.",
+        "hint": "Trace each copy back to where it started."
+      },
+      {
+        "q": "A report covers 12 volunteers. A headline says “Everyone agrees.” Which detail did the headline lose?",
+        "answer": 1,
+        "why": "The report covers a limited group. Extending a finding to everyone changes its scope.",
+        "options": [
+          "The font",
+          "Who was included",
+          "The file format"
+        ],
+        "hint": "Ask which people the evidence describes."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which source most directly states a museum’s current closing time?",
+        "answer": 2,
+        "why": "The current schedule directly addresses the date in question. A diary and undated photo could describe older hours.",
+        "options": [
+          "A five-year-old travel diary",
+          "A reposted photo with no date",
+          "The museum’s current schedule for the planned date"
+        ]
+      },
+      {
+        "q": "What makes two reports independent evidence for the same claim?",
+        "answer": 0,
+        "why": "Separate investigation can provide independent support. Formatting and duplicate text tell us little about verification.",
+        "options": [
+          "Each checked relevant evidence separately.",
+          "They use different colors.",
+          "Both copied the same paragraph."
+        ]
+      },
+      {
+        "q": "A notice says “Free admission for students on Friday.” Which headline preserves both limits?",
+        "answer": 1,
+        "why": "The accurate headline keeps the eligible group and the day. Each alternative drops a condition.",
+        "options": [
+          "Free admission every day",
+          "Students enter free on Friday",
+          "Friday is free for everyone"
+        ]
+      },
+      {
+        "q": "Evidence for a widely shared claim is incomplete. What is a responsible response?",
+        "answer": 2,
+        "why": "Missing evidence leaves uncertainty. It does not by itself establish either the claim or its opposite.",
+        "options": [
+          "Repeat it as certain.",
+          "Call it false solely because a source is missing.",
+          "Report what is verified and keep the rest open."
+        ]
+      },
+      {
+        "q": "A page selling a study app claims it helps every learner. Which finding would help you evaluate the claim most directly?",
+        "answer": 0,
+        "why": "A comparison with clear methods and participants lets you judge how well the claim fits the evidence. Even a strong comparison may cover only certain learners.",
+        "options": [
+          "An independent comparison that explains who took part and what they learned",
+          "The number of app icons on the page",
+          "A second advertisement quoting the same slogan"
+        ]
+      }
+    ],
+    "summary": "Identify the exact claim, investigate the publisher, trace the evidence and preserve its original limits.",
+    "review": "Return to the fictional library announcement. Give one reason the number in the headline could be correct while the overall message is misleading.",
+    "refs": [
+      [
+        "Digital Inquiry Group · Civic Online Reasoning",
+        "https://cor.inquirygroup.org/"
+      ],
+      [
+        "Digital Inquiry Group · Teaching lateral reading",
+        "https://cor.inquirygroup.org/curriculum/collections/teaching-lateral-reading/"
+      ]
+    ],
+    "stage": 1,
+    "subject": "Internet Basics",
+    "course": "From devices to digital citizenship",
+    "difficulty": "Beginner",
+    "prereqs": [
+      "search-engines"
+    ]
+  },
+  {
+    "id": "share-with-care",
+    "unit": "Sharing responsibly",
+    "topic": "Online privacy and responsible internet use",
+    "title": "Before you share a photo",
+    "minutes": 12,
+    "goals": [
+      "Identify personal details in a message or image.",
+      "Choose an appropriate audience and respond constructively to harmful sharing."
+    ],
+    "requires": "Understand what a digital file is. No account or device access is required.",
+    "intro": "A team wants to celebrate finishing a model bridge. Their photo also shows a sign-in sheet, names on backpacks and tomorrow’s meeting location. Which details actually help tell the story?",
+    "sections": [
+      {
+        "title": "Decide who needs to see what",
+        "body": "Personal information can identify someone or reveal something about their life. A full name, a location or a regular schedule can be sensitive. Several small clues can also combine to reveal more than intended. Privacy includes making choices about which details you share, with whom and for what purpose.\n\nStart with the goal of the message. Remove details that serve no purpose. Then choose the smallest audience that needs the information. Privacy settings can limit who first sees a post. Someone who receives it may still take a screenshot or forward a copy.",
+        "example": "How could a club share its bridge design while protecting everyone’s privacy?",
+        "steps": [
+          "The goal is to show the design. Faces, attendance records and meeting details add little to that goal.",
+          "Take a new picture of the bridge alone against a plain background. Check the edges for visible names or papers.",
+          "Use the approved class channel if the audience is the class. Keep private logistics in a separate message for the people who need them."
+        ]
+      },
+      {
+        "title": "Respect other people’s choices",
+        "body": "Consent means a person freely agrees to a specific use. Agreeing to appear in a group photo gives you no automatic permission to post it publicly. Explain the intended audience and ask first. Respect a refusal or uncertainty. If someone later asks you to take a post down, remove your copy and ask others who received it to do the same. Some copies may remain.\n\nResponsible participation includes how you respond when someone else is targeted. Avoid forwarding humiliating material. Support the person privately, use the platform’s reporting tools and seek help from a trusted adult when needed. Sharing an embarrassing post to criticize it can give it a larger audience.",
+        "example": "Someone circulates an embarrassing edited team photo. How can you help without spreading it?",
+        "steps": [
+          "Leave the image out of your replies. Do not forward it to a larger group.",
+          "Check privately whether the person wants support. Offer to help them speak to a trusted adult.",
+          "Use the service’s report option to flag the original post. A report can direct attention to the problem without publicly repeating the image."
+        ]
+      }
+    ],
+    "apply": "On paper, draft a fictional invitation for a public club display and a separate private planning note. Keep names and exact locations imaginary. Mark which details the public needs and which belong only in the approved group channel.",
+    "mistake": "Deleting your own post cannot recall every copy. Check the audience, background details and permission before sending anything.",
+    "practice": [
+      {
+        "q": "A photo of a drawing includes a visible home address. Which choice meets the goal with less exposure?",
+        "answer": 1,
+        "why": "The drawing can be shown without the address. Deleting later may leave copies, and including the envelope adds information.",
+        "options": [
+          "Post it and delete it later.",
+          "Take a new photo showing only the drawing.",
+          "Include the full envelope too."
+        ],
+        "hint": "What does the viewer actually need to see?"
+      },
+      {
+        "q": "A teammate agreed to a photo for the class newsletter. You want to post it publicly. What should you do first?",
+        "answer": 2,
+        "why": "Permission depends on the intended use. A public post reaches a different audience.",
+        "options": [
+          "Assume the first permission covers it.",
+          "Publish before asking.",
+          "Ask clearly about this new audience and respect the answer."
+        ],
+        "hint": "Compare the two audiences."
+      },
+      {
+        "q": "A group is private. Why still check what you share?",
+        "answer": 0,
+        "why": "Access settings restrict initial access. Once someone sees information, they may preserve or share a copy.",
+        "options": [
+          "A recipient can copy or forward it.",
+          "Private posts automatically expire everywhere.",
+          "Only the sender can read them."
+        ],
+        "hint": "Think about what a recipient can do with a screenshot."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which pair could reveal a routine when shared together?",
+        "answer": 1,
+        "why": "The time and place together can reveal where someone is likely to be. The other pairs describe no routine.",
+        "options": [
+          "A favorite color and a fictional planet",
+          "A weekly practice time and a named meeting spot",
+          "Two invented puzzle answers"
+        ]
+      },
+      {
+        "q": "A friend declines permission to appear in a public post. Which response respects that choice?",
+        "answer": 2,
+        "why": "Respecting refusal means choosing a version that leaves the person out. Pressure undermines voluntary agreement.",
+        "options": [
+          "Wait a minute and post it anyway.",
+          "Ask the group to pressure them.",
+          "Leave them out and use a picture of the project alone."
+        ]
+      },
+      {
+        "q": "Someone posts a humiliating picture of a classmate. Which action helps without widening its audience?",
+        "answer": 0,
+        "why": "Reporting and private support can address the harm directly. Both reposting options bring more viewers to it.",
+        "options": [
+          "Report the original and offer private support.",
+          "Repost it to condemn it.",
+          "Share it with a larger group for votes."
+        ]
+      },
+      {
+        "q": "What word means freely agreeing to a particular use of a photo?",
+        "answer": [
+          "consent",
+          "permission",
+          "informed consent"
+        ],
+        "why": "Consent or permission applies to a specific purpose and audience. Ask again when either changes."
+      },
+      {
+        "q": "A teammate asks you to remove a photo you posted with their earlier permission. Which response respects the request?",
+        "answer": 1,
+        "why": "Remove the copy you control, then try to limit further sharing. A public vote would create more exposure.",
+        "options": [
+          "Keep the post because they once agreed.",
+          "Remove your post and ask anyone who copied it to remove theirs.",
+          "Repost the photo asking everyone to vote."
+        ]
+      }
+    ],
+    "summary": "Share only what the intended audience needs. Ask before including others, respect their choices and avoid spreading harmful material.",
+    "review": "Name three details to inspect around the edges of a photo. Explain why a private group still needs a privacy check.",
+    "refs": [
+      [
+        "eSafety Commissioner · Sharing photos and personal information",
+        "https://www.esafety.gov.au/kids/be-an-esafe-kid/sharing-my-personal-information-online"
+      ],
+      [
+        "eSafety Commissioner · Consent for sharing photos and videos",
+        "https://www.esafety.gov.au/young-people/consent-sharing-photos-videos"
+      ],
+      [
+        "UNICEF · How to stop cyberbullying",
+        "https://www.unicef.org/stories/how-to-stop-cyberbullying"
+      ]
+    ],
+    "stage": 1,
+    "subject": "Internet Basics",
+    "course": "From devices to digital citizenship",
+    "difficulty": "Beginner",
+    "prereqs": [
+      "credibility"
+    ]
+  }
+]

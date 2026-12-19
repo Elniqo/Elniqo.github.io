@@ -1,0 +1,1060 @@
+[
+  {
+    "id": "silk-roads",
+    "stage": 2,
+    "subject": "Humanities and Social Sciences",
+    "course": "World History",
+    "unit": "Exchange across regions",
+    "topic": "The Silk Roads",
+    "title": "How far can one piece of cloth travel?",
+    "minutes": 17,
+    "difficulty": "Beginner",
+    "goals": [
+      "Explain how goods crossed several regions without a single merchant making the entire journey.",
+      "Use a historical example to distinguish evidence of contact from evidence of a specific route."
+    ],
+    "requires": "Read a short passage and separate a clue from a conclusion.",
+    "prereqs": [
+      "inference"
+    ],
+    "intro": "Imagine finding a bolt of cloth in a port thousands of kilometers from its workshop. How many people carried it? The distance between the two places tells you surprisingly little about the answer.",
+    "sections": [
+      {
+        "title": "Draw the connections",
+        "body": "The Silk Roads developed over centuries. They included overland routes across Eurasia, the joined landmass of Europe and Asia, as well as sea routes that linked ports around the Indian Ocean and beyond. Merchants exchanged textiles, spices, fruit and many other products. UNESCO describes how traders often carried goods along just one part of the journey.\n\nTo model this, draw a network. A node is a place where a journey can pause, such as a market or port. A link connects two places. A merchant may sell goods at one node to someone who takes them along the next link.",
+        "example": "In an imagined network a weaver sells cloth in town A. A trader takes it to market B, a second to port C, and a sailor to port D. What moved the entire distance?",
+        "steps": [
+          "Mark four places. Connect A to B, B to C and C to D. There are three links.",
+          "Place a different carrier on each link. Each carrier needs to know only a portion of the route.",
+          "The cloth covers all three links. Its presence at D is compatible with a chain of local exchanges."
+        ]
+      },
+      {
+        "title": "Why a meeting place matters",
+        "body": "A market could supply food, repairs and information about conditions farther along the route. Repeated contact also gave people reasons to learn unfamiliar words, measurements and customs. This helps explain how an idea could travel alongside a product. Historians still need evidence to trace any particular idea.\n\nRoutes could change when conflict made a crossing risky. UNESCO records that merchants from the Roman Empire sometimes chose northern routes to avoid the territory of Rome’s Parthian rivals.",
+        "example": "Imagine traders from three towns describing the same fabric using three units of length. Why might a conversion guide become valuable?",
+        "steps": [
+          "Each sale requires agreement on how much fabric changes hands.",
+          "A local guide to equivalent units could reduce misunderstandings when traders meet.",
+          "Visitors could carry the guide onward. This is a possible mechanism for spreading knowledge. An actual guide or records of its use would strengthen a historical claim."
+        ]
+      },
+      {
+        "title": "Ask what the object can prove",
+        "body": "An artifact is an object made or used by people. Its context includes where it was found and what was around it. A securely dated object can help establish when contact was possible. Even a known place of manufacture and a known destination leave many routes open.\n\nCorroboration means comparing evidence from independent sources. A dated shipment record may supply a missing link. A modern copy of that same record offers no independent confirmation.",
+        "example": "Two explanations fit a fictional find. A pot traveled from A to C through B, or it went directly by sea. Which discovery would favor the first explanation?",
+        "steps": [
+          "A drawing of the pot at C fits either story. Its destination is already known.",
+          "A dated inventory at B that records the pot’s unique mark and its sale to a trader bound for C supports a stop there.",
+          "Check whether the inventory dates fit the expedition. A similar pot centuries later would be weak support."
+        ]
+      }
+    ],
+    "apply": "Design a museum label for an imagined glass cup. Draw two possible paths from its workshop to its discovery site. State which parts of the story are known, what remains uncertain and which record would distinguish your routes.",
+    "mistake": "The name “Silk Roads” can suggest one paved highway carrying silk alone. Trace several land and sea links and label at least two other goods to make the range of exchanges visible.",
+    "practice": [
+      {
+        "q": "Where would you put a node in a trade network?",
+        "why": "Nodes represent places. A crossing is a link and a price describes a transaction.",
+        "answer": 2,
+        "options": [
+          "On the line representing the crossing",
+          "On the price of the cloth",
+          "At a market where goods can change hands"
+        ],
+        "hint": "Look for a location where a journey can pause."
+      },
+      {
+        "q": "A ship carries spices between two ports on the Indian Ocean. Could this journey form part of the Silk Roads?",
+        "why": "Sea routes and varied cargo were both features of the networks. Neither condition is necessary.",
+        "answer": 1,
+        "options": [
+          "Only if the ship traveled over land first.",
+          "Yes, the networks included sea trade in many goods.",
+          "Only if the cargo was entirely silk."
+        ],
+        "hint": "Recall the two ways merchants traveled."
+      },
+      {
+        "q": "A bundle changes hands at each stop along A, B, C, D and E. How many links connect the successive stops?",
+        "why": "Count A to B, B to C, C to D and D to E. Counting places instead would give five.",
+        "answer": 4,
+        "hint": "The first place is a starting point."
+      },
+      {
+        "q": "Which evidence most directly supports a change in route caused by conflict?",
+        "why": "The letter connects the detour with the stated reason. The other objects leave the motive open.",
+        "answer": 1,
+        "options": [
+          "Two modern copies of a market drawing",
+          "A trader’s letter explaining a detour around fighting",
+          "An undated coin at the destination"
+        ],
+        "hint": "Find a source connecting a decision to a cause."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A jar made in one region is found far away. What can its two locations alone establish?",
+        "why": "The object reached a different region. The identities and number of carriers are unknown.",
+        "answer": 1,
+        "options": [
+          "The maker visited the discovery site.",
+          "The jar moved between regions.",
+          "One merchant carried it all the way."
+        ]
+      },
+      {
+        "q": "What does a line between two ports represent on a network diagram?",
+        "why": "A link connects places. Ownership and prices would require other evidence.",
+        "answer": 2,
+        "options": [
+          "A single person who owned both ports",
+          "A shared price for all goods",
+          "A possible travel link"
+        ]
+      },
+      {
+        "q": "A trader learns local words for weights and repeats them in another town. What does this illustrate?",
+        "why": "Practical exchange gives people a reason to learn and share terms. The example involves several languages and spoken communication.",
+        "answer": 1,
+        "options": [
+          "That ideas move only through books",
+          "How trade can help knowledge move",
+          "Why all traders spoke one language"
+        ]
+      },
+      {
+        "q": "Which pair offers independent support for a shipment?",
+        "why": "Separately produced records can corroborate each other. Each other pair derives from one original record.",
+        "answer": 0,
+        "options": [
+          "A trader’s shipping list and a separate receiving log kept by the port",
+          "An inventory and a photograph of it",
+          "Two copies of one letter"
+        ]
+      },
+      {
+        "q": "A pass closes. Which diagram feature would let a caravan continue by a different path?",
+        "why": "A detour requires connections. Names and quantities cannot create a physical route.",
+        "answer": 0,
+        "options": [
+          "A connected series of other links to its destination",
+          "More cargo at the starting point",
+          "A new name for the closed pass"
+        ]
+      }
+    ],
+    "summary": "Long-distance exchange could result from many shorter journeys. Contact created opportunities to share knowledge. Specific journeys need specific evidence.",
+    "review": "Redraw the four places from memory tomorrow. Close one link, sketch a detour and name one document that could establish whether a merchant took it.",
+    "refs": [
+      [
+        "UNESCO · About the Silk Roads",
+        "https://www.unesco.org/en/silk-roads/about-silk-roads"
+      ]
+    ]
+  },
+  {
+    "id": "map-scale",
+    "stage": 2,
+    "subject": "Humanities and Social Sciences",
+    "course": "Geography",
+    "unit": "Reading maps",
+    "topic": "Scale and horizontal distance",
+    "title": "Measure a route on a map",
+    "minutes": 16,
+    "difficulty": "Beginner",
+    "goals": [
+      "Convert a map measurement to ground distance with matching units.",
+      "Compare a route with a straight-line estimate and check scale after resizing."
+    ],
+    "requires": "Multiply and divide whole numbers, read a ratio and measure in centimeters.",
+    "prereqs": [
+      "ratios",
+      "measure-shapes"
+    ],
+    "intro": "An exhibit hall appears two centimeters from a train station on a town map. On a smaller copy it appears one centimeter away. Which distance should you use when planning a walk?",
+    "sections": [
+      {
+        "title": "Understand the ratio",
+        "body": "A map scale compares the length on a map with the corresponding horizontal distance on the ground. A scale written 1:10,000 means one unit on the original map stands for 10,000 of that same unit on the ground. Using centimeters first keeps the units consistent.\n\nOne meter contains 100 centimeters. One kilometer contains 1,000 meters. Convert centimeters to meters by dividing by 100 because each complete bundle of 100 centimeters makes one meter.",
+        "example": "Two points lie 3 cm apart on a 1:10,000 map. How many meters separate them?",
+        "steps": [
+          "Match units. One centimeter on paper represents 10,000 cm on the ground.",
+          "Three such lengths give 3 × 10,000 = 30,000 cm.",
+          "Divide by 100 cm per meter. The horizontal separation is 300 m."
+        ]
+      },
+      {
+        "title": "Follow the actual route",
+        "body": "A straight line across a park may cut through a pond. To estimate a walk, measure each part of the path and add those lengths. For a curved path, small straight pieces give an approximation. The map distance is horizontal, so a steep climb can add distance on the ground.\n\nFor a fixed scale, you can convert each piece first or convert the sum once. Both methods count the same number of map units.",
+        "example": "At 1:5,000, a route follows three streets measuring 2 cm, 1 cm and 4 cm. A direct line is 5 cm. How much farther is the street route?",
+        "steps": [
+          "Each centimeter represents 5,000 cm, or 50 m.",
+          "The streets add to 7 cm. That gives 350 m. The direct line represents 250 m.",
+          "Subtract the two distances. The route is 100 m longer before allowing for any slope."
+        ]
+      },
+      {
+        "title": "Recover the scale after resizing",
+        "body": "A scale bar is a drawn line labeled with ground distance. If an entire map and its bar shrink together by the same factor, comparing them still works. A printed numerical ratio can become inaccurate because the label stays the same while the map changes size.\n\nFor a resized map, measure the bar on that copy. Divide the route length by the length of the bar to find how many bar lengths the route spans.",
+        "example": "A copied map shows a 2 cm scale bar labeled 400 m. The route on this copy measures 5 cm. What distance does it represent?",
+        "steps": [
+          "One centimeter represents 400 ÷ 2 = 200 m.",
+          "Five centimeters represent 5 × 200 = 1,000 m.",
+          "That is 1 km. You can confirm it with 2½ bar lengths of 400 m each."
+        ]
+      }
+    ],
+    "apply": "Draw a fictional town with a scale bar of 1 cm for 100 m. Add two possible routes between the school and a park. Write each length in meters, then explain which obstacle makes the longer route necessary.",
+    "mistake": "A scale of 1:20,000 gives 20,000 centimeters for each centimeter. Writing 20,000 meters immediately would increase the answer by a factor of 100.",
+    "practice": [
+      {
+        "q": "At 1:2,000, how many ground centimeters does 1 cm represent?",
+        "why": "The ratio compares equal units. Converting to meters would give 20, but this question asks for centimeters.",
+        "answer": 2000,
+        "hint": "Keep both lengths in centimeters."
+      },
+      {
+        "q": "At 1:2,000, how many meters does 4 cm represent?",
+        "why": "Multiply 4 by 2,000 to get 8,000 cm. Divide by 100 to obtain 80 m.",
+        "answer": 80,
+        "hint": "There are 100 cm per meter."
+      },
+      {
+        "q": "A route runs 3 cm, then 2 cm on a map where each centimeter represents 60 m. Enter the route length in meters.",
+        "why": "Both segments are walked. Their sum is 5 cm, so the route represents 5 × 60 = 300 m.",
+        "answer": 300,
+        "hint": "Add the two map lengths first."
+      },
+      {
+        "q": "Which measure travels with a uniformly resized map?",
+        "why": "The bar changes size with the drawn features. A fixed ratio or a measurement from another copy can mislead.",
+        "answer": 1,
+        "options": [
+          "A ruler measurement from a different copy",
+          "A bar drawn and resized with the map",
+          "The original printed ratio used unchanged"
+        ],
+        "hint": "Compare lengths on one copy."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A path measures 6 cm on a 1:5,000 map. Enter its horizontal distance in meters.",
+        "why": "The path represents 6 × 5,000 = 30,000 cm. Dividing by 100 gives 300 m.",
+        "answer": 300
+      },
+      {
+        "q": "A map bar measuring 3 cm represents 900 m. How many meters are represented by 5 cm?",
+        "why": "Each centimeter represents 900 ÷ 3 = 300 m. Five represent 1,500 m.",
+        "answer": 1500
+      },
+      {
+        "q": "A town map gives 80 m per centimeter. Two points are 320 m apart horizontally. Enter their map separation in centimeters.",
+        "why": "Each 80 m requires one centimeter. Divide 320 by 80 to get four.",
+        "answer": 4
+      },
+      {
+        "q": "On a 1:10,000 map, a straight line is 4 cm and the trail is 7 cm. Enter the extra distance along the trail in meters.",
+        "why": "The difference is 3 cm. Each centimeter represents 100 m, so the trail adds 300 m.",
+        "answer": 300
+      },
+      {
+        "q": "Why might a measured mountain trail be longer than its map estimate?",
+        "why": "A flat map represents horizontal separation. A slope adds a vertical part to the walk. The scale sets the unit conversion.",
+        "answer": 1,
+        "options": [
+          "Changing the map’s colors changes ground distance.",
+          "The path rises and falls over sloping terrain.",
+          "A centimeter always means one meter."
+        ]
+      }
+    ],
+    "summary": "Multiply by the scale factor using the same unit on both sides, then convert. Measure the actual path, and use a bar that resized with the map.",
+    "review": "Tomorrow explain why a copied map can have a useful scale bar and an outdated printed ratio. Recalculate the three-street example with twice the original scale factor.",
+    "refs": [
+      [
+        "US Geological Survey · Map scale and distance",
+        "https://pubs.usgs.gov/unnumbered/70039570/report.pdf#page=8"
+      ],
+      [
+        "US Geological Survey · Finding your way with map and compass",
+        "https://www.usgs.gov/educational-resources/finding-your-way-map-and-compass?qt-science_support_page_related_con=4"
+      ]
+    ]
+  },
+  {
+    "id": "checks-balances",
+    "stage": 2,
+    "subject": "Humanities and Social Sciences",
+    "course": "Government",
+    "unit": "The United States Constitution",
+    "topic": "Separation of powers",
+    "title": "Who can stop a federal bill?",
+    "minutes": 16,
+    "difficulty": "Beginner",
+    "goals": [
+      "Identify federal institutions by their constitutional roles.",
+      "Explain a regular presidential veto and calculate an override in a simplified vote."
+    ],
+    "requires": "Read a short rule and find two thirds of a whole number.",
+    "prereqs": [
+      "fractions",
+      "main-idea"
+    ],
+    "intro": "Suppose both houses of Congress approve a bill that would fund a national archive of old maps. The President objects. Can Congress still make the bill law? The answer depends on what each institution does next.",
+    "sections": [
+      {
+        "title": "Give each institution a job",
+        "body": "The US Constitution divides federal powers among three branches. The legislative branch, Congress, makes laws. Its two chambers, or houses, are the House of Representatives and the Senate. The executive branch, headed by the President, carries laws out. The judicial branch, the federal courts, resolves cases by interpreting and applying law.\n\nA bill is a proposal for a law. Passing a bill through Congress requires both chambers to approve the same text. Federal courts can decide disputes involving laws in cases properly brought before them.",
+        "example": "Three documents describe a proposal, instructions for administering an enacted law and a decision in a dispute about that law. Where would you start looking for each?",
+        "steps": [
+          "For the proposal under debate, look at Congress and its legislative work.",
+          "For the administration instructions, look at the executive agency assigned the work.",
+          "For the decision resolving a case, look at the court handling the dispute."
+        ]
+      },
+      {
+        "title": "Follow one route to a law",
+        "body": "Separation of powers assigns distinct responsibilities. Checks and balances give one institution a way to limit another. For example, the President can sign a bill passed by both houses, or use a regular veto by returning it with objections to the house where it began. Congress can reconsider the bill.\n\nThis lesson follows signed bills and regular vetoes. The Constitution also has rules for cases in which the President takes no action. Those cases require a different analysis.",
+        "example": "The House approves a map project. The Senate changes its funding amount. Can the revised bill go straight to the President?",
+        "steps": [
+          "Compare the two texts. The amounts differ.",
+          "Both houses need to agree to the same version before presentation to the President.",
+          "If they agree and the President signs the bill, it becomes law. A court has no routine signing step."
+        ]
+      },
+      {
+        "title": "Count two votes separately",
+        "body": "Congress can override a regular veto. That means the bill becomes law despite the President’s objection. It requires a two-thirds vote in each house. For our examples, assume enough members are present and all the stated voters cast yes or no votes.\n\nFind two thirds by dividing the vote count into three equal groups and taking two. When the result falls between whole votes, reaching the threshold requires the next whole vote.",
+        "example": "Imagine 300 House votes with 210 in favor and 90 Senate votes with 59 in favor. Does the override succeed?",
+        "steps": [
+          "The House threshold is 300 ÷ 3 × 2 = 200. The 210 votes clear it.",
+          "The Senate threshold is 90 ÷ 3 × 2 = 60. The Senate falls one short.",
+          "The override fails. Extra votes in one chamber cannot make up the difference in the other."
+        ]
+      }
+    ],
+    "apply": "Draw the path of the fictional map bill through Congress and the President. Add a signature branch and a regular veto branch. Under the veto branch show one vote that succeeds and one that fails, with separate chamber counts.",
+    "mistake": "Dividing government into branches can sound like a ranking. Identify the precise power at issue. A President can veto a bill and Congress can override that veto under the rules.",
+    "practice": [
+      {
+        "q": "Which two institutions make up Congress?",
+        "why": "Both chambers belong to the legislative branch. The President and the courts belong to different branches.",
+        "answer": 0,
+        "options": [
+          "The House and the Senate",
+          "The courts and the House",
+          "The Senate and the President"
+        ],
+        "hint": "Identify the two legislative chambers."
+      },
+      {
+        "q": "What does a regular presidential veto do?",
+        "why": "A regular veto sends the proposal back to Congress. Revision and judicial decisions are separate actions.",
+        "answer": 2,
+        "options": [
+          "Changes the text by itself",
+          "Orders a court to sign the bill",
+          "Returns a bill with objections"
+        ],
+        "hint": "Think of the next institution to consider the proposal."
+      },
+      {
+        "q": "With 75 votes cast, how many yes votes reach two thirds?",
+        "why": "One third of 75 is 25. Two groups of 25 give 50.",
+        "answer": 50,
+        "hint": "Divide the total by three and double it."
+      },
+      {
+        "q": "One house clears two thirds. What else does Congress need to override?",
+        "why": "Each chamber has its own threshold. A combined count may hide a failure in one chamber.",
+        "answer": 1,
+        "options": [
+          "A combined majority across both houses",
+          "Two thirds in the other house",
+          "A court vote in the same week"
+        ],
+        "hint": "Check each house on its own."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "In a federal case, who interprets a law to resolve the dispute?",
+        "why": "A court can resolve the case. Funding and administration involve different functions.",
+        "answer": 2,
+        "options": [
+          "The Senate acting as a funding committee",
+          "The agency writing an instruction sheet",
+          "The court hearing the case"
+        ]
+      },
+      {
+        "q": "Which action illustrates a check on Congress by the executive?",
+        "why": "The President belongs to the executive branch. The other actions involve legislative or judicial work.",
+        "answer": 0,
+        "options": [
+          "The President returns a bill with objections.",
+          "A federal court decides a lawsuit.",
+          "The Senate considers a House proposal."
+        ]
+      },
+      {
+        "q": "The houses approved versions with different start dates. What needs to happen before presentation?",
+        "why": "Congress must agree on the same version. Different dates mean the texts differ.",
+        "answer": 1,
+        "options": [
+          "The earlier date automatically wins.",
+          "Both approve a single text.",
+          "The two vote counts are added."
+        ]
+      },
+      {
+        "q": "There are 100 yes or no votes in a chamber. What is the fewest yes votes that reach two thirds?",
+        "why": "Two thirds of 100 is 66 and two thirds. A count of 66 falls short, so 67 is the smallest whole count that works.",
+        "answer": 67
+      },
+      {
+        "q": "A regular veto is reconsidered. The House votes 200 yes out of 300 and the Senate votes 60 yes out of 90. What happens?",
+        "why": "Both votes reach exactly two thirds. Meeting the threshold in each house is sufficient.",
+        "answer": 0,
+        "options": [
+          "The override succeeds.",
+          "The House needs more than 200.",
+          "The Senate misses its threshold."
+        ]
+      }
+    ],
+    "summary": "Both houses approve the same text. A regular veto returns the proposal with objections. Each house must independently reach two thirds to override.",
+    "review": "Tomorrow explain the difference between dividing responsibilities and checking another branch. Change the example to 60 Senate votes in favor and explain what changes.",
+    "refs": [
+      [
+        "National Archives · Constitutional structure",
+        "https://www.archives.gov/founding-docs/constitution/what-does-it-say"
+      ],
+      [
+        "National Archives · The presidential veto and congressional override",
+        "https://www.archives.gov/files/legislative/resources/education/veto/background.pdf?hl=en-US#page=1"
+      ]
+    ]
+  },
+  {
+    "id": "tradeoffs",
+    "stage": 2,
+    "subject": "Humanities and Social Sciences",
+    "course": "Economics",
+    "unit": "Choice under scarcity",
+    "topic": "Opportunity cost",
+    "title": "What does a free rehearsal cost?",
+    "minutes": 14,
+    "difficulty": "Beginner",
+    "goals": [
+      "Identify the best realistic alternative to a choice.",
+      "Explain how constraints, rankings and the size of a decision change its opportunity cost."
+    ],
+    "requires": "Compare numbers and subtract whole numbers.",
+    "prereqs": [
+      "add-subtract"
+    ],
+    "intro": "A recording studio offers your team a free hour. It overlaps with the only hour your tutor is available. The studio charges nothing. What would using it cost you?",
+    "sections": [
+      {
+        "title": "List realistic alternatives",
+        "body": "Scarcity means the available resources cannot satisfy every use people have for them. Time, space and attention can all be scarce. A constraint is a limit on a decision. An alternative is feasible when it fits those limits.\n\nBe precise about the decision. If a rehearsal takes one hour, ask how else you could use that hour. An option that starts after the rehearsal may still be possible. An option that requires equipment you cannot get may never have been possible.",
+        "example": "You have a one-hour room reservation. You could record a poem in 60 minutes, review a script in 60 or film a scene requiring 90. Which alternatives fit?",
+        "steps": [
+          "Identify the scarce resource. There are 60 minutes in the room.",
+          "The recording and script review each fit on their own.",
+          "The full scene requires 30 minutes beyond the reservation. Leave it out unless the plan changes."
+        ]
+      },
+      {
+        "title": "Rank what you would give up",
+        "body": "The opportunity cost of a choice is the value of the best feasible alternative you give up. A trade-off occurs when gaining one benefit requires giving up another. One hour cannot be used for three different full-hour activities, so adding all their benefits would exaggerate the sacrifice.\n\nTo practice, use invented benefit points measured on one shared scale. In real life, a description of what you miss can be more useful than a number.",
+        "example": "Your group values recording at 10 points, tutoring at 8 and drawing at 5. All three require the whole hour. What is the opportunity cost of recording?",
+        "steps": [
+          "Exclude the activity you chose. Its 10 points describe the benefit received.",
+          "Rank the remaining feasible choices. Tutoring ranks above drawing.",
+          "The cost is the tutoring opportunity worth 8 points. A total of 13 assumes you could do both at once."
+        ]
+      },
+      {
+        "title": "Change the question",
+        "body": "The next-best option can be a combination. If two short activities fit together, compare the value of doing both with the value of any single full-length option. Only add scores when the problem says they are additive, meaning the combined benefit is their sum.\n\nA smaller decision can have a different cost. If the first 30 minutes are already used, compare alternatives for the minutes still available.",
+        "example": "You choose an hour-long rehearsal. You could have done a 30-minute review worth 4 points plus a 30-minute sketch worth 3. The only other plan was a one-hour puzzle worth 6. Scores add. What did you give up?",
+        "steps": [
+          "The review and sketch together take exactly 60 minutes. Treat them as one feasible plan.",
+          "Their combined value is 7. That beats the 6-point puzzle.",
+          "The opportunity cost is 7 points. If only 30 minutes remained, the puzzle and the combined plan would no longer fit."
+        ]
+      }
+    ],
+    "apply": "Pick a free half-hour. List three realistic plans and rank them. Explain the top two benefits in words. Shorten the time to 15 minutes and revise the list. Explain whether your next-best option changed.",
+    "mistake": "The cash price and the value of a missed opportunity answer different questions. A free rehearsal can take the only time available for something you care about.",
+    "practice": [
+      {
+        "q": "Two events need the same classroom at noon. What is scarce?",
+        "why": "Both plans need the same space at the same time. Renaming an event or printing a schedule leaves that limit unchanged.",
+        "answer": 1,
+        "options": [
+          "The printed schedule",
+          "Room access at noon",
+          "The number of event names"
+        ],
+        "hint": "Find the resource both plans require."
+      },
+      {
+        "q": "You have 20 minutes. Which complete task is feasible?",
+        "why": "The sketch fits with 5 minutes to spare. The other tasks exceed the limit.",
+        "answer": 1,
+        "options": [
+          "A 25-minute interview",
+          "A 15-minute sketch",
+          "A 40-minute rehearsal"
+        ],
+        "hint": "Compare each duration with the available time."
+      },
+      {
+        "q": "You choose a concert. The alternatives, each taking the same evening, are studying worth 7 points and drawing worth 4. Enter the opportunity cost in points.",
+        "why": "Studying is the higher-valued alternative. Adding to get 11 assumes both fit in that one evening.",
+        "answer": 7,
+        "hint": "Use the highest valued remaining plan."
+      },
+      {
+        "q": "A meeting moves to a time after rehearsal. You can now do both. How should you treat the meeting?",
+        "why": "The meeting remains available. The relevant cost comes from what rehearsal still prevents.",
+        "answer": 0,
+        "options": [
+          "Remove it from the lost alternatives.",
+          "Add it to every activity’s value.",
+          "Always count it as the highest cost."
+        ],
+        "hint": "Ask which benefit you lose."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A room has space for one display and five groups want it. What concept does this illustrate?",
+        "why": "The groups have more uses for the room than it can accommodate.",
+        "answer": 1,
+        "options": [
+          "A lack of preferences",
+          "Scarcity",
+          "Unlimited space"
+        ]
+      },
+      {
+        "q": "You choose an activity worth 9 points. Your only alternative is worth 6. Enter the opportunity cost in points.",
+        "why": "The 6 points belong to the alternative you lose. Nine is the chosen benefit and three is the difference between the benefits.",
+        "answer": 6
+      },
+      {
+        "q": "You choose a one-hour project. Alternatives are a 60-minute game worth 8 points or two 30-minute tasks worth 5 and 4. Scores add. What is the cost in points?",
+        "why": "The two tasks fit together and give 9. This is higher than 8. Adding all three activities would require two hours.",
+        "answer": 9
+      },
+      {
+        "q": "Why might two friends assign different costs to the same free show?",
+        "why": "Time has alternative uses. Friends may care about those uses to different degrees even at the same ticket price.",
+        "answer": 1,
+        "options": [
+          "The highest cash price always sets the cost.",
+          "They value their other plans differently.",
+          "Free events use no scarce resources."
+        ]
+      },
+      {
+        "q": "A full-hour alternative disappears because the venue closes before the decision. What should you do?",
+        "why": "A closed venue changes what is achievable. Compare the remaining options to identify the best one you would forgo.",
+        "answer": 2,
+        "options": [
+          "Keep the original ranking unchanged.",
+          "Assume all other plans have no value.",
+          "Rank the remaining feasible plans again."
+        ]
+      }
+    ],
+    "summary": "Define the decision, identify the limits, compare feasible plans and name the value of the best plan forgone.",
+    "review": "Tomorrow explain why adding mutually exclusive options exaggerates the cost. Invent two shorter options that can legitimately be combined.",
+    "refs": [
+      [
+        "Federal Reserve Bank of St. Louis · Money and missed opportunities",
+        "https://fraser.stlouisfed.org/files/docs/publications/pageone/frbsl-pageone-201910-money-missed-opportunities_ms.pdf#page=1"
+      ]
+    ]
+  },
+  {
+    "id": "valid-arguments",
+    "stage": 2,
+    "subject": "Humanities and Social Sciences",
+    "course": "Philosophy",
+    "unit": "Reasoning with claims",
+    "topic": "Validity and soundness",
+    "title": "Could the conclusion be false?",
+    "minutes": 16,
+    "difficulty": "Beginner",
+    "goals": [
+      "Separate the premises of an argument from its conclusion.",
+      "Test a deduction using a counterexample and distinguish validity from soundness."
+    ],
+    "requires": "Distinguish an observation from an inference and follow a short chain of reasons.",
+    "prereqs": [
+      "inference"
+    ],
+    "intro": "Every rehearsal room has a clock. Room 4 has a clock. Does that guarantee that Room 4 is a rehearsal room? A single possible exception can settle the question.",
+    "sections": [
+      {
+        "title": "Find the supporting statements",
+        "body": "In philosophy, an argument consists of statements offered in support of a further statement. A premise supplies a reason. The conclusion is the claim the reasons are meant to support. The word “because” often introduces a premise. The word “therefore” often introduces a conclusion.\n\nA deductive argument aims to guarantee the conclusion if its premises are true. We can evaluate the structure even when we know very little about the objects involved.",
+        "example": "“The blue case belongs in storage because every spare case belongs there and the blue case is a spare.” Which statement is the conclusion?",
+        "steps": [
+          "The claim before “because” gives the decision about the blue case.",
+          "The two following statements give the rule and identify an item that fits it.",
+          "The conclusion is that the blue case belongs in storage. It comes first in the sentence."
+        ]
+      },
+      {
+        "title": "Try to break the guarantee",
+        "body": "A deduction is valid if it is impossible for every premise to be true while the conclusion is false. A counterexample describes a possible situation that keeps all the premises true and makes the conclusion false. Finding one is enough to establish invalidity.\n\n“All A are B” lets you start with an A and infer it is a B. Knowing something is a B leaves open whether it belongs to A. Draw a small A circle inside a bigger B circle to see the extra space.",
+        "example": "Every rehearsal room has a clock. Room 4 has a clock. Must it be a rehearsal room?",
+        "steps": [
+          "Imagine that Room 4 is a cafeteria with a clock. All rehearsal rooms elsewhere also have clocks.",
+          "Both premises are true in that situation. The conclusion about Room 4 is false.",
+          "The argument is invalid. If we instead knew Room 4 was a rehearsal room, we could validly infer it had a clock."
+        ]
+      },
+      {
+        "title": "Check the premises too",
+        "body": "A sound deduction has a valid structure and true premises. You need both tests. A premise about a school policy might require a handbook. A premise about a shape may follow directly from its definition.\n\nA true conclusion by itself tells you little about how it was reached. A guess can turn out right, and a correct chain of reasoning can start from a false rule.",
+        "example": "All triangles have four sides. This figure is a triangle. Therefore it has four sides. Is the argument sound?",
+        "steps": [
+          "Assume the two premises for a moment. Under those assumptions the conclusion must follow. The structure is valid.",
+          "Now check the first premise. A triangle has exactly three sides, so this premise is false.",
+          "The argument is unsound. Replacing “four” with “three” in the premise and conclusion makes a sound argument if the figure really is a triangle."
+        ]
+      }
+    ],
+    "apply": "Write a rule for an imaginary library. Construct a valid deduction from it and a second deduction that reverses the rule. Draw an example that breaks the second argument without breaking the rule.",
+    "mistake": "Calling an argument invalid says that the reasons leave room for a false conclusion. The actual conclusion may still happen to be true.",
+    "practice": [
+      {
+        "q": "“The lamp works because its light is on.” Which part is offered as a reason?",
+        "why": "The statement after “because” supplies the reason. The first part is the claim, and price never appears.",
+        "answer": 2,
+        "options": [
+          "The lamp is expensive.",
+          "The lamp works.",
+          "Its light is on."
+        ],
+        "hint": "Find the statement introduced by “because.”"
+      },
+      {
+        "q": "All red passes allow entry. Lee has a red pass. What follows?",
+        "why": "Lee fits the rule. The rule does not specify who else may enter or which other passes work.",
+        "answer": 0,
+        "options": [
+          "Lee may enter.",
+          "Only Lee may enter.",
+          "Everyone inside has a red pass."
+        ],
+        "hint": "Apply the rule in its stated direction."
+      },
+      {
+        "q": "Every violin is an instrument. This is an instrument. Which example defeats the conclusion that it is a violin?",
+        "why": "A piano keeps the second premise true but defeats the conclusion. A violin confirms the conclusion and the book violates the premise.",
+        "answer": 1,
+        "options": [
+          "Another violin",
+          "A piano",
+          "A book that is not an instrument"
+        ],
+        "hint": "Preserve the fact that the object is an instrument."
+      },
+      {
+        "q": "A valid deduction has one false premise. Is it sound?",
+        "why": "Validity tests what would follow from the premises. Soundness adds a requirement about their actual truth.",
+        "answer": 0,
+        "options": [
+          "No, soundness requires every premise to be true.",
+          "Yes, validity guarantees all premises are true.",
+          "Yes, if its conclusion sounds persuasive."
+        ],
+        "hint": "Think of the two tests for soundness."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "“Sam is a team member. Every team member may vote. Therefore Sam may vote.” What is the conclusion?",
+        "why": "The voting permission for Sam is inferred from the two statements about membership and the rule.",
+        "answer": 1,
+        "options": [
+          "Every team member may vote.",
+          "Sam may vote.",
+          "Sam is a team member."
+        ]
+      },
+      {
+        "q": "What kind of possible situation shows a deduction is invalid?",
+        "why": "Only the first combination defeats the promised guarantee. A true conclusion in one situation proves no guarantee.",
+        "answer": 2,
+        "options": [
+          "One premise false and the conclusion true",
+          "Every premise true and the conclusion true",
+          "Every premise true and the conclusion false"
+        ]
+      },
+      {
+        "q": "All squares have four sides. Figure Q is known to be a square. Therefore Q has four sides. How should this be classified?",
+        "why": "The rule is true, the figure satisfies it by stipulation, and the conclusion must follow. Both tests pass.",
+        "answer": 2,
+        "options": [
+          "Valid with a false premise",
+          "Invalid because the conclusion is true",
+          "Valid and sound"
+        ]
+      },
+      {
+        "q": "All blue mugs are chipped. A mug is chipped. Can we conclude that the mug is blue?",
+        "why": "The first premise leaves room for other colors. A green mug is a possible counterexample, rather than a required color.",
+        "answer": 1,
+        "options": [
+          "No, every chipped mug must be green.",
+          "No, a chipped green mug could fit both premises.",
+          "Yes, any chip guarantees blue."
+        ]
+      },
+      {
+        "q": "A deduction has a true conclusion. What further information establishes soundness?",
+        "why": "The placement of the conclusion and the truth of one reason cannot establish both requirements for soundness.",
+        "answer": 0,
+        "options": [
+          "Its premises are true and its reasoning is valid.",
+          "At least one premise is true.",
+          "Its conclusion appears last."
+        ]
+      }
+    ],
+    "summary": "First identify the reasons and claim. Try to keep the reasons true while the claim fails. A sound argument also needs true premises.",
+    "review": "Tomorrow draw two nested circles and place one object in the outer ring. Use that object to explain why reversing an “all” statement can fail.",
+    "refs": [
+      [
+        "Internet Encyclopedia of Philosophy · Validity and soundness",
+        "https://iep.utm.edu/val-snd/"
+      ]
+    ]
+  },
+  {
+    "id": "suggestibility",
+    "stage": 2,
+    "subject": "Humanities and Social Sciences",
+    "course": "Psychology",
+    "unit": "Remembering events",
+    "topic": "Suggestibility and later information",
+    "title": "When a question changes a memory",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "goals": [
+      "Locate assumptions in a leading question.",
+      "Explain how later information can affect an account and how to test that possibility."
+    ],
+    "requires": "Separate observations from interpretations and distinguish association from a cause.",
+    "prereqs": [
+      "observations",
+      "causes"
+    ],
+    "intro": "After a school concert someone asks, “Which song played when the blue curtain fell?” Later, several listeners remember a blue curtain. A recording shows the curtain was gray. Where might the color have come from?",
+    "sections": [
+      {
+        "title": "Separate the event from later information",
+        "body": "Recall is bringing earlier information back to mind. A report of a memory can combine parts of the original experience with information encountered afterward. Suggestibility is the tendency for another source’s suggestion to shape what a person remembers or reports.\n\nPsychologists study the misinformation effect by examining how misleading details supplied after an event can influence later reports. A mismatch between a report and a recording does not by itself explain the cause. The person may have missed a detail at the start.",
+        "example": "An announcement describes a yellow banner. A later message calls it gold. A listener later says “gold.” What can we infer?",
+        "steps": [
+          "Put the sources in order. The original announcement came before the message, followed by the report.",
+          "Gold appears in the later message. Its wording could have shaped the listener’s report.",
+          "The sequence alone cannot establish the cause. The listener might have considered yellow and gold similar from the beginning."
+        ]
+      },
+      {
+        "title": "Ask without supplying an answer",
+        "body": "A leading question steers someone toward an answer. It can hide an assumption, a claim treated as already settled. An open question gives the person room to describe an event in their own words.\n\nAsk first what the person remembers, then ask about details they already mentioned. Allow “I don’t know.” This reduces one opportunity to introduce misleading details. It cannot recover a perfect record of the event.",
+        "example": "Rewrite “How loud was the whistle near the exit?” when no whistle has been confirmed.",
+        "steps": [
+          "The question assumes a whistle sounded and places it near an exit.",
+          "Ask “What sounds, if any, do you remember?” This allows a person to report silence or a different sound.",
+          "If the person mentions a whistle, ask what they remember about its location."
+        ]
+      },
+      {
+        "title": "Design a fair comparison",
+        "body": "A comparison group gives researchers a baseline, a result to compare with the group that received a suggestion. In a simple experiment, chance can assign participants to groups so the researchers do not deliberately sort them by memory skill. Both groups see the same event and later answer the same final question.\n\nThe planned difference is what each group hears between the event and the final question. Comparing reports helps researchers test an effect of wording. A difference can also occur by chance. Larger repeated studies help assess that uncertainty.",
+        "example": "In a fictional study, two groups of 20 watch a silent film with no bicycle. One group hears a bicycle mentioned afterward. Seven of them report one, compared with two in the other group. What do the counts suggest?",
+        "steps": [
+          "Both groups have the same size, so the counts can be compared directly.",
+          "Seven reports versus two means five more reports in the group that heard the suggestion.",
+          "The pattern supports a possible influence of wording. It cannot tell us why any particular individual gave that answer."
+        ]
+      }
+    ],
+    "apply": "Use a fictional scene from a story. Write two questions with hidden assumptions and underline the supplied details. Rewrite both as open questions. Keep the exercise on paper.",
+    "mistake": "A sincere person can remember a detail inaccurately. An error alone provides no evidence that the person knowingly invented the detail.",
+    "practice": [
+      {
+        "q": "“When did the green light blink?” What color does this question supply?",
+        "why": "The word “green” supplies a color before the person has described any light.",
+        "answer": [
+          "green"
+        ],
+        "hint": "Find the adjective before “light.”"
+      },
+      {
+        "q": "Which is the most open first question after a performance?",
+        "why": "The first question leaves the details open. The other questions assume an error or damaged equipment.",
+        "answer": 0,
+        "options": [
+          "What do you remember about the show?",
+          "Which singer missed the final note?",
+          "Was the broken microphone heavy?"
+        ],
+        "hint": "Choose the question that supplies the fewest details."
+      },
+      {
+        "q": "Both groups watch one scene. Only one group hears a misleading caption. What is the planned difference?",
+        "why": "The scene and final test stay the same, leaving exposure to the caption as the planned change.",
+        "answer": 1,
+        "options": [
+          "The wording of the identical final test",
+          "The caption they hear",
+          "The event they watch"
+        ],
+        "hint": "Look between the event and final test."
+      },
+      {
+        "q": "A report disagrees with a video. Which conclusion is supported?",
+        "why": "Disagreement is observable. Intent and the cause of a memory difference need separate evidence.",
+        "answer": 1,
+        "options": [
+          "The speaker must be dishonest.",
+          "The two accounts differ on a detail.",
+          "Another person definitely changed the memory."
+        ],
+        "hint": "Stay with what the comparison establishes."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A later article incorrectly mentions a bell. A reader then remembers a bell at the event. Which effect is a possible explanation?",
+        "why": "A misleading detail appeared after the event. It could have influenced the report. No experimental groups were described.",
+        "answer": 0,
+        "options": [
+          "The misinformation effect",
+          "Perfect recall of every detail",
+          "The effect of random group assignment"
+        ]
+      },
+      {
+        "q": "Which question assumes that an object was missing?",
+        "why": "Asking when a disappearance happened presumes it happened. The other questions allow the notebook to be present.",
+        "answer": 0,
+        "options": [
+          "When did the notebook disappear?",
+          "What was on the desk?",
+          "What, if anything, changed?"
+        ]
+      },
+      {
+        "q": "Why include a group that hears no misleading detail?",
+        "why": "The group provides a baseline. Errors can occur in either group, so the original event should stay the same.",
+        "answer": 0,
+        "options": [
+          "To estimate how often the report occurs without that suggestion",
+          "To guarantee that everyone in that group remembers perfectly",
+          "To make the two groups watch different events"
+        ]
+      },
+      {
+        "q": "Two groups of 30 see the same clip. Nine people in the suggestion group report a nonexistent hat, compared with four in the comparison group. How many extra reports were there?",
+        "why": "Subtract the comparison count from the suggestion count. Nine minus four is five. Adding would answer a different question about total reports.",
+        "answer": 5
+      },
+      {
+        "q": "What would make a study of wording harder to interpret?",
+        "why": "A second difference in the film offers another explanation for any difference in reports. Common questions and chance assignment help make the comparison fairer.",
+        "answer": 0,
+        "options": [
+          "One group also watches a much longer version of the clip.",
+          "Participants are assigned to groups by chance.",
+          "Both groups answer the same final question."
+        ]
+      }
+    ],
+    "summary": "Later information may shape recall. Open wording reduces suggestion. Fair comparisons help estimate the effect of wording across groups.",
+    "review": "Tomorrow rewrite “Where did the broken lamp fall?” without assuming a lamp, damage or a fall. Explain which details you removed.",
+    "refs": [
+      [
+        "OpenStax Psychology 2e · Problems with memory",
+        "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+      ]
+    ]
+  },
+  {
+    "id": "social-norms",
+    "stage": 2,
+    "subject": "Humanities and Social Sciences",
+    "course": "Sociology",
+    "unit": "Culture and groups",
+    "topic": "Norms and sanctions",
+    "title": "How does a group teach an unwritten rule?",
+    "minutes": 14,
+    "difficulty": "Beginner",
+    "goals": [
+      "Identify a shared expectation using evidence of people’s reactions.",
+      "Classify a social response as formal or informal and positive or negative."
+    ],
+    "requires": "Describe observed behavior and distinguish it from an interpretation.",
+    "prereqs": [
+      "observations"
+    ],
+    "intro": "At the first meeting of a chess club, every player puts the pieces back. One person leaves a board untouched. A teammate silently points to the box. What does the gesture help you understand?",
+    "sections": [
+      {
+        "title": "Distinguish patterns from expectations",
+        "body": "Sociology studies life in groups. A social norm is a shared expectation about how people should behave in a particular setting. A repeated pattern can be a clue. How people respond to exceptions offers stronger evidence of an expectation.\n\nConsider a club where everyone arrives by the same bus. The timetable alone might explain their arrival time. If members also remind one another to be ready by a certain minute, there is evidence of an expectation.",
+        "example": "Everyone in a rehearsal sits in a circle. What extra observation would support the idea that this is a norm?",
+        "steps": [
+          "First consider an alternative explanation. Perhaps the chairs were arranged in a circle before anyone arrived.",
+          "Now imagine someone moves a chair away and others invite them to rejoin the circle.",
+          "The response suggests members expect the circle. Ask about the reason before claiming to know why it matters."
+        ]
+      },
+      {
+        "title": "Identify encouragement and disapproval",
+        "body": "A sanction is a social response that encourages or discourages behavior. A positive sanction rewards an action. A negative sanction expresses disapproval or imposes a penalty. A smile, criticism or a formal award can each communicate an expectation.\n\nPositive and negative describe the direction of the response. A group can reward a harmful custom or criticize an admirable action. Classifying the response and evaluating its fairness are separate tasks.",
+        "example": "A club applauds a member for putting materials away. Another member is criticized for leaving a mess. What expectation do both reactions reinforce?",
+        "steps": [
+          "Identify what each person did with the materials.",
+          "Applause rewards tidying. Criticism discourages leaving a mess.",
+          "Both suggest the group expects members to tidy the space."
+        ]
+      },
+      {
+        "title": "Ask who is acting and in what capacity",
+        "body": "A formal sanction comes through an official role or procedure. An informal sanction comes through ordinary interaction. This is a second dimension. Either kind can reward or discourage behavior.\n\nThe same person can act in different roles. A coach may issue an official penalty under a team rule or offer a personal word of appreciation. Look at how the response works, beyond the person’s job title.",
+        "example": "A school issues an official service certificate and a friend privately says thanks. How do the responses compare?",
+        "steps": [
+          "Both recognize the same helpful action, so both are positive.",
+          "The school uses an official process. Its certificate is a formal positive sanction.",
+          "The friend responds personally. The thanks are an informal positive sanction."
+        ]
+      }
+    ],
+    "apply": "Invent a club and one shared expectation. Draw a two-by-two table with formal and informal columns and reward and disapproval rows. Give a distinct example in each cell and explain what behavior it encourages.",
+    "mistake": "Frequent behavior may reflect convenience. Look for reminders, official rules or reactions to departures before inferring a shared expectation.",
+    "practice": [
+      {
+        "q": "Which example directly states a norm?",
+        "why": "Only the expectation describes how people should act. The counts describe patterns or resources.",
+        "answer": 1,
+        "options": [
+          "Eight members came by bus.",
+          "Members are expected to return equipment.",
+          "The club has six tables."
+        ],
+        "hint": "Look for expected behavior."
+      },
+      {
+        "q": "A teammate smiles in appreciation when you share notes. What kind of sanction is this?",
+        "why": "The smile is a personal reward. The response involves neither an official process nor disapproval.",
+        "answer": 1,
+        "options": [
+          "Informal negative",
+          "Informal positive",
+          "Formal positive"
+        ],
+        "hint": "Ask whether the action is rewarded and whether a procedure was used."
+      },
+      {
+        "q": "A league applies its published penalty for a late entry. Which description fits?",
+        "why": "A published procedure is official and the penalty discourages late entries.",
+        "answer": 2,
+        "options": [
+          "Informal negative",
+          "Formal positive",
+          "Formal negative"
+        ],
+        "hint": "Classify authority and direction separately."
+      },
+      {
+        "q": "What would best distinguish a shared expectation from an accidental pattern?",
+        "why": "Reminders communicate what members think others should do. A coincidental similarity is weaker evidence.",
+        "answer": 1,
+        "options": [
+          "The room has four windows.",
+          "Members remind newcomers of the expected action.",
+          "Members wear similar shoes on one day."
+        ],
+        "hint": "Look for a reaction or instruction."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is a sanction in the sociological sense used here?",
+        "why": "A sanction is tied to a behavior and the response it receives. Objects and counts alone have no such role.",
+        "answer": 2,
+        "options": [
+          "A count of how many people attended",
+          "Any object belonging to a group",
+          "A response that rewards or discourages behavior"
+        ]
+      },
+      {
+        "q": "An official board awards a medal through its published recognition program. Which classification fits?",
+        "why": "The award is a reward and the board follows an official process.",
+        "answer": 1,
+        "options": [
+          "Informal positive",
+          "Formal positive",
+          "Formal negative"
+        ]
+      },
+      {
+        "q": "Friends express disapproval when a member interrupts. Which classification fits?",
+        "why": "Disapproval discourages interruption. The friends act personally without an official process.",
+        "answer": 1,
+        "options": [
+          "Formal negative",
+          "Informal negative",
+          "Formal positive"
+        ]
+      },
+      {
+        "q": "A team rewards a custom that harms some members. Can the reward be a positive sanction?",
+        "why": "The term describes encouragement. The ethical quality of the custom needs a separate evaluation.",
+        "answer": 0,
+        "options": [
+          "Yes, it rewards an action even if the custom is harmful.",
+          "Only if every member approves of the custom.",
+          "No, positive always means ethically good."
+        ]
+      },
+      {
+        "q": "A coach privately thanks a player as a friend and later issues an official award. What changes?",
+        "why": "Both are rewards. The change is whether the coach uses an official procedure.",
+        "answer": 0,
+        "options": [
+          "The response goes from informal to formal.",
+          "Both responses must be formal because the person is a coach.",
+          "The response goes from positive to negative."
+        ]
+      }
+    ],
+    "summary": "A norm is an expectation. A sanction responds to behavior. Classify the response by whether it rewards or discourages and whether it uses official procedures.",
+    "review": "Tomorrow classify a friend’s compliment and an official warning. Change one feature of each example while holding the other feature fixed.",
+    "refs": [
+      [
+        "OpenStax Introduction to Sociology 3e · Deviance and control",
+        "https://openstax.org/books/introduction-sociology-3e/pages/7-1-deviance-and-control"
+      ]
+    ]
+  }
+]

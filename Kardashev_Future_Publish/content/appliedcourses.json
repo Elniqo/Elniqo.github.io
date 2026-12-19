@@ -1,0 +1,1129 @@
+[
+  {
+    "id": "design-brief",
+    "stage": 3,
+    "subject": "Engineering",
+    "course": "Engineering fundamentals",
+    "unit": "Designing to a need",
+    "topic": "Criteria and constraints",
+    "title": "Can a paper sign pass a fair test?",
+    "minutes": 25,
+    "difficulty": "Beginner",
+    "goals": [
+      "Turn a need into measurable requirements.",
+      "Use trials to choose between designs and propose a fair revision."
+    ],
+    "requires": "Compare whole numbers and describe how to hold test conditions steady.",
+    "prereqs": [
+      "fair-tests",
+      "reading-data"
+    ],
+    "intro": "Visitors at a science fair keep asking which exhibit is next. A sheet lying flat is hard to read from the aisle. You need a sign that stands on its own, even when the rest of the display takes up most of the table.",
+    "sections": [
+      {
+        "title": "Decide what counts as success",
+        "body": "A design brief describes who needs something, what it must do and what limits apply. A criterion is a quality you can judge. A constraint places a limit on what you can use or do. Make both specific enough for a second person to run the same test. A target can include a minimum score, such as “succeeds in at least two out of three trials.”",
+        "example": "Rewrite “make a good little sign” as a testable brief.",
+        "steps": [
+          "Name the users. Visitors need to read the exhibit number without picking up the sign.",
+          "Make the criterion observable. The number must face the aisle and the sign must stand unsupported for at least 20 seconds.",
+          "Limit the resources. Use a single sheet, no tape, and a base no deeper than 10 cm. The base is where the sign rests on the table."
+        ]
+      },
+      {
+        "title": "Build a comparison you can trust",
+        "body": "A prototype is a model made to answer a design question. Decide in advance which conditions to keep fixed. If you test one shape on carpet and another on polished wood, you cannot tell whether the shape or the surface explains a difference. Record all trials, including early falls.",
+        "example": "Two signs must remain standing for at least 20 seconds in at least two of three trials. Which meets the time target?",
+        "steps": [
+          "Time each trial until a fall or a stop at 20 seconds. Keep paper size, table and starting position the same.",
+          "Sign A lasts 20, 6 and 20 seconds. It meets the target twice. Sign B lasts 18, 19 and 19 seconds. It meets the target zero times.",
+          "A meets this particular rule. The stop time prevents a claim about how much longer A could stand."
+        ]
+      },
+      {
+        "title": "Revise one decision",
+        "body": "A trade-off occurs when improving one quality costs another. First reject prototypes that break a required limit. Compare the remaining designs using your criteria. Iterate means to repeat a design cycle, using evidence to decide what to change next.",
+        "example": "The steady sign has a 12 cm base. The space limit is 10 cm. What should the designer report?",
+        "steps": [
+          "It passes the time test but exceeds the depth limit by 12 − 10 = 2 cm. A successful time trial cannot erase that failure.",
+          "Try moving the bottom fold inward to reduce depth. Record the new depth before retesting.",
+          "Repeat the same time trials. A narrower base may change stability, so the old times cannot be copied forward."
+        ]
+      }
+    ],
+    "apply": "Make a paper exhibit sign. Mark a large number near the top and fold the paper into a tent. If you have no ruler, mark the allowed depth with a strip of paper before starting. Compare two fold positions on the same table. Aim to keep the number visible, stay within the depth and stand for 20 seconds in at least two of three trials. Record six results, circle the failures and write one next change with a reason.",
+    "mistake": "A prototype that fails can give useful evidence. If both designs fail, report the unmet condition and test a revision instead of declaring a winner.",
+    "practice": [
+      {
+        "q": "Which requirement can another team measure directly?",
+        "why": "A ruler can settle whether the base fits. Confidence and quality need agreed definitions.",
+        "answer": 1,
+        "options": [
+          "The sign looks confident.",
+          "The base is at most 8 cm deep.",
+          "The sign is ideal."
+        ],
+        "hint": "Look for a cutoff and unit."
+      },
+      {
+        "q": "A base must be at most 9 cm deep. A prototype is 11 cm deep. By how many centimeters does it exceed the limit?",
+        "why": "Subtract the allowance from the actual depth. The excess is 11 − 9 = 2 cm.",
+        "answer": 2,
+        "hint": "Find the difference."
+      },
+      {
+        "q": "The target is at least 15 seconds. Times are 14, 15 and 18 seconds. How many trials pass?",
+        "why": "Both 15 and 18 qualify. The phrase “at least” includes equality.",
+        "answer": 2,
+        "hint": "Check each time separately."
+      },
+      {
+        "q": "A new fold and thicker paper are introduced together. Why repeat the test with the old paper?",
+        "why": "Keeping the paper fixed makes the fold the planned difference. It tells you nothing in advance about success.",
+        "answer": 0,
+        "options": [
+          "To isolate the fold change",
+          "To guarantee a pass",
+          "To avoid recording falls"
+        ],
+        "hint": "Which feature did you intend to test?"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A team must use only one sheet. Which part of the brief is this?",
+        "why": "The rule limits resources. It describes neither a measured outcome nor a visitor.",
+        "answer": 2,
+        "options": [
+          "A test result",
+          "A user description",
+          "A material constraint"
+        ]
+      },
+      {
+        "q": "A stand must last at least 30 seconds in three of four trials. Which record passes?",
+        "why": "The first record reaches 30 three times. The second passes twice and the last never reaches 30.",
+        "answer": 0,
+        "options": [
+          "30, 32, 28, 30",
+          "45, 20, 25, 40",
+          "29, 29, 29, 29"
+        ]
+      },
+      {
+        "q": "A stand fits exactly within the 7 cm maximum, but the number faces the wall. It must face the aisle. Does it meet the full brief?",
+        "why": "Every required condition matters. Being exactly at the depth limit is allowed, while the wrong orientation fails.",
+        "answer": 1,
+        "options": [
+          "Yes, it fits.",
+          "No, the facing direction fails.",
+          "Yes, if the paper is thick."
+        ]
+      },
+      {
+        "q": "A wider support improves stability but leaves less table space. What does this illustrate?",
+        "why": "The two desired features compete. No evidence indicates a broken timer.",
+        "answer": 2,
+        "options": [
+          "A timer error",
+          "An identical trial",
+          "A trade-off"
+        ]
+      },
+      {
+        "q": "Testing stops after 25 seconds. A prototype is still upright. What does the trial establish?",
+        "why": "The observation ends at the cutoff. Neither the eventual fall time nor future performance is known.",
+        "answer": 0,
+        "options": [
+          "It stood for at least 25 seconds.",
+          "It would last exactly 25 seconds.",
+          "It will always pass."
+        ]
+      }
+    ],
+    "summary": "Set the limits first. Build a model, run comparable tests and use the whole brief to decide what to revise.",
+    "review": "Tomorrow, write a brief for a pencil holder. Include one user, a measurable criterion, a resource constraint and a repeatable trial.",
+    "refs": [
+      [
+        "NASA JPL · The engineering design process",
+        "https://www.jpl.nasa.gov/edu/resources/image/engineering-design-process-flow-chart/"
+      ]
+    ]
+  },
+  {
+    "id": "levers",
+    "stage": 3,
+    "subject": "Engineering",
+    "course": "Mechanical engineering",
+    "unit": "Machines that turn",
+    "topic": "Torque and balance",
+    "title": "Where should the pivot go?",
+    "minutes": 24,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Calculate the turning effect of a perpendicular force.",
+      "Balance two loads and explain how the support holds them up."
+    ],
+    "requires": "Multiply decimals, compare ratios and recognize a force measured in newtons.",
+    "prereqs": [
+      "decimals",
+      "forces"
+    ],
+    "intro": "A light object far from a pivot can balance a heavy object nearby. Picture a model seesaw with a 6-newton load on one side and a 2-newton load on the other. Can the smaller one keep its end from rising?",
+    "sections": [
+      {
+        "title": "Measure from the turning point",
+        "body": "A lever is a rigid bar that turns around a support called a pivot or fulcrum. Torque describes the turning effect of a force about a point. The lever arm is the shortest distance from the pivot to the straight line along which the force acts. For a horizontal bar and a vertical force, this distance is simply the horizontal separation. A force applied through the pivot has zero lever arm.",
+        "example": "A 10-newton force pulls down 0.30 meters to the right of a pivot. Find the torque.",
+        "steps": [
+          "A newton (N) measures force. The force is perpendicular to the bar, so the full 0.30 meters counts.",
+          "Multiply the force by the lever arm. The turning effect is 10 × 0.30 = 3 newton-meters (N·m).",
+          "The right side tends to move down. Viewed on the page, that turn is clockwise, like the hands of a clock."
+        ]
+      },
+      {
+        "title": "Match opposing turns",
+        "body": "Use a fixed pivot and a light bar whose own weight has negligible turning effect. A downward force on the left turns the bar counterclockwise. A downward force on the right turns it clockwise. Starting from rest, the bar stays level if the two turning effects cancel and the support balances the vertical forces.",
+        "example": "A 6 N load acts 0.20 m to the left. Where should a 2 N load act on the right?",
+        "steps": [
+          "The left torque is 6 × 0.20 = 1.20 N·m counterclockwise.",
+          "For the right torque to equal 1.20 N·m, divide by its force. The required arm is 1.20 ÷ 2 = 0.60 m.",
+          "Check that 2 × 0.60 = 1.20. One-third the force needs three times the arm."
+        ]
+      },
+      {
+        "title": "Check the support as well",
+        "body": "Zero net torque prevents a change in turning speed. Zero net force prevents the whole object from accelerating in a straight line. A stationary design needs both. The pivot can push upward and still produce zero torque about itself because that push passes through the pivot.",
+        "example": "Two downward loads of 8 N and 4 N are 0.25 m left and 0.50 m right of the pivot. Ignore the bar’s weight.",
+        "steps": [
+          "The moments, another name for torques, are 8 × 0.25 = 2 and 4 × 0.50 = 2 N·m, in opposite directions.",
+          "Add the downward forces. The support must push up with 8 + 4 = 12 N to keep the bar at rest.",
+          "If the right load moves closer to the pivot, its torque decreases. The left side now tends to go down."
+        ]
+      }
+    ],
+    "apply": "Sketch a 1 m balance beam with marks every 0.1 m and a central pivot. Use downward loads of 2 N and 4 N. Draw two different balanced layouts on paper. Beside each, write the two products and the upward support force. A successful plan fits within 0.5 m per side and cancels both torque and force. For a check, the 2 N load could sit 0.4 m out while the 4 N load sits 0.2 m out.",
+    "mistake": "A force’s distance from the end of the bar is irrelevant unless the end is the pivot. A slanted force requires the perpendicular lever arm. The whole bar length can exaggerate the torque.",
+    "practice": [
+      {
+        "q": "A vertical 5 N force acts 0.4 m from the pivot on a horizontal bar. Find the torque magnitude in N·m.",
+        "why": "The arm is 0.4 m. Multiplying by 5 N gives 2 N·m.",
+        "answer": 2,
+        "hint": "Use force times perpendicular distance."
+      },
+      {
+        "q": "A 7 N downward force acts directly through the pivot. Find its torque magnitude in N·m.",
+        "why": "The arm is zero. Even a large push through the turning point contributes no torque about it.",
+        "answer": 0,
+        "hint": "How far is the line of action from the pivot?"
+      },
+      {
+        "q": "The left side has 3 N·m of torque. A 6 N vertical force on the right must balance it. How long should its arm be in meters?",
+        "why": "The product must be 3. Divide 3 by 6 to obtain 0.5 m.",
+        "answer": 0.5,
+        "hint": "Find the missing factor."
+      },
+      {
+        "q": "The left downward load produces 4 N·m and the right produces 3 N·m. Which side tends to descend?",
+        "why": "The larger counterclockwise effect leaves a net 1 N·m toward the left side going down.",
+        "answer": 1,
+        "options": [
+          "Right",
+          "Left",
+          "Neither"
+        ],
+        "hint": "Compare the two turning effects."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "On a level bar, a downward 12 N force acts 0.25 m to the right. What is the torque magnitude in N·m?",
+        "why": "One quarter of 12 is 3. The right end tends downward.",
+        "answer": 3
+      },
+      {
+        "q": "If a perpendicular force stays fixed and its arm triples, what happens to torque?",
+        "why": "Torque is a product. Tripling one factor with the other fixed triples the result.",
+        "answer": 2,
+        "options": [
+          "It falls to one-third.",
+          "It stays the same.",
+          "It triples."
+        ]
+      },
+      {
+        "q": "What downward force in newtons at 0.6 m right balances 9 N at 0.2 m left?",
+        "why": "The left torque is 1.8 N·m. Dividing 1.8 by 0.6 m gives 3 N.",
+        "answer": 3
+      },
+      {
+        "q": "A weightless bar is balanced at rest with two downward loads of 9 N and 3 N. What upward support force in newtons is required?",
+        "why": "Both loads point down. Their sum is 12 N, even though their torques cancel.",
+        "answer": 12
+      },
+      {
+        "q": "Why can the pivot provide support without turning the bar about that point?",
+        "why": "Only its line of action through the pivot makes the arm zero. An upward push off center can turn a bar.",
+        "answer": 0,
+        "options": [
+          "The support force has zero lever arm.",
+          "The support force is always zero.",
+          "All upward forces have zero torque."
+        ]
+      }
+    ],
+    "summary": "A turning effect depends on force, perpendicular distance and direction. Stationary balance requires both opposing torques and opposing forces to cancel.",
+    "review": "Redraw the example from memory. Move one load to half its arm and predict which side descends before calculating.",
+    "refs": [
+      [
+        "OpenStax · College Physics, statics and torque",
+        "https://openstax.org/books/college-physics/pages/9-section-summary"
+      ],
+      [
+        "OpenStax · The second condition for equilibrium",
+        "https://openstax.org/books/college-physics/pages/9-2-the-second-condition-for-equilibrium"
+      ]
+    ]
+  },
+  {
+    "id": "circuits",
+    "stage": 3,
+    "subject": "Engineering",
+    "course": "Electrical engineering",
+    "unit": "Modeling current paths",
+    "topic": "Series and parallel resistance",
+    "title": "What changes when a circuit branches?",
+    "minutes": 26,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Distinguish voltage, current and resistance in an ideal circuit.",
+      "Trace a single path and compare it with two parallel paths using Ohm’s law."
+    ],
+    "requires": "Divide whole numbers and add simple fractions or decimals. All circuit work is on paper.",
+    "prereqs": [
+      "fractions",
+      "decimals"
+    ],
+    "intro": "Two equal resistors can draw very different currents depending on the paths between them. Imagine tracing each route in a sketch with your finger. How many ways can charge go from one side of the source to the other?",
+    "sections": [
+      {
+        "title": "Read a single loop",
+        "body": "Electric charge is a property carried by particles such as electrons. Current is the rate at which charge crosses a point, measured in amperes (A). Voltage measures the difference in electrical potential energy per unit charge between two points, in volts (V). A resistor opposes current. Resistance is measured in ohms (Ω). We model an ideal source with fixed voltage, connecting lines with negligible resistance and resistors whose resistance stays constant.",
+        "example": "A single 6 Ω resistor spans a 3 V source in a complete loop. What current flows?",
+        "steps": [
+          "For this model Ohm’s law says voltage equals current times resistance. To find the current, divide voltage by resistance.",
+          "The current is 3 ÷ 6 = 0.5 A. Check by multiplying 0.5 × 6 = 3 V.",
+          "At fixed voltage, doubling the resistance halves the current because the same voltage now has twice the opposition."
+        ]
+      },
+      {
+        "title": "Follow one route in series",
+        "body": "Series components are connected one after another along a path with no branch between them. In steady operation, charge does not pile up inside a resistor. The same amount per second passes each one. The voltage drops, or reductions in electric potential along the path, add up to the source voltage. With the same current in each resistor, their resistances add.",
+        "example": "A 2 Ω and a 4 Ω resistor are in series across 3 V. Find the current and both voltage drops.",
+        "steps": [
+          "Add the resistances to obtain 6 Ω. The current in both is 3 ÷ 6 = 0.5 A.",
+          "Multiply the shared current by each resistance. The drops are 0.5 × 2 = 1 V and 0.5 × 4 = 2 V.",
+          "Their sum is 3 V. The resistor with more resistance takes a larger share of the voltage drop."
+        ]
+      },
+      {
+        "title": "Compare separate branches",
+        "body": "Parallel branches connect the same pair of points. Each branch has the full voltage between those points. Charge can take either route. In steady operation, the incoming current equals the sum of the branch currents. Otherwise charge would accumulate at the split.",
+        "example": "Place 6 Ω and 12 Ω on separate branches across 3 V. How much current does the source provide?",
+        "steps": [
+          "Both branches see 3 V. The first draws 3 ÷ 6 = 0.5 A and the second draws 3 ÷ 12 = 0.25 A.",
+          "Add the currents to get 0.75 A. The smaller resistance carries the larger share.",
+          "The equivalent resistance is the single resistance that would draw that same total current. Divide 3 by 0.75 to get 4 Ω, less than either individual resistance."
+        ]
+      }
+    ],
+    "apply": "Use sketches only. Label two source points 4 V apart. Draw a route through two 8 Ω resistors in series, then a second diagram with one 8 Ω resistor on each parallel route. Write each branch current and the source current. Check that the series drops add to 4 V and the parallel currents add to 1 A. The series source current should be 0.25 A. Explain the difference without handling any equipment.",
+    "mistake": "Current does not get used up along a steady series path. The resistors transfer electrical energy to their surroundings while charge continues through the loop. Real sources have limits, so these ideal calculations describe a paper model.",
+    "practice": [
+      {
+        "q": "A 10 Ω resistor spans 5 V. What current flows in amperes?",
+        "why": "Current equals voltage divided by resistance, so 5 ÷ 10 = 0.5 A.",
+        "answer": 0.5,
+        "hint": "Put the voltage on top of the fraction."
+      },
+      {
+        "q": "Two resistors of 3 Ω and 7 Ω share a single unbranched loop. Find their total resistance in ohms.",
+        "why": "Both oppose the same current, giving 3 + 7 = 10 Ω.",
+        "answer": 10,
+        "hint": "There is only one route."
+      },
+      {
+        "q": "A 0.25 A current crosses an 8 Ω resistor. What is the voltage drop in volts?",
+        "why": "Multiply current by resistance. A quarter of 8 gives 2 V.",
+        "answer": 2,
+        "hint": "Use the multiplication form of Ohm’s law."
+      },
+      {
+        "q": "Two parallel paths carry 0.3 A and 0.2 A. Find the incoming current in amperes.",
+        "why": "Conservation of charge requires 0.3 + 0.2 = 0.5 A before the split.",
+        "answer": 0.5,
+        "hint": "Reunite the two streams of charge."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which quantity is measured in ohms?",
+        "why": "Resistance measures opposition to current in ohms. Volts measure voltage and amperes measure current.",
+        "answer": 2,
+        "options": [
+          "Voltage",
+          "Current",
+          "Resistance"
+        ]
+      },
+      {
+        "q": "A 6 V source drives 4 Ω and 8 Ω in series. Find the current in amperes.",
+        "why": "There is one route with 12 Ω total resistance. Divide 6 by 12 to get 0.5 A.",
+        "answer": 0.5
+      },
+      {
+        "q": "Two different resistors form parallel paths directly across a 5 V source. What voltage in volts spans the larger resistor?",
+        "why": "Each branch connects the same source points, so both have the full 5 V. The currents differ.",
+        "answer": 5
+      },
+      {
+        "q": "A 2 V source spans two parallel 4 Ω resistors. What total current in amperes does it supply?",
+        "why": "Each branch carries 2 ÷ 4 = 0.5 A. Together they draw 1 A.",
+        "answer": 1
+      },
+      {
+        "q": "In a steady series path, the current measured just before a resistor is 0.4 A. What current in amperes leaves it?",
+        "why": "Charge cannot accumulate indefinitely. In a steady single path, the current entering equals the current leaving.",
+        "answer": 0.4
+      }
+    ],
+    "summary": "Trace the paths first. Series resistors share current and divide voltage. Parallel branches share voltage and divide current. Check the sums against the source.",
+    "review": "Tomorrow redraw both 8 Ω arrangements. Cover the current values and explain which quantities have to agree before doing any arithmetic.",
+    "refs": [
+      [
+        "OpenStax · Resistors in series and parallel",
+        "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel"
+      ],
+      [
+        "OpenStax · Physics, electrical circuits",
+        "https://openstax.org/books/physics/pages/19-section-summary"
+      ]
+    ]
+  },
+  {
+    "id": "glide",
+    "stage": 3,
+    "subject": "Engineering",
+    "course": "Aerospace engineering",
+    "unit": "Flight without thrust",
+    "topic": "Glide ratio",
+    "title": "Which glider makes better use of height?",
+    "minutes": 22,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Compare horizontal travel per meter of height lost.",
+      "Connect a steady glide in still air to lift and drag, and identify limits of the model."
+    ],
+    "requires": "Divide distances in the same units and compare ratios. Recognize a force as a push or pull.",
+    "prereqs": [
+      "ratios",
+      "forces"
+    ],
+    "intro": "One paper glider travels farther across a drawing than another, but it starts twice as high. How do you compare both designs on equal terms?",
+    "sections": [
+      {
+        "title": "Draw a triangle around the path",
+        "body": "Imagine a glider traveling straight ahead and descending toward level ground. Mark the horizontal distance along the ground and the vertical height lost. The sloping flight path is a third length. Glide ratio is horizontal distance divided by height lost. Use the same unit for each measurement so the units cancel.",
+        "example": "A model travels 15 m horizontally as it loses 3 m of height. How should you describe its glide?",
+        "steps": [
+          "Put forward distance over vertical drop. Divide 15 m by 3 m to get 5.",
+          "Write the ratio as 5 to 1. Each meter lost buys five meters of horizontal travel in this model.",
+          "On a drawing with equal scales, a higher ratio produces a shallower descending line."
+        ]
+      },
+      {
+        "title": "Separate the forces",
+        "body": "Weight acts down toward Earth. Air pushes on the glider too. Split its aerodynamic force into lift, perpendicular to the direction of travel through the air, and drag, opposite that travel. A steady straight glide has constant speed and direction. Its forces balance even as it loses height.",
+        "example": "Why does the ratio of lift to drag matter in a steady glide through still air?",
+        "steps": [
+          "The forward-and-down path and a horizontal line form a right triangle with the vertical drop.",
+          "Draw lift and drag tip to tail. Their sum points up to balance weight. Rotating the path triangle a quarter turn gives the same set of angles as this force triangle.",
+          "Matching sides are proportional. Horizontal travel divided by drop equals lift divided by drag. With 12 N lift and 2 N drag, the model predicts a glide ratio of 6 to 1."
+        ]
+      },
+      {
+        "title": "Compare like conditions",
+        "body": "If the ratio stays fixed, multiplying the height loss by the ratio predicts horizontal travel. This works as a simplified design comparison. A wind, a turn or a changing speed can alter the relation between forces and ground distance. Distance alone also tells you little about time in the air.",
+        "example": "Model A travels 18 m while losing 3 m. Model B travels 24 m while losing 6 m. Compare them for a common 4 m drop.",
+        "steps": [
+          "A covers 18 ÷ 3 = 6 m horizontally per meter lost. B covers 24 ÷ 6 = 4 m.",
+          "For a 4 m loss, A would cover 6 × 4 = 24 m and B would cover 4 × 4 = 16 m.",
+          "B traveled farther in the original drawing because it had more height to spend. Under the common condition A goes farther."
+        ]
+      }
+    ],
+    "apply": "Make a graph on paper with one square per meter horizontally and vertically. Start two gliders 4 squares above a baseline. Give them ratios of 3 to 1 and 5 to 1. Mark a point after each meter of descent, then join each set of points. Your drawings should meet the baseline 12 and 20 squares from the start. Label one condition that could change real results. This is a scale drawing exercise only.",
+    "mistake": "The slanted line joining the start and end is longer than the horizontal distance. Substituting its length would overstate the glide ratio. Real aircraft performance requires much more information.",
+    "practice": [
+      {
+        "q": "A drawing shows 21 m forward and 3 m down. How many meters forward per meter down?",
+        "why": "The quotient 21 ÷ 3 gives 7. The reverse division describes drop per forward meter.",
+        "answer": 7,
+        "hint": "Use forward travel as the numerator."
+      },
+      {
+        "q": "At a constant ratio of 8 to 1, what horizontal distance in meters corresponds to 2.5 m lost?",
+        "why": "Each meter of loss gives 8 m forward. Multiply 8 by 2.5 to get 20.",
+        "answer": 20,
+        "hint": "Scale the travel by the available drop."
+      },
+      {
+        "q": "Which force points against motion through the air?",
+        "why": "Drag opposes the motion through the air. Weight acts downward and lift acts across the motion.",
+        "answer": 1,
+        "options": [
+          "Weight",
+          "Drag",
+          "Lift"
+        ],
+        "hint": "Which air force resists forward travel?"
+      },
+      {
+        "q": "For equal drops, which ratio gives the shallower path?",
+        "why": "Seven horizontal units spread the same loss over the longest distance.",
+        "answer": 2,
+        "options": [
+          "3 to 1",
+          "5 to 1",
+          "7 to 1"
+        ],
+        "hint": "Compare the amount of forward travel."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A model drops 2 m while traveling 1,000 cm horizontally. There are 100 cm in a meter. What is its forward distance per unit of drop?",
+        "why": "Convert 1,000 cm to 10 m and divide by 2 m. Mixing units would inflate the ratio.",
+        "answer": 5
+      },
+      {
+        "q": "At a ratio of 4 to 1, how many meters of drop correspond to 28 m of horizontal travel?",
+        "why": "Divide 28 by 4. A 7 m loss gives 4 × 7 = 28 m forward.",
+        "answer": 7
+      },
+      {
+        "q": "In a steady straight glide in still air, lift is 15 N and drag is 3 N. What forward distance per meter lost does the model give?",
+        "why": "Lift divided by drag gives 15 ÷ 3 = 5. Drag divided by lift would reverse the ratio.",
+        "answer": 5
+      },
+      {
+        "q": "Which observation makes a direct lift-to-drag estimate from ground distance questionable?",
+        "why": "Wind moves the air relative to the ground. Matching units and a steady path support the simple model.",
+        "answer": 0,
+        "options": [
+          "A strong wind moves the air.",
+          "Both measurements use meters.",
+          "The descent is straight and steady."
+        ]
+      },
+      {
+        "q": "A goes 16 m forward while losing 4 m. B goes 12 m while losing 2 m. Which has the higher glide ratio?",
+        "why": "A has a ratio of 4 and B a ratio of 6. B gets more travel per unit of loss despite the shorter original trip.",
+        "answer": 1,
+        "options": [
+          "A",
+          "B",
+          "They match."
+        ]
+      }
+    ],
+    "summary": "Glide ratio compares horizontal travel with vertical loss. In a steady straight descent through still air, it also equals lift divided by drag.",
+    "review": "Draw two paths ending at the same horizontal distance but starting at different heights. Decide which has the higher ratio and justify it with division.",
+    "refs": [
+      [
+        "NASA Glenn · Lift to drag ratio",
+        "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-l-d-ratio/"
+      ],
+      [
+        "NASA Glenn · Glide angle",
+        "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/"
+      ]
+    ]
+  },
+  {
+    "id": "break-even",
+    "stage": 3,
+    "subject": "Business",
+    "course": "Entrepreneurship",
+    "unit": "Planning a small project",
+    "topic": "Break-even and demand",
+    "title": "Could a school zine cover its costs?",
+    "minutes": 24,
+    "difficulty": "Beginner",
+    "goals": [
+      "Separate fixed and per-copy costs.",
+      "Find the smallest whole number of sales that covers a project and test the demand assumption."
+    ],
+    "requires": "Add, subtract, multiply and divide money amounts.",
+    "prereqs": [
+      "decimals",
+      "multiply-divide"
+    ],
+    "intro": "A student poetry magazine, also called a zine, needs a cover design and a way to print copies. Two students like the idea. Is that enough evidence to expect the project to pay for itself? Use invented classroom figures throughout.",
+    "sections": [
+      {
+        "title": "Follow the money for one copy",
+        "body": "Revenue is money received from sales. A fixed cost stays the same across the sales range you are considering. A variable cost changes with the number of units. In this example each copy is made only after it is ordered, the price stays constant and every copy sells. Subtracting the variable cost per copy from its price gives the contribution per copy, the amount left to cover fixed costs and then any surplus.",
+        "example": "The cover costs $24. Each copy costs $2 to print and sells for $5. What does one sale contribute?",
+        "steps": [
+          "Set aside the fixed $24 because it is paid once for this edition.",
+          "Of the $5 received, $2 covers printing. The remaining $3 goes toward the cover.",
+          "After one sale, $24 − $3 = $21 of the fixed cost remains uncovered."
+        ]
+      },
+      {
+        "title": "Find the first whole-copy target",
+        "body": "The break-even point is where revenue equals total cost. For a positive contribution, divide fixed cost by contribution per copy. If the result is fractional, the smallest whole number that covers all costs is the next integer up. Test the copy count just below it to check your reasoning.",
+        "example": "Suppose the cover now costs $26 and the contribution is still $3 per copy. Can eight copies cover it?",
+        "steps": [
+          "Eight contributions add to 8 × $3 = $24. That leaves a $2 shortage.",
+          "Nine contributions add to $27. Subtract $26 to find a $1 surplus.",
+          "Exact equality would occur at 26 ÷ 3 copies. Nine is the first feasible whole-copy count that covers costs."
+        ]
+      },
+      {
+        "title": "Test the demand assumption",
+        "body": "Demand describes how many people are willing and able to buy at a given price over a period. An audience can enjoy the poems while deciding against a purchase. A projected sale is uncertain. Compare several scenarios before committing resources. A changed price can also change demand.",
+        "example": "Return to the $24 cover and $3 contribution. Model five, eight and eleven sales.",
+        "steps": [
+          "At five copies the result is 5 × $3 − $24 = −$9. The negative sign signals a shortage.",
+          "Eight copies give $0. Eleven give $9 left over.",
+          "Ask how many readers would actually choose a copy at $5. The calculation tells you the needed count, while evidence about readers helps judge how plausible it is."
+        ]
+      }
+    ],
+    "apply": "Prepare a one-page fictional proposal for a class comic. Use $18 fixed cost, $2 printing per order and $6 price. Show the results for four, five and eight orders. Mark the first whole-copy count covering costs and write one neutral question about price that could test the assumption. Your table should show a $2 shortage at four and $2 left at five. No purchases, sales or collection of personal data are needed.",
+    "mistake": "When price equals variable cost, each sale contributes zero. With positive fixed costs, no number of these sales covers the project. Dividing by zero would hide that problem.",
+    "practice": [
+      {
+        "q": "A one-time cover fee applies whether 4 or 20 copies sell. What type of cost is it?",
+        "why": "It stays the same across both quantities. Revenue would be money coming in.",
+        "answer": 0,
+        "options": [
+          "Fixed",
+          "Per-copy",
+          "Revenue"
+        ],
+        "hint": "Check whether it changes with quantity."
+      },
+      {
+        "q": "Price is $7 and variable cost is $3 per copy. How many dollars does a sale contribute?",
+        "why": "Subtract $3 from $7. The $4 remainder can cover fixed costs.",
+        "answer": 4,
+        "hint": "Remove the per-copy cost first."
+      },
+      {
+        "q": "A project has $20 in fixed costs and $4 contribution per order. How many orders give exact break-even?",
+        "why": "Five contributions of $4 total $20.",
+        "answer": 5,
+        "hint": "Divide the amount to cover by the amount per order."
+      },
+      {
+        "q": "A target calculation gives 6.2 copies. What is the minimum whole-copy count to cover costs?",
+        "why": "Six is below 6.2. Seven is the first whole number at or above the target.",
+        "answer": 7,
+        "hint": "Rounding down leaves a shortage."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A poster costs $1.50 to print and sells for $4. What is its contribution in dollars?",
+        "why": "Subtract the variable cost from the price. $4 − $1.50 = $2.50.",
+        "answer": 2.5
+      },
+      {
+        "q": "A project needs $31 in fixed costs and gains $5 contribution per sale. What minimum whole sales count covers the cost?",
+        "why": "Six contributes $30, still $1 short. Seven contributes $35 and covers the $31.",
+        "answer": 7
+      },
+      {
+        "q": "Ten copies each contribute $3. Fixed costs total $22. What surplus in dollars remains?",
+        "why": "The ten contributions total $30. Removing $22 leaves $8. Printing is already included in the contribution.",
+        "answer": 8
+      },
+      {
+        "q": "The price and variable cost are both $2, with a $10 setup fee. What happens as sales rise?",
+        "why": "Each order contributes $0. Gross revenue grows alongside the variable costs.",
+        "answer": 2,
+        "options": [
+          "Five cover the fee.",
+          "Ten cover the fee.",
+          "The fee remains uncovered."
+        ]
+      },
+      {
+        "q": "Which evidence speaks most directly to expected orders at a $6 price?",
+        "why": "The second choice links quantity to the actual price. Stated interest is still uncertain until someone makes a choice.",
+        "answer": 1,
+        "options": [
+          "Readers like the artwork.",
+          "Readers say how many copies they would choose at $6.",
+          "The issue has a new title."
+        ]
+      }
+    ],
+    "summary": "Each sale contributes its price minus its unit cost. Compare the whole-copy target with plausible demand and test what happens if fewer people buy.",
+    "review": "Change the fictional comic’s price by one dollar. Recalculate the target and explain why sales might change too.",
+    "refs": [
+      [
+        "U.S. Small Business Administration · Break-even point calculator",
+        "https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/"
+      ],
+      [
+        "U.S. Small Business Administration · Plan your business",
+        "https://www.sba.gov/counseling/plan-your-business/"
+      ]
+    ]
+  },
+  {
+    "id": "cash-flow",
+    "stage": 3,
+    "subject": "Business",
+    "course": "Financial literacy",
+    "unit": "Budgeting by date",
+    "topic": "Running balances",
+    "title": "Will the club have enough on Tuesday?",
+    "minutes": 20,
+    "difficulty": "Beginner",
+    "goals": [
+      "Track a balance in date order.",
+      "Spot a shortfall before a deadline and compare ways to revise a fictional plan."
+    ],
+    "requires": "Add and subtract whole numbers and read values below zero.",
+    "prereqs": [
+      "negative-numbers",
+      "add-subtract"
+    ],
+    "intro": "A school club expects $30 on Friday. Supplies cost $22 on Tuesday. Even a week with more money coming in than going out can have a timing problem.",
+    "sections": [
+      {
+        "title": "Start with what is available",
+        "body": "A budget is a plan for using money. A balance is how much remains at a particular time. An inflow adds money and an outflow removes it. Cash flow describes the amounts and dates of these changes. In this classroom model money becomes available on its arrival date, and the club cannot spend more than it has.",
+        "example": "The club starts Monday with $15 and receives $5 later that day. What can it use by Monday night?",
+        "steps": [
+          "Write $15 as the opening balance. It is already available.",
+          "Add Monday’s $5 inflow to get $20. Friday’s expected $30 belongs to a later row.",
+          "Carry Monday’s ending balance of $20 into Tuesday. Counting the original $15 again would double count it."
+        ]
+      },
+      {
+        "title": "Record each event in order",
+        "body": "A running balance is the amount recalculated after each event. Write date, description, money in, money out and balance. Add receipts and subtract planned expenses in the order they occur. A negative projected balance flags a gap in the plan. Its size tells you how much would be missing.",
+        "example": "The club begins Tuesday with $20 and plans to spend $22 before Friday’s $30 arrives. Identify the gap.",
+        "steps": [
+          "Tuesday’s projected balance is $20 − $22 = −$2. The club would be $2 short, so it cannot carry out this plan as written.",
+          "Adding Friday’s $30 to the projection gives a final $28. That positive figure hides the Tuesday problem.",
+          "Underline the lowest projected balance. It reveals the biggest temporary gap."
+        ]
+      },
+      {
+        "title": "Compare possible revisions",
+        "body": "A required expense is one the project must cover by its deadline. A flexible expense can move or shrink. Test each revision by recalculating every affected balance. A reserve is an amount the plan aims to leave available even after a payment. If you require a reserve, compare the lowest balance to that amount.",
+        "example": "Of Tuesday’s $22, $16 is required and $6 is optional. The club wants at least $4 left at all times.",
+        "steps": [
+          "Paying the required $16 leaves $4. The optional $6 cannot also be spent on Tuesday.",
+          "If it can wait until after Friday’s inflow, the balance first rises to $34, then falls to $28.",
+          "The lowest balance is now $4. The revision keeps both the deadline and the reserve."
+        ]
+      }
+    ],
+    "apply": "Create a fictional calendar with $12 available Monday, a required $8 cost Tuesday, optional $7 cost Wednesday and $15 arriving Thursday. Draw a running balance column. Move only the optional expense until at least $3 remains throughout. Show both calendars and mark the lowest balance in each. A successful revision leaves $12 at the end and avoids the original $3 gap. Keep all amounts fictional.",
+    "mistake": "A positive closing balance does not guarantee that money is available at every deadline. For two events on the same day, record which happens first.",
+    "practice": [
+      {
+        "q": "The opening balance is $12 and a $7 inflow arrives. What is available in dollars?",
+        "why": "An inflow adds money. Start with 12 and add 7 to obtain 19.",
+        "answer": 19,
+        "hint": "Money has arrived."
+      },
+      {
+        "q": "A club has $18 before a planned $21 expense. How many dollars would it be short?",
+        "why": "The projection is −$3. The size of the gap is $3.",
+        "answer": 3,
+        "hint": "Subtract available money from the required cost."
+      },
+      {
+        "q": "Monday ends at $14. Nothing happens overnight. How many dollars should appear in Tuesday’s opening balance?",
+        "why": "The same $14 carries forward. It is neither new income nor a separate payment.",
+        "answer": 14,
+        "hint": "Connect the two days."
+      },
+      {
+        "q": "The goal is to keep $5 in reserve. What is the largest amount in dollars the club can spend from $17?",
+        "why": "Keeping $5 leaves 17 − 5 = 12 for spending.",
+        "answer": 12,
+        "hint": "Set aside the reserve before comparing costs."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A plan starts at $9, receives $6 and then pays $4. What is the ending balance in dollars?",
+        "why": "The inflow takes the balance to $15. Subtracting the $4 expense leaves $11.",
+        "answer": 11
+      },
+      {
+        "q": "A planned $20 payment is due Tuesday. The club has $13 and receives $25 on Wednesday. What is Tuesday’s projected balance in dollars? Include the sign.",
+        "why": "Subtract 20 from 13 to get −7. The next day’s receipt arrives too late for this payment.",
+        "answer": -7
+      },
+      {
+        "q": "Which column reveals whether the plan falls below zero between receipts?",
+        "why": "Tracking every change exposes a temporary gap that a single weekly number can hide.",
+        "answer": 1,
+        "options": [
+          "Total weekly income",
+          "Balance after each event",
+          "Final balance only"
+        ]
+      },
+      {
+        "q": "Starting at $24, a team must keep $6 available. What maximum amount in dollars can it pay today?",
+        "why": "Subtract the reserve once. Paying $18 leaves the required $6.",
+        "answer": 18
+      },
+      {
+        "q": "A plan has $10 available, $9 due today, an optional $4 decoration and $8 arriving tomorrow. Which revision meets the deadline without a negative balance?",
+        "why": "The third plan leaves $1 today, then $9 before the optional cost and $5 afterward. The first overspends and the second misses a deadline.",
+        "answer": 2,
+        "options": [
+          "Buy everything today.",
+          "Delay the required cost until tomorrow.",
+          "Pay $9 today and buy the decoration after the inflow."
+        ]
+      }
+    ],
+    "summary": "Put every inflow and outflow in time order. Carry the running balance forward and inspect its lowest point against any required reserve.",
+    "review": "Move a fictional receipt one day later on your calendar. Predict which rows will change, then recalculate them to check.",
+    "refs": [
+      [
+        "Consumer Financial Protection Bureau · Creating a cash flow budget",
+        "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_cash_flow_budget_tool_2018-11_ADA.pdf#page=2"
+      ]
+    ]
+  },
+  {
+    "id": "team-brief",
+    "stage": 3,
+    "subject": "Communication",
+    "course": "Leadership",
+    "unit": "Coordinating shared work",
+    "topic": "Briefs and check-backs",
+    "title": "Lead a team through a last-minute change",
+    "minutes": 20,
+    "difficulty": "Beginner",
+    "goals": [
+      "Assign a task with a clear owner and finish condition.",
+      "Use a check-back, a huddle and a debrief at the appropriate moments."
+    ],
+    "requires": "Identify the main point of a short instruction and separate an observation from a guess.",
+    "prereqs": [
+      "instructions",
+      "observations"
+    ],
+    "intro": "A poetry reading starts in ten minutes. Two volunteers are arranging chairs and no one has the opening poem. As the organizer, how can you find the missing handoff without blaming anyone?",
+    "sections": [
+      {
+        "title": "Make the plan visible",
+        "body": "A brief is a short meeting before a task. Agree on the outcome, divide the work and name a person responsible for each result. A handoff is the point where work or information passes to someone else. Put the recipient, deadline and a visible sign of completion in each assignment. Invite people to point out obstacles while there is time to adjust.",
+        "example": "Replace “Someone get the opening ready” with an assignment.",
+        "steps": [
+          "Describe the outcome. The host should have a readable copy of the first poem before the doors open.",
+          "Name the owner and handoff. “Sam, please give the host the printed opening poem by 3:50.”",
+          "Define completion. Ask Sam to confirm that the host can read the title and first line. Ask what could get in the way."
+        ]
+      },
+      {
+        "title": "Listen for the response",
+        "body": "A check-back is a short exchange that tests whether two people understood the same message. The sender states it, the receiver repeats the important details and the sender confirms or corrects the repetition. A general “okay” leaves the sender guessing about the details. After a correction, repeat the corrected version too.",
+        "example": "The host asks for poem three after the introduction. The volunteer replies, “I’ll bring poem two after the introduction.”",
+        "steps": [
+          "Notice the mismatch in poem number. The timing is already correct.",
+          "The host clarifies, “Please bring poem three.” The volunteer repeats, “Poem three, after the introduction.”",
+          "The host confirms. The exchange has checked understanding. Actual delivery must still be verified."
+        ]
+      },
+      {
+        "title": "Adapt while the team can act",
+        "body": "A huddle is a quick regrouping during the work when circumstances change. Ask what changed, who needs help and what the new plan is. A debrief comes afterward. Describe what happened, seek more than one perspective and select a specific change to test next time. These routines adapt teamwork practices used in healthcare to a school event.",
+        "example": "The printer stops working just before the reading. What belongs in the huddle and what can wait?",
+        "steps": [
+          "State the immediate problem. The host has no copy. Ask who has a readable handwritten or digital version.",
+          "Agree on an owner and time for the replacement. Ask the host to check that the replacement is usable.",
+          "Afterward, compare accounts. A concrete improvement is to have the host check a spare copy before doors open at the next event."
+        ]
+      }
+    ],
+    "apply": "Write three role cards for a fictional reading. Include the host, a volunteer and the organizer. Act out both sides yourself or with classmates. Introduce a missing-page surprise halfway through. A successful script includes an assignment with a deadline, a deliberate misunderstanding caught by a check-back, an updated plan and one next-event improvement with an owner.",
+    "mistake": "Repeating an instruction verifies understanding. Completing the work takes a separate check. A debrief based on one person’s assumptions may overlook information the rest of the team has.",
+    "practice": [
+      {
+        "q": "Which task is easiest to verify?",
+        "why": "The final choice names the owner, recipient, object and time. The other two leave completion unclear.",
+        "answer": 2,
+        "options": [
+          "Handle the poems.",
+          "Make it nice.",
+          "Lee gives the host the two-page list by 4:00."
+        ],
+        "hint": "Find the handoff and deadline."
+      },
+      {
+        "q": "A volunteer repeats the wrong room number. What should the leader do next?",
+        "why": "Correcting now allows both people to verify the same room before anyone moves.",
+        "answer": 0,
+        "options": [
+          "Correct the room and ask for another repeat.",
+          "Assume the volunteer will remember.",
+          "Wait until the event ends."
+        ],
+        "hint": "Can both people state the same plan yet?"
+      },
+      {
+        "q": "A room changes during setup. Which meeting fits the moment?",
+        "why": "A huddle updates the team while it can still adjust. A debrief comes later.",
+        "answer": 1,
+        "options": [
+          "Debrief",
+          "Huddle",
+          "Original brief only"
+        ],
+        "hint": "Has the work started?"
+      },
+      {
+        "q": "Which sentence reports an observation?",
+        "why": "The recorded time can be checked. The other claims guess at feelings or motives.",
+        "answer": 0,
+        "options": [
+          "The list arrived at 4:10.",
+          "Nobody cared about the deadline.",
+          "The host disliked the plan."
+        ],
+        "hint": "Look for a detail someone could verify."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Before work starts, the group assigns roles and identifies likely delays. What is this?",
+        "why": "A brief establishes the plan. A handoff transfers work and a debrief reviews it afterward.",
+        "answer": 1,
+        "options": [
+          "Debrief",
+          "Brief",
+          "Handoff"
+        ]
+      },
+      {
+        "q": "A sender assigns a task and the receiver repeats it correctly. What closes the check-back?",
+        "why": "The sender needs to show the repeat was understood and accurate. Silence leaves that uncertain.",
+        "answer": 2,
+        "options": [
+          "The receiver starts a new task.",
+          "The group waits silently.",
+          "The sender confirms the repetition."
+        ]
+      },
+      {
+        "q": "The sound schedule changes during rehearsal. What response helps the whole team adapt?",
+        "why": "The team can respond while the event is still underway. A later discussion cannot change this rehearsal.",
+        "answer": 0,
+        "options": [
+          "Hold a quick huddle and update owners and times.",
+          "Keep the old plan secret.",
+          "Wait until the next day to announce it."
+        ]
+      },
+      {
+        "q": "The volunteer repeats “two copies by noon.” What does that repetition alone establish?",
+        "why": "Stating the details is evidence about communication. Delivery and readability still need separate checks.",
+        "answer": 1,
+        "options": [
+          "Both copies were delivered.",
+          "The volunteer stated the requested details.",
+          "The host has checked readability."
+        ]
+      },
+      {
+        "q": "Which debrief result can a team test next time?",
+        "why": "Checking the spare copy gives the host a concrete action and a time. Effort and blame give the team no observable check.",
+        "answer": 2,
+        "options": [
+          "Try harder.",
+          "Blame the last person in the room.",
+          "The host will verify a spare copy 15 minutes before opening."
+        ]
+      }
+    ],
+    "summary": "Brief before work, check critical messages, huddle when conditions change and debrief afterward. Give each handoff an owner and a clear finish.",
+    "review": "Write a two-line assignment and repeat it from memory a day later. Highlight any changed details and add the sender’s confirmation.",
+    "refs": [
+      [
+        "AHRQ TeamSTEPPS · Check-back and repeat-back",
+        "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html"
+      ],
+      [
+        "AHRQ · Teamwork and communication tools",
+        "https://www.ahrq.gov/hai/cauti-tools/phys-championsgd/appa.html"
+      ]
+    ]
+  },
+  {
+    "id": "accessible-design",
+    "stage": 3,
+    "subject": "Design",
+    "course": "Design",
+    "unit": "Reading a screen",
+    "topic": "Color and contrast",
+    "title": "Can you read the schedule without color?",
+    "minutes": 24,
+    "difficulty": "Beginner",
+    "goals": [
+      "Communicate a status with words as well as color.",
+      "Compare measured contrast ratios with a minimum and identify the remaining design work."
+    ],
+    "requires": "Compare decimal numbers and recognize headings on a web page.",
+    "prereqs": [
+      "decimals",
+      "page-outline"
+    ],
+    "intro": "An astronomy club marks available telescope sessions green and full sessions red. A student prints the page in black and white. The times are clear, but the student can no longer tell which sessions have space. How could the design survive that change?",
+    "sections": [
+      {
+        "title": "Identify the decision a reader needs to make",
+        "body": "Ask what information a visual difference carries. Hue is the family of a color, such as red or green. Two hues that seem distinct to one reader may look similar to someone else. A screen or a printer can also change how they appear.\n\nWhen information depends on color, supply another visible way to read it. A short word beside each time can do this directly. A distinct shape paired with a clear key can also work, but a reader must look up what each shape means.",
+        "example": "Red dots mark the 8 pm and 9 pm sessions. A green dot marks 10 pm. Rewrite the list.",
+        "steps": [
+          "State the decision. A reader needs to find an available time.",
+          "Use the original key to translate each dot into a word. Red means full and green means open.",
+          "Write “8 pm — Full”, “9 pm — Full” and “10 pm — Open”. The dots can stay as extra cues."
+        ]
+      },
+      {
+        "title": "Check whether the words stand out",
+        "body": "Contrast describes how much the text stands out from its background in terms of light and dark. A tool can measure this as a ratio from 1 to 1 for equal relative brightness up to 21 to 1 for black and white. In the following scores, 5 means a ratio of 5 to 1.\n\nFor ordinary small body text on a plain background, the Web Content Accessibility Guidelines (WCAG) level AA require at least 4.5 to 1. Compare the measured value before rounding. Treat this as one specific check. Large text and some other kinds of content have different rules.",
+        "example": "A checker reports 4.48 for a small session label and 4.52 for a revised label. Which clears the target?",
+        "steps": [
+          "Line up the decimals by writing the threshold as 4.50.",
+          "The original score is 0.02 below 4.50. Rounding it up to one decimal place would hide that shortfall.",
+          "The revised label reaches 4.52. That clears the minimum for this text."
+        ]
+      },
+      {
+        "title": "Test meaning and visibility separately",
+        "body": "A bright, clear dot can still carry an unclear message. A useful label can still be hard to see. Test first whether someone can recover every status with the color cues hidden. Then check each ordinary text color against its actual background, including changed backgrounds in selected rows.\n\nWrite which part failed, make one change and repeat both checks. These two checks leave other questions open, including whether someone can use a keyboard or hear the status through a screen reader.",
+        "example": "A row reads “8 pm — Full”. The normal text ratio is 6.2 and the selected row gives 3.8. What needs work?",
+        "steps": [
+          "Cover the dot. The status word remains, so the reader can still tell the session is full.",
+          "Compare each ratio with 4.5. The normal row passes and the selected one falls short.",
+          "Change the selected row’s text or background, then measure again. Keep the word visible in both states."
+        ]
+      }
+    ],
+    "apply": "Sketch a list with four club sessions. Give each a time and one of three states, Open, Full or Canceled. Try placing only colored dots in the first draft, then make a revised version using words. Cover all the dots and identify every state. For a paper contrast exercise, choose from three fictional text pairs with measured ratios of 4.49, 5 and 7. Record your choices for ordinary and selected rows. A successful revision preserves all four meanings without the dots and uses scores of at least 4.5 in both rows. Actual digital colors would need a fresh measurement.",
+    "mistake": "Passing a contrast test only checks a particular foreground against a particular background. The reader must also have a way to identify the status when the hue is unavailable.",
+    "practice": [
+      {
+        "q": "A timetable uses identical blue and orange circles to distinguish two rooms. Which addition identifies the rooms directly without color?",
+        "why": "A room name provides the missing information at the point of use. Larger circles and a repeated key still require the reader to distinguish the colors.",
+        "answer": 2,
+        "options": [
+          "Make the circles larger.",
+          "Repeat the color key at the bottom.",
+          "Print each room name beside the time."
+        ],
+        "hint": "Imagine both circles print as the same gray."
+      },
+      {
+        "q": "An ordinary text label scores 4.2. How much must the score increase to reach 4.5?",
+        "why": "Subtract the current score from the target. The gap is 4.5 − 4.2 = 0.3. The target itself is the final score.",
+        "answer": 0.3,
+        "hint": "Find the difference between the two numbers."
+      },
+      {
+        "q": "Which measured ratio reaches the AA minimum for ordinary small body text?",
+        "why": "Exactly 4.50 reaches the threshold. Both other values fall below it, including the one just 0.01 short.",
+        "answer": 0,
+        "options": [
+          "4.50 to 1",
+          "4.49 to 1",
+          "4.05 to 1"
+        ],
+        "hint": "Write the target with two decimal places."
+      },
+      {
+        "q": "A calendar uses the word “Canceled” with a ratio of 3.6 for ordinary small text. Which change directly addresses the failed check?",
+        "why": "The word already gives the meaning. Changing the light and dark relationship can increase the ratio. Repetition and extra color leave the original pair unchanged.",
+        "answer": 1,
+        "options": [
+          "Add an orange dot.",
+          "Change the text and background pair, then remeasure.",
+          "Spell Canceled twice."
+        ],
+        "hint": "What is the measurement comparing?"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A high-contrast map uses red and green lines of identical shape to show two routes. Which change provides a second visible cue?",
+        "why": "Names identify each route independently. Equal line weights or more colored points repeat the same distinction.",
+        "answer": 0,
+        "options": [
+          "Label the lines with the route names.",
+          "Make both lines twice as thick.",
+          "Add more red and green stops."
+        ]
+      },
+      {
+        "q": "A small paragraph measures 4.499 to 1. How should the result be recorded under the rule taught here?",
+        "why": "4.499 is smaller than 4.500. The comparison uses the measured value. A shorter paragraph has the same threshold.",
+        "answer": 2,
+        "options": [
+          "Pass after rounding.",
+          "Pass if the text is short.",
+          "Below the minimum."
+        ]
+      },
+      {
+        "q": "Ordinary text measures 6.1 to 1. How far above 4.5 is the score?",
+        "why": "The margin is 6.1 − 4.5 = 1.6. A score of 6.1 is the measured value before taking the difference.",
+        "answer": 1.6
+      },
+      {
+        "q": "The same small status text appears on three backgrounds with scores of 4.6, 7 and 4.1. How many backgrounds need a contrast change?",
+        "why": "Only 4.1 falls below 4.5. The other two states pass this check separately. Averaging would hide the weak state.",
+        "answer": 1
+      },
+      {
+        "q": "A list communicates each status in words and every small label measures 5 to 1. What does the evidence establish?",
+        "why": "The evidence covers visible meaning without hue and ordinary text contrast. Keyboard use and other requirements still need tests.",
+        "answer": 1,
+        "options": [
+          "The entire site meets every accessibility guideline.",
+          "The list passes the two checks in this lesson.",
+          "Every reader can use the list with a keyboard."
+        ]
+      }
+    ],
+    "summary": "Give important colors a second visible cue. Check the contrast of small body text against each background using the unrounded threshold of 4.5 to 1.",
+    "review": "Take a fresh schedule and hide every dot. Mark missing meanings and compare each supplied text ratio with the threshold before rounding.",
+    "refs": [
+      [
+        "W3C · WCAG 2.2, minimum contrast",
+        "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+      ],
+      [
+        "W3C · WCAG 2.2, use of color",
+        "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+      ]
+    ]
+  }
+]

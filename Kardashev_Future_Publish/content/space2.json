@@ -1,0 +1,1166 @@
+[
+  {
+    "id": "rock-order",
+    "stage": 2,
+    "subject": "Earth and Space Science",
+    "course": "Geology",
+    "unit": "Reading rock records",
+    "topic": "Relative dating",
+    "title": "Which rock came first?",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "requires": "No prior geology. Read a sequence from bottom to top.",
+    "goals": [
+      "Order events from rock layers and cuts.",
+      "Identify a pair of events that the evidence leaves unordered."
+    ],
+    "intro": "A cliff has three horizontal stripes and a dark seam that slices through two. Could you tell a story about this place even without a calendar date?",
+    "sections": [
+      {
+        "title": "Stack the layers",
+        "body": "Loose particles such as sand are called sediment. Sediment can settle in layers and become solid sedimentary rock. In a stack that has stayed upright and undisturbed, a layer had to exist before fresh material could settle on top. Geologists call this rule superposition.\n\nRelative dating means placing events in order. The order alone gives no number of years between events. Layers can also be tilted or flipped by movement in Earth’s crust, so first check that the stack is upright.",
+        "example": "At an upright cliff the top layer is chalk, the middle layer is sandstone, and the bottom layer is shale. Put them in order of formation.",
+        "steps": [
+          "Begin at the bottom, where shale formed first.",
+          "Sand was deposited on top and became sandstone.",
+          "The chalk layer came last. The names of the rocks did no work in this argument."
+        ]
+      },
+      {
+        "title": "Follow a cut",
+        "body": "An intrusion forms where melted rock enters existing rock and cools into a solid body. A fault is a break along which rock has moved. A feature that cuts through a layer must be younger than the layer it cuts. This rule is called cross-cutting. It also works when one feature cuts another.",
+        "example": "An intrusion cuts layers A and B. A fault breaks the intrusion and shifts the two halves apart. What is the order if B lies above A in an upright stack?",
+        "steps": [
+          "Superposition puts A before B.",
+          "Both layers were present when the intrusion cut them.",
+          "The intrusion had to exist for the fault to move it. The recorded fault movement is the youngest event."
+        ]
+      },
+      {
+        "title": "Leave room for missing evidence",
+        "body": "Rock can be worn away by erosion before a new layer forms. A surface that clearly cuts off a feature is younger than that feature. A feature that merely ends out of view gives much weaker evidence. Distinguish a visible boundary from the edge of a photograph.",
+        "example": "Two separate intrusions cut sandstone but never meet in the exposed wall. Which intrusion formed first?",
+        "steps": [
+          "Each is younger than the sandstone.",
+          "Neither cuts or covers the other where we can see.",
+          "Both orders fit. A new exposure showing one cutting the other could settle the question."
+        ]
+      }
+    ],
+    "apply": "Draw three layers, then a diagonal line through the lower two. Show it cut off by erosion, with the upper layer deposited across the cut surface. Write one sentence explaining why the diagonal feature predates the upper layer. Cover that boundary and describe what becomes uncertain.",
+    "mistake": "A thick bed need not be the oldest or take the longest to form. Deposition rates vary. Use a visible relationship between layers.",
+    "practice": [
+      {
+        "q": "Which assumption makes superposition safe in this example?",
+        "options": [
+          "All beds have the same color",
+          "The stack stayed upright and undisturbed",
+          "All layers have equal thickness"
+        ],
+        "answer": 1,
+        "why": "New sediment falls on older sediment. Overturning could reverse the stack. Thickness and color do not protect the order.",
+        "hint": "Imagine turning a stack of books upside down."
+      },
+      {
+        "q": "An upright wall shows red over white over blue. Which is oldest?",
+        "options": [
+          "White",
+          "Red",
+          "Blue"
+        ],
+        "answer": 2,
+        "why": "Blue supports both of the others. White was deposited later, then red.",
+        "hint": "Read from the floor upward."
+      },
+      {
+        "q": "A crack with movement displaces an intrusion. Which existed first?",
+        "options": [
+          "The intrusion",
+          "The recorded movement",
+          "They must be simultaneous"
+        ],
+        "answer": 0,
+        "why": "The body had to be there before the movement split it. The movement could have happened much later.",
+        "hint": "Picture sliding two pieces of a previously solid shape apart."
+      },
+      {
+        "q": "A fault line ends at the right edge of a photo. What lies beyond?",
+        "options": [
+          "It ends there in nature",
+          "The image cannot tell us",
+          "It certainly cuts all other layers"
+        ],
+        "answer": 1,
+        "why": "A photograph can truncate a feature anywhere. More outcrop evidence is needed beyond its edge.",
+        "hint": "Think about what the camera leaves out."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What can relative dating establish by itself?",
+        "options": [
+          "The year each event happened",
+          "The duration of erosion in years",
+          "Which of two connected events is older"
+        ],
+        "answer": 2,
+        "why": "A physical relationship can establish sequence. Calendar ages and durations need additional measurements."
+      },
+      {
+        "q": "Top to bottom, upright beds are P, Q, R. Which order runs oldest to youngest?",
+        "options": [
+          "R, Q, P",
+          "P, Q, R",
+          "Q, R, P"
+        ],
+        "answer": 0,
+        "why": "The bottom bed R was deposited first, then Q and finally P. Top-to-bottom reading reverses time here."
+      },
+      {
+        "q": "A vein of once-molten rock cuts sandstone. Which rule dates the vein relative to the sandstone?",
+        "options": [
+          "Thickness",
+          "Cross-cutting",
+          "Color matching"
+        ],
+        "answer": 1,
+        "why": "The cut requires existing sandstone, so the vein came later. Color and thickness cannot supply this relation."
+      },
+      {
+        "q": "An erosion surface cuts off a fault. A new clay layer was then laid across the surface. Which event happened last?",
+        "options": [
+          "Fault movement seen below the surface",
+          "Erosion that cut the fault",
+          "Clay deposition"
+        ],
+        "answer": 2,
+        "why": "The fault existed before erosion cut it off. Clay then covered the resulting surface."
+      },
+      {
+        "q": "Two faults each move the same bed. They never intersect in view. Which statement is justified?",
+        "options": [
+          "Both movements followed the bed, but their mutual order is unknown",
+          "Both moved at once",
+          "The longer line moved first"
+        ],
+        "answer": 0,
+        "why": "Each cut provides an order relative to the bed. Neither timing between the faults nor simultaneity follows from line length."
+      }
+    ],
+    "summary": "Build an event sequence by asking what had to exist first. Use superposition for upright layers, cross-cutting for breaks and intrusions, and mark missing relationships explicitly.",
+    "review": "Sketch a stack, a cut and a later cover tomorrow. Hide the cover and explain which conclusion is lost.",
+    "refs": [
+      [
+        "National Park Service · Superposition and original horizontality",
+        "https://home.nps.gov/articles/geologic-principles-superposition-and-original-horizontality.htm"
+      ],
+      [
+        "National Park Service · Cross-cutting relationships",
+        "https://www.nps.gov/articles/geologic-principles-cross-cutting-relationships.htm"
+      ]
+    ],
+    "prereqs": [
+      "observations"
+    ]
+  },
+  {
+    "id": "dew-point",
+    "stage": 2,
+    "subject": "Earth and Space Science",
+    "course": "Atmospheric science",
+    "unit": "Water in the air",
+    "topic": "Saturation",
+    "title": "How close is the air to making fog?",
+    "minutes": 14,
+    "difficulty": "Beginner",
+    "requires": "Subtract temperatures on the Celsius scale.",
+    "goals": [
+      "Compute the difference between air temperature and dew point.",
+      "Describe when cooling can produce droplets and what a single reading leaves uncertain."
+    ],
+    "intro": "One field is warm and muggy. Another is cool and almost foggy. Which field needs less cooling before water droplets can form in the air?",
+    "sections": [
+      {
+        "title": "Find the threshold",
+        "body": "Air contains water vapor, an invisible gas. At a given temperature there is a limit to the amount of vapor that can remain in balance with liquid water. Air at that limit is saturated. The limit gets lower as the air cools.\n\nThe dew point is the temperature at which air would reach saturation if it cooled at constant pressure with its vapor content unchanged. Pressure is the force of the air on each unit of area. Here we compare air near the ground and keep pressure steady.",
+        "example": "The air is at 18 °C and its dew point is 12 °C. What does 12 °C tell you?",
+        "steps": [
+          "Treat 18 °C as the current temperature.",
+          "Trace cooling on a thermometer down to the threshold of 12 °C.",
+          "At 12 °C the air would be saturated under our assumptions."
+        ]
+      },
+      {
+        "title": "Compare two places",
+        "body": "The dew point spread equals air temperature minus dew point. With the same pressure and vapor content during cooling, this difference is the temperature drop needed to reach saturation. A higher dew point at the same pressure generally signals more vapor. A smaller spread signals less cooling needed. Those two rankings can differ.",
+        "example": "A field reads 24 °C with dew point 18 °C. A hill reads 15 °C with dew point 14 °C. Which is closer to saturation by cooling?",
+        "steps": [
+          "Field spread = 24 − 18 = 6 °C. Hill spread = 15 − 14 = 1 °C.",
+          "The hill requires only 1 °C of cooling.",
+          "The field has a higher dew point but needs a larger temperature drop."
+        ]
+      },
+      {
+        "title": "Separate a possibility from a forecast",
+        "body": "When saturated air cools further, some vapor can turn into liquid droplets. This change is condensation. Fog consists of tiny droplets suspended near the ground in our above-freezing examples. Dew is liquid collected on a surface. A cool surface can reach the dew point before the surrounding air does.\n\nWind can replace local air and evaporation can add water vapor. Either change can shift the dew point. A narrow spread alone cannot tell you how many airborne droplets will form or how long they will remain.",
+        "example": "Air at 16 °C has a dew point of 13 °C. Two degrees of cooling are expected. Should a forecaster promise fog?",
+        "steps": [
+          "Cooling alone would bring the temperature to 14 °C.",
+          "The spread would still be 14 − 13 = 1 °C.",
+          "The model has not reached saturation. Even saturation would leave visibility uncertain."
+        ]
+      }
+    ],
+    "apply": "Invent three hourly temperature and dew point pairs for a cooling evening. Plot both values on the same scale, mark the narrowest gap and describe one way moving air could change your prediction.",
+    "mistake": "The dew point is a temperature. It is easy to mistake it for the number of degrees the air must cool. Subtract it from air temperature to find that drop.",
+    "practice": [
+      {
+        "q": "At 21 °C with a dew point of 15 °C, how many degrees of cooling would reach saturation?",
+        "answer": 6,
+        "why": "Subtract the threshold from the starting value. 21 − 15 = 6. The 15 is the destination temperature.",
+        "hint": "Start at 21 on a thermometer and move down to 15."
+      },
+      {
+        "q": "Which pair of air temperature and dew point needs less cooling?",
+        "options": [
+          "18 and 10 °C",
+          "12 and 9 °C",
+          "22 and 16 °C"
+        ],
+        "answer": 1,
+        "why": "The gaps are 8, 3 and 6 degrees. The smallest is 3 even though this pair also has the lowest dew point.",
+        "hint": "Calculate all three differences."
+      },
+      {
+        "q": "A spread of 7 °C shrinks as the air cools by 4 °C. Dew point stays fixed. What is the new spread in degrees?",
+        "answer": 3,
+        "why": "Cooling closes 4 degrees of the 7-degree gap. The remaining gap is 7 − 4 = 3.",
+        "hint": "Cooling moves toward the threshold."
+      },
+      {
+        "q": "Drops form on a leaf while the surrounding air stays clear. What is this?",
+        "options": [
+          "Invisible vapor",
+          "Fog",
+          "Dew"
+        ],
+        "answer": 2,
+        "why": "Dew collects on a surface. Fog droplets would remain suspended in air, and vapor would be invisible.",
+        "hint": "Locate the liquid."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What does a dew point of 9 °C mean under steady pressure and fixed vapor content?",
+        "options": [
+          "Saturation would occur at 9 °C",
+          "There must be 9 degrees of cooling",
+          "Fog is visible already"
+        ],
+        "answer": 0,
+        "why": "Nine degrees is the threshold temperature. You need the current temperature to determine the drop, and a reading alone cannot establish fog."
+      },
+      {
+        "q": "Air starts at 26 °C. Dew point is 17 °C. The air cools by 5 °C without a dew point change. What is the final spread in degrees?",
+        "answer": 4,
+        "why": "First find 26 − 5 = 21 °C. Then 21 − 17 = 4 degrees. Nine degrees was the initial spread."
+      },
+      {
+        "q": "What change is called condensation?",
+        "options": [
+          "A liquid turning into vapor",
+          "Water vapor forming liquid drops",
+          "Air blowing across a field"
+        ],
+        "answer": 1,
+        "why": "Condensation creates liquid from vapor. Evaporation goes in the reverse direction, and wind transports air."
+      },
+      {
+        "q": "A station shows a spread of zero at 11 °C. What can you conclude?",
+        "options": [
+          "The air contains no water",
+          "Dense fog will last all morning",
+          "The air has reached saturation"
+        ],
+        "answer": 2,
+        "why": "Equal temperatures mark saturation. Droplet growth and the next hour of wind remain uncertain."
+      },
+      {
+        "q": "Which event breaks the assumption of unchanged vapor content?",
+        "options": [
+          "Evaporation adds water vapor",
+          "A second thermometer reports the same reading",
+          "A clock advances one minute"
+        ],
+        "answer": 0,
+        "why": "Adding vapor changes the saturation threshold. A second reading or a tick of the clock by itself adds no water."
+      }
+    ],
+    "summary": "Dew point marks saturation under specified conditions. The gap to air temperature measures the cooling needed. Condensation may create droplets on surfaces or in the air.",
+    "review": "Explain to someone why a high dew point and a small spread describe different things. Give two pairs of numbers that prove it.",
+    "refs": [
+      [
+        "National Weather Service · Dew point",
+        "https://forecast.weather.gov/glossary.php?word=Dew+Point"
+      ],
+      [
+        "National Weather Service · Fog formation",
+        "https://www.weather.gov/media/zhu/ZHU_Training_Page/fog_stuff/fog_guide/fog.pdf"
+      ]
+    ],
+    "prereqs": [
+      "reading-data"
+    ]
+  },
+  {
+    "id": "climate-baseline",
+    "stage": 2,
+    "subject": "Earth and Space Science",
+    "course": "Climate science",
+    "unit": "Comparing observations",
+    "topic": "Temperature anomalies",
+    "title": "A cold month that was warmer than usual",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "requires": "Find an average and subtract signed numbers.",
+    "goals": [
+      "Calculate a temperature anomaly against a stated baseline.",
+      "Explain how changing the comparison period can change the anomaly."
+    ],
+    "intro": "A town reports an average January temperature below freezing and a positive temperature anomaly. Can both reports be right?",
+    "sections": [
+      {
+        "title": "Choose a comparison",
+        "body": "Weather describes conditions over short periods. Climate describes longer patterns, including averages and variation. A climate normal is a reference statistic, often an average across 30 years. The years used form the baseline period.\n\nCompare like with like. For a town’s January mean temperature, use the same town, month, measurement and units throughout. A mean is the sum divided by the number of entries. Our short examples practice this calculation with made-up records.",
+        "example": "Three January means at one station are 2, 5 and 2 °C. Compute a short practice baseline.",
+        "steps": [
+          "Add the three January values to obtain 9 °C.",
+          "Divide by three years to get 3 °C.",
+          "This short reference illustrates the arithmetic. A standard 30-year normal uses a much longer record."
+        ]
+      },
+      {
+        "title": "Interpret the sign",
+        "body": "An anomaly is an observed value minus its reference value. This difference answers “How far above or below the reference?” A positive sign means warmer, a negative sign means cooler and zero means equal. None of these signs alone tells you whether water would freeze.",
+        "example": "A January mean is −2 °C. The January normal is −5 °C. What is the anomaly?",
+        "steps": [
+          "Write the observation first, then subtract its normal.",
+          "−2 − (−5) = −2 + 5 = +3 °C.",
+          "The month was 3 degrees warmer than the normal even though its mean remained below zero."
+        ]
+      },
+      {
+        "title": "Read the fine print",
+        "body": "Two reports can give different anomalies for the very same month if their baselines differ. Raising the reference by one degree lowers the calculated anomaly by one degree. Recalculate against a common baseline before comparing reports for the same station.\n\nA single warm or cold month cannot settle a long-term trend. A trend describes the direction of change across a series of observations. Use many comparable years and look for shifts alongside natural variation.",
+        "example": "A June mean of 20 °C is compared first with 18 °C and then with 21 °C. Did the observation change?",
+        "steps": [
+          "The first comparison gives +2 °C.",
+          "The second gives −1 °C.",
+          "Only the comparison changed. We need the baseline to interpret either headline."
+        ]
+      }
+    ],
+    "apply": "Design two captions for a chart of the same 8 °C March, one against a 7 °C reference and one against 9 °C. Add units, location and fictional baseline years. Explain how a missing label could mislead a reader.",
+    "mistake": "Normal names a reference value. Individual years can land above or below it. A large departure on one day cannot establish a climate trend.",
+    "practice": [
+      {
+        "q": "Mock April means are 8, 11 and 14 °C. What is the three-year average in °C?",
+        "answer": 11,
+        "why": "The sum is 33. Dividing by three years gives 11 °C. The total alone would overstate the reference.",
+        "hint": "Include all three values with equal weight."
+      },
+      {
+        "q": "September mean is 17 °C and its normal is 19 °C. What is the signed anomaly in °C?",
+        "answer": -2,
+        "why": "17 − 19 = −2. A positive two would reverse the comparison.",
+        "hint": "Start with the observation."
+      },
+      {
+        "q": "A January observation is −3 °C against a normal of −7 °C. Find the anomaly in °C.",
+        "answer": 4,
+        "why": "Subtracting −7 adds seven. The observation is four degrees above the reference.",
+        "hint": "Move along the number line from −7 to −3."
+      },
+      {
+        "q": "A station reports the mean daily high in July. Which reference fits?",
+        "options": [
+          "The same station’s typical July overnight low",
+          "Its long-term mean July daily high",
+          "A neighboring city’s annual mean"
+        ],
+        "answer": 1,
+        "why": "Only the second matches place, season and measurement. An overnight low and an annual mean describe other quantities.",
+        "hint": "Match the measure as well as the month."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which record best describes climate?",
+        "options": [
+          "Today’s rainfall",
+          "Last night’s wind speed",
+          "Thirty years of monthly temperature patterns"
+        ],
+        "answer": 2,
+        "why": "The long record shows recurring patterns and variation across years. The two short observations describe weather."
+      },
+      {
+        "q": "An August mean is 23 °C and the matching normal is 21 °C. What is the anomaly in °C?",
+        "answer": 2,
+        "why": "Subtract 21 from 23 to obtain +2. Reporting 23 would give the observation itself."
+      },
+      {
+        "q": "A December mean is −6 °C against a −4 °C reference. What is the anomaly in °C?",
+        "answer": -2,
+        "why": "−6 − (−4) = −6 + 4 = −2. The colder observation gives a negative departure."
+      },
+      {
+        "q": "The observation stays fixed while the baseline rises 2 °C. What happens to the anomaly?",
+        "options": [
+          "It falls 2 °C",
+          "It rises 2 °C",
+          "It stays fixed"
+        ],
+        "answer": 0,
+        "why": "The baseline is subtracted. A two-degree larger subtraction gives a two-degree smaller difference."
+      },
+      {
+        "q": "One winter month is warmer than its normal. What follows directly?",
+        "options": [
+          "Every later winter will be warmer",
+          "This month had a positive temperature anomaly",
+          "A long-term increase has been established"
+        ],
+        "answer": 1,
+        "why": "The positive departure describes that month. A trend requires a series, and it would still leave uncertainty about future winters."
+      }
+    ],
+    "summary": "Compare matching records, subtract the reference and interpret the sign. State the baseline years. Use many observations to discuss trends.",
+    "review": "Make up a below-zero observation with a positive anomaly and another with a negative anomaly. Explain the sign of each.",
+    "refs": [
+      [
+        "NOAA · Weather and climate",
+        "https://www.ncei.noaa.gov/news/weather-vs-climate"
+      ],
+      [
+        "NOAA · Climate normals",
+        "https://www.ncei.noaa.gov/products/climate-atlas"
+      ],
+      [
+        "NOAA · Climate glossary",
+        "https://cpc.ncep.noaa.gov/products/outreach/glossary.shtml"
+      ]
+    ],
+    "prereqs": [
+      "center",
+      "reading-data"
+    ]
+  },
+  {
+    "id": "crater-density",
+    "stage": 2,
+    "subject": "Earth and Space Science",
+    "course": "Planetary science",
+    "unit": "Reading planetary surfaces",
+    "topic": "Impact history",
+    "title": "Date a landscape with craters",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "requires": "Divide whole numbers and compare fractions.",
+    "goals": [
+      "Compare crater counts per equal area.",
+      "State assumptions behind a surface age estimate."
+    ],
+    "intro": "One lunar plain has twice as many visible craters as another. Before calling it older, what do you need to know about the maps?",
+    "sections": [
+      {
+        "title": "Make the counting rule",
+        "body": "An impact crater is a depression left by a collision with an incoming object. A surface exposed for longer generally collects more impacts. Comparing two areas on the same world works best if they experience similar impact rates and preserve craters equally well.\n\nSet a minimum diameter, the distance across a crater through its center. Use pictures detailed enough to show that size in both areas. Count only craters whose centers fall inside a sampled region so a border crater is counted once.",
+        "example": "Photo A shows craters down to 1 km across. Photo B resolves only features 3 km across or larger. How can you compare them?",
+        "steps": [
+          "Choose the larger detection threshold of 3 km.",
+          "In both photos include diameters of 3 km or more.",
+          "Counting smaller features only in A would give A an unfair advantage."
+        ]
+      },
+      {
+        "title": "Normalize the area",
+        "body": "A square kilometer, written km², is the area of a square one kilometer on each side. Crater density here means the number counted divided by the area surveyed. For a readable comparison multiply the result by 100 to report craters per 100 km².",
+        "example": "A plain has 12 craters in 400 km². A ridge has 8 in 200 km². Which is denser?",
+        "steps": [
+          "The plain covers four blocks of 100 km², so its density is 12 ÷ 4 = 3 per 100 km².",
+          "The ridge covers two such blocks. Its density is 8 ÷ 2 = 4 per 100 km².",
+          "The ridge has fewer craters overall but a higher concentration."
+        ]
+      },
+      {
+        "title": "Read a surface clock cautiously",
+        "body": "Here we compare areas where craters are sparse enough that new ones rarely erase older ones. Flowing lava can cover earlier impacts, and erosion can wear away crater rims. A low count might signal a recently renewed surface even on an ancient world. Small samples can also differ by chance.\n\nDensity alone gives a tentative relative order. To express an age in years requires a calibrated model connecting crater counts and impact history to independently dated surfaces.",
+        "example": "Two adjacent plains have similar pictures and areas. One shows lava filling several craters. Can their counts alone date the birth of the planet?",
+        "steps": [
+          "Lava has covered evidence of some earlier impacts.",
+          "The visible record can reflect exposure since resurfacing.",
+          "The planet existed before the lava arrived. Its age needs different evidence."
+        ]
+      }
+    ],
+    "apply": "Draw two equal grids with twelve circles each. Cover half of one grid with a paper “lava flow.” Count visible circles per whole grid again. Describe which part of the history your second count misses.",
+    "mistake": "A raw total can reward a larger map. Check area, size cutoff and preservation before using density as evidence about age.",
+    "practice": [
+      {
+        "q": "A 300 km² patch holds 15 qualifying craters. How many per 100 km²?",
+        "answer": 5,
+        "why": "The map contains three blocks of 100 km². Divide 15 by three. Dividing by 300 alone would give the count per single km².",
+        "hint": "How many 100 km² blocks fit?"
+      },
+      {
+        "q": "An image misses craters smaller than 5 km. Its neighbor misses those smaller than 2 km. Which shared minimum is the smallest fair choice?",
+        "options": [
+          "2 km",
+          "5 km",
+          "1 km"
+        ],
+        "answer": 1,
+        "why": "Both images resolve 5 km features. Smaller cutoffs let one image miss eligible craters.",
+        "hint": "Use the less detailed image to set the rule."
+      },
+      {
+        "q": "A crater rim crosses a boundary. The center lies in region B. Under our rule where is it counted?",
+        "options": [
+          "In A only",
+          "In both",
+          "In B only"
+        ],
+        "answer": 2,
+        "why": "The center determines membership. Counting every rim fragment could duplicate a crater.",
+        "hint": "Check the center."
+      },
+      {
+        "q": "A smooth surface shows a few craters and evidence of lava cover. What might the lava have done?",
+        "options": [
+          "Hidden older craters",
+          "Increased the image resolution",
+          "Proved the planet formed yesterday"
+        ],
+        "answer": 0,
+        "why": "Lava can bury old terrain. Its presence changes the visible record without changing the camera or dating the planet.",
+        "hint": "Imagine painting over a marked page."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A terrain has 42 craters in 600 km². Find the count per 100 km².",
+        "answer": 7,
+        "why": "Six equal blocks share 42 craters. The mean per block is 42 ÷ 6 = 7."
+      },
+      {
+        "q": "Which has higher density at the same size cutoff?",
+        "options": [
+          "10 craters in 500 km²",
+          "9 craters in 300 km²",
+          "Both densities are equal"
+        ],
+        "answer": 1,
+        "why": "The first has 2 per 100 km². The second has 3. The larger raw count belongs to the larger region."
+      },
+      {
+        "q": "What supports a relative age comparison?",
+        "options": [
+          "Two maps with different diameter cutoffs",
+          "One surface buried by recent lava",
+          "Similar impact rates, detection limits and preservation"
+        ],
+        "answer": 2,
+        "why": "Comparable conditions let exposure time help explain count differences. Unequal visibility or burial creates competing explanations."
+      },
+      {
+        "q": "What evidence would help convert density into years?",
+        "options": [
+          "A model calibrated with independently dated surfaces",
+          "The color of the image border",
+          "A larger printout of the same map"
+        ],
+        "answer": 0,
+        "why": "Calibration connects a measured density with elapsed time. A display change supplies no clock."
+      },
+      {
+        "q": "Two tiny equal patches have counts of one and two. What is the best next step?",
+        "options": [
+          "Assign exact ages now",
+          "Count more comparable terrain to check chance variation",
+          "Halve the diameter cutoff in only one patch"
+        ],
+        "answer": 1,
+        "why": "Chance can dominate small counts. More comparable samples help test the pattern. An uneven cutoff adds bias."
+      }
+    ],
+    "summary": "Filter by the same diameter rule, divide by area and compare preservation. A crater count records the exposed terrain’s history, subject to loss and chance.",
+    "review": "Build two examples where a map with the larger raw total has the smaller density. Show the calculation.",
+    "refs": [
+      [
+        "NASA · Polar scars and crater counts",
+        "https://science.nasa.gov/resource/polar-scars/"
+      ],
+      [
+        "NASA · Fresh craters on the Moon and Earth",
+        "https://science.nasa.gov/earth/earth-observatory/fresh-craters-on-the-moon-and-earth-39769/"
+      ],
+      [
+        "NASA · Absolute time and dated samples",
+        "https://science.nasa.gov/photojournal/absolute-time/"
+      ]
+    ],
+    "prereqs": [
+      "measure-shapes",
+      "ratios"
+    ]
+  },
+  {
+    "id": "starlight",
+    "stage": 2,
+    "subject": "Earth and Space Science",
+    "course": "Astrophysics",
+    "unit": "Measuring stars",
+    "topic": "Inverse-square law",
+    "title": "Why a bright star can look faint",
+    "minutes": 17,
+    "difficulty": "Intermediate",
+    "requires": "Multiply, divide and square a number. Compare ratios.",
+    "goals": [
+      "Distinguish total power from received power per unit area.",
+      "Predict a brightness ratio when distance and luminosity change."
+    ],
+    "intro": "Two stars look equally bright. One is twice as far from us. What would that imply about the light each star produces?",
+    "sections": [
+      {
+        "title": "Follow energy from source to detector",
+        "body": "A star’s luminosity is the energy it emits as radiation each second. Energy per second is power, measured in watts. A detector receives only a share. The incoming power per square meter is called flux. Here we use flux as our measure of apparent brightness across all wavelengths of light.\n\nImagine steady stars radiating equally in every direction through clear space. Put identical detectors facing them at equal distances. The more luminous star sends more energy through each equal patch.",
+        "example": "A detector receives 2 watts across 4 square meters. What flux strikes it uniformly?",
+        "steps": [
+          "Divide the received power among four equal patches.",
+          "2 ÷ 4 = 0.5 watts per square meter.",
+          "The detector samples only one patch of the light spreading from the star. Total luminosity is still unknown."
+        ]
+      },
+      {
+        "title": "Expand an imaginary shell",
+        "body": "Imagine nested spheres centered on a star. In clear space the same total power crosses each sphere. The area of a sphere is 4πr², where r is distance from the center and π is a constant about 3.14. Doubling r multiplies the area by four because both dimensions of a patch expand.\n\nFlux equals luminosity divided by that area. Multiply distance by a factor d and the flux becomes 1 divided by d² times its former value for the same star. This is the inverse-square law.",
+        "example": "A detector moves three times as far from a steady star. Its initial flux was 18 watts per square meter. What is the new value?",
+        "steps": [
+          "The area factor is 3 × 3 = 9.",
+          "The same power spreads across nine times the area.",
+          "18 ÷ 9 = 2 watts per square meter."
+        ]
+      },
+      {
+        "title": "Combine two changes",
+        "body": "Between two stars the luminosity may change too. Find the second star’s luminosity as a multiple of the first, then divide that multiple by the square of the distance multiple. The result is the second flux divided by the first. If intervening dust absorbs light, this simple model needs correction.",
+        "example": "Stars A and B give equal flux. B is twice as distant. How luminous is B compared with A?",
+        "steps": [
+          "Twice the distance spreads power across four times the area.",
+          "To keep power per area equal, B must supply four times the total power.",
+          "Check the ratio. 4 ÷ 2² = 1, matching the observation."
+        ]
+      }
+    ],
+    "apply": "Sketch a chart of relative flux for a fixed star at distances 1, 2, 3 and 4 in the same unit. Start at flux 1. Label the first two drops and explain why the curve flattens.",
+    "mistake": "Doubling the distance alone reduces flux to one quarter. The star itself can keep radiating at exactly the same power.",
+    "practice": [
+      {
+        "q": "A 3 m² detector receives 12 watts uniformly. Find the flux in watts per square meter.",
+        "answer": 4,
+        "why": "Divide total power by area. 12 ÷ 3 = 4. Multiplying by area would count each square meter again.",
+        "hint": "Share 12 equally across three patches."
+      },
+      {
+        "q": "Flux starts at 20. The same star is observed from twice the distance. What flux remains in the same units?",
+        "answer": 5,
+        "why": "The area grows by 2² = 4. Divide 20 by 4 to get 5. Halving would ignore the square.",
+        "hint": "Square the distance factor before dividing."
+      },
+      {
+        "q": "A star is 18 times as luminous and three times as distant as another. What is its flux divided by the other star’s flux?",
+        "answer": 2,
+        "why": "The power factor is 18 and the area factor is 9. The ratio is 18 ÷ 9 = 2.",
+        "hint": "Put the power factor on top."
+      },
+      {
+        "q": "Dust absorbs some light on its way here. What happens to the received flux compared with the clear-space model?",
+        "options": [
+          "It falls",
+          "It rises",
+          "It stays the same"
+        ],
+        "answer": 0,
+        "why": "The detector receives less power in the same area. The star can still produce the same luminosity.",
+        "hint": "Track which light reaches the detector."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which quantity describes the star’s entire radiation output per second?",
+        "options": [
+          "Flux at Earth",
+          "Luminosity",
+          "Detector area"
+        ],
+        "answer": 1,
+        "why": "Luminosity sums all emitted power. Flux measures the portion per receiving area."
+      },
+      {
+        "q": "A steady star gives flux 48 in chosen units. At four times the distance, what value would you measure?",
+        "answer": 3,
+        "why": "Four times farther means sixteen times the area. 48 ÷ 16 = 3."
+      },
+      {
+        "q": "A detector moves to half its previous distance. By what factor does its flux increase?",
+        "answer": 4,
+        "why": "Half the radius gives one quarter the area. The same power through that smaller area gives four times the flux."
+      },
+      {
+        "q": "Two stars give equal flux. The more distant one is five times as far away. How many times as luminous must it be?",
+        "answer": 25,
+        "why": "Five times the radius means 25 times the area. Matching flux requires 25 times the power."
+      },
+      {
+        "q": "An observed star has faint flux and unknown distance. Which conclusion follows?",
+        "options": [
+          "It must be weak",
+          "It must be close",
+          "Several luminosity and distance pairs could explain it"
+        ],
+        "answer": 2,
+        "why": "The flux is one ratio. Both a nearby weak star and a much stronger distant star could produce it."
+      }
+    ],
+    "summary": "Luminosity measures emitted power. Flux measures arriving power per area. For uniform radiation in clear space, flux scales directly with luminosity and inversely with distance squared.",
+    "review": "Draw two spheres of radii 1 and 2. Explain why equal flux on both spheres would require different source powers.",
+    "refs": [
+      [
+        "OpenStax Astronomy 2e · Behavior of light",
+        "https://openstax.org/books/astronomy-2e/pages/5-summary"
+      ],
+      [
+        "OpenStax Astronomy 2e · Brightness of stars",
+        "https://openstax.org/books/astronomy-2e/pages/17-summary"
+      ]
+    ],
+    "prereqs": [
+      "waves"
+    ]
+  },
+  {
+    "id": "redshift",
+    "stage": 2,
+    "subject": "Earth and Space Science",
+    "course": "Cosmology",
+    "unit": "Light from distant galaxies",
+    "topic": "Spectral lines",
+    "title": "Read the stretch in a galaxy’s light",
+    "minutes": 16,
+    "difficulty": "Intermediate",
+    "requires": "Subtract and divide decimals. Express a fraction as a percent.",
+    "goals": [
+      "Measure fractional change in wavelength.",
+      "Distinguish a measured shift from an explanation for it."
+    ],
+    "intro": "A familiar pair of marks in a galaxy’s light has moved. If the two marks move different amounts, could the same stretching process explain both?",
+    "sections": [
+      {
+        "title": "Recognize the pattern",
+        "body": "Light travels as waves. Wavelength measures the distance between neighboring crests. We can measure it in nanometers, abbreviated nm. A nanometer is one billionth of a meter. A spectrum separates light by wavelength. Atoms leave distinctive bright or dark marks called spectral lines at particular wavelengths.\n\nCompare a pattern with a laboratory pattern from the same kind of atom at rest. A line shifted toward longer wavelengths shows redshift. A shift toward shorter wavelengths is called blueshift. These names describe direction even when the light falls outside human vision.",
+        "example": "A line measured at 500 nm in the laboratory appears at 550 nm in a galaxy’s spectrum. Which direction did it shift?",
+        "steps": [
+          "Match the same line first.",
+          "550 nm is longer than 500 nm by 50 nm.",
+          "This is a redshift. The number 50 still carries a unit of length."
+        ]
+      },
+      {
+        "title": "Divide by the starting length",
+        "body": "Redshift z measures the fractional change. Subtract the laboratory wavelength from the observed wavelength. Divide that difference by the laboratory wavelength. The units cancel. A z of 0.1 means a 10% increase, or a final wavelength 1.1 times the original. A negative value indicates blueshift.",
+        "example": "Toy reference lines at 400 and 600 nm appear at 440 and 660 nm. Is the fractional stretch consistent?",
+        "steps": [
+          "The first change is 40 nm. Divide by 400 to get 0.10.",
+          "The second change is 60 nm. Divide by 600 to get 0.10.",
+          "Both match a 10% stretch even though the absolute changes differ."
+        ]
+      },
+      {
+        "title": "Interpret the shift",
+        "body": "Cosmology studies the universe on its largest scales. In the expanding universe model, space expands as light travels between distant galaxies. The light’s wavelength grows with that expansion. A pure cosmological redshift z corresponds to an expansion factor of 1 + z over the light’s journey.\n\nLocal motion can also shift spectral lines. A galaxy moving toward us relative to its surroundings can contribute a blueshift. A single measured shift needs physical context before it can tell us about expansion.",
+        "example": "Light emitted at 300 nm arrives at 600 nm. Assume the entire change comes from cosmic expansion. What is the expansion factor?",
+        "steps": [
+          "Compute z = (600 − 300) ÷ 300 = 1.",
+          "Add the original length’s share. The factor is 1 + 1 = 2.",
+          "Check by multiplying 300 nm by two. We recover 600 nm."
+        ]
+      }
+    ],
+    "apply": "Invent three laboratory lines and multiply each by 1.2. Change one observed result by 10 nm. Hand the two lists to a classmate and ask which pair breaks the shared pattern.",
+    "mistake": "Dividing by the final wavelength measures a different fraction. The laboratory wavelength is the reference. A doubling produces z = 1 and a factor of 2.",
+    "practice": [
+      {
+        "q": "A line at 700 nm appears at 693 nm. What direction is the shift?",
+        "options": [
+          "Redshift",
+          "Blueshift",
+          "No change"
+        ],
+        "answer": 1,
+        "why": "The wavelength shortened by 7 nm, which is a blueshift even if the light still looks red.",
+        "hint": "Compare lengths, ignoring the perceived color."
+      },
+      {
+        "q": "A 400 nm line arrives at 500 nm. Find z as a decimal.",
+        "answer": 0.25,
+        "why": "The difference is 100 nm. Divide by the starting 400 nm to get 0.25. A value of 0.2 would use the final wavelength.",
+        "hint": "Use the original wavelength below the fraction bar."
+      },
+      {
+        "q": "A 600 nm line has z = 0.1. Find the observed wavelength in nm.",
+        "answer": 660,
+        "why": "Ten percent of 600 is 60 nm. Add it to the original length to get 660 nm.",
+        "hint": "The scale factor is 1 + z."
+      },
+      {
+        "q": "Two matched lines start at 300 and 500 nm. Which observed pair fits one stretch factor?",
+        "options": [
+          "330 and 530 nm",
+          "310 and 550 nm",
+          "360 and 600 nm"
+        ],
+        "answer": 2,
+        "why": "The last pair multiplies both by 1.2. Adding a fixed length or using unequal multipliers produces different fractional changes.",
+        "hint": "Divide each observed value by its starting value."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What does a spectrum sort light by in this lesson?",
+        "options": [
+          "Wavelength",
+          "Galaxy age",
+          "Number of stars"
+        ],
+        "answer": 0,
+        "why": "Spectral marks sit at wavelengths. Age and star counts require additional interpretation."
+      },
+      {
+        "q": "A 500 nm reference line arrives at 600 nm. What is z?",
+        "answer": 0.2,
+        "why": "The change is 100 nm. Divide by the reference 500 nm to obtain 0.2. The factor 1.2 includes the starting length."
+      },
+      {
+        "q": "What z results when a 400 nm reference line arrives at 380 nm?",
+        "answer": -0.05,
+        "why": "380 − 400 = −20 nm. Dividing by 400 gives −0.05. The negative sign identifies a shorter wavelength."
+      },
+      {
+        "q": "For pure cosmological redshift z = 0.75, what is the expansion factor?",
+        "answer": 1.75,
+        "why": "The starting share is 1 and the added share is 0.75. Their sum is 1.75."
+      },
+      {
+        "q": "Why hesitate before attributing one shift entirely to cosmic expansion?",
+        "options": [
+          "Expansion always shortens wavelengths",
+          "Local motion can contribute to the shift",
+          "Laboratory wavelengths cannot be measured"
+        ],
+        "answer": 1,
+        "why": "A local velocity can shift the lines too. Expansion stretches light, and laboratory measurements provide the comparison."
+      }
+    ],
+    "summary": "Compare matching lines, compute the fractional change from the laboratory value and check whether several lines agree. Explaining the result requires a model.",
+    "review": "Explain why an increase of 30 nm matters more for a 300 nm line than for a 600 nm line. Calculate z for both.",
+    "refs": [
+      [
+        "European Space Agency · What is red shift?",
+        "https://www.esa.int/ga/articles/about-us/directorates/science/what-is-red-shift"
+      ],
+      [
+        "University of Wisconsin–Madison · Cosmology lecture notes, redshift",
+        "https://munchmeyer.physics.wisc.edu/wp-content/uploads/2024/06/Cosmology_Lecture_Notes.pdf#page=12"
+      ]
+    ],
+    "prereqs": [
+      "starlight"
+    ]
+  },
+  {
+    "id": "bottlenecks",
+    "stage": 3,
+    "subject": "Design",
+    "course": "Practical problem-solving",
+    "unit": "Project lab",
+    "topic": "Throughput",
+    "title": "Unblock a school supply line",
+    "minutes": 20,
+    "difficulty": "Intermediate",
+    "requires": "Divide whole numbers and compare rates.",
+    "goals": [
+      "Identify a capacity limit in a sequence of tasks.",
+      "Test a proposed change and predict when the limit moves."
+    ],
+    "intro": "A team packs learning kits. The labeling table is always busy. Would a second labeler really increase the number of finished kits per hour?",
+    "sections": [
+      {
+        "title": "Put work in common units",
+        "body": "A process is a sequence of tasks. Each station handles one task. A station’s capacity is its maximum sustainable rate, such as kits per hour. For one worker who repeats a task at a steady pace, divide 60 minutes by the minutes per kit. This converts a time per kit into kits per hour.\n\nAssume separate workers at separate stations. Each kit visits every station once, and different stations can work on different kits at the same time. Allow room for unfinished kits to wait.",
+        "example": "Sorting takes 2 minutes, packing takes 5 and labeling takes 3 per kit. Find each hourly capacity.",
+        "steps": [
+          "The sorter can prepare 60 ÷ 2 = 30 kits.",
+          "The packer can handle 60 ÷ 5 = 12 kits.",
+          "The labeler can finish 60 ÷ 3 = 20 kits. Now all three rates use kits per hour."
+        ]
+      },
+      {
+        "title": "Find the limiting step",
+        "body": "A bottleneck is a station that sets the process capacity. In this simple line it has the smallest capacity. Every finished kit must pass through that station, so the line cannot sustain a higher rate. Throughput is the actual rate of completed kits. Low demand, shortages and interruptions can reduce throughput.\n\nHere we estimate an ideal steady rate after startup. The first kit takes time to travel through all stations. A count in the first hour starting empty may differ from the steady rate.",
+        "example": "With capacities 30, 12 and 20 and demand of 18 kits per hour, where is the limit?",
+        "steps": [
+          "Packing can process only 12 kits per hour. An order for 18 exceeds that limit.",
+          "If sorting keeps feeding 18 per hour, 18 − 12 = 6 unfinished kits join the packing queue each hour.",
+          "Steady output can reach 12 per hour under the stated assumptions. Faster labels would still wait for packing."
+        ]
+      },
+      {
+        "title": "Test a change",
+        "body": "Two workers doing the same task independently at separate tables can add their capacities if each has supplies. Recompute the smallest rate after every change. The bottleneck can move. Compare this new capacity with demand before choosing a change.",
+        "example": "A second independent packer adds 12 kits per hour. Demand stays at 18. How much does ideal steady output increase?",
+        "steps": [
+          "Packing capacity becomes 24. Sorting, packing and labeling now have rates 30, 24 and 20.",
+          "Labeling sets the new capacity of 20. Demand limits ideal output to 18.",
+          "Output rises from 12 to 18, a gain of 6 per hour. The extra capacity provides room for higher demand."
+        ]
+      }
+    ],
+    "apply": "Run a paper simulation. Draw three stations rated at 5, 2 and 4 cards per round. Start with 18 paper tokens. Each round move up to each station’s limit, starting from the last station and working backward so no token moves twice. Feed three new tokens into station one before each round. Record output and waiting tokens for six rounds. Repeat with the middle capacity raised to four. Compare the last three rounds and explain the startup delay.",
+    "mistake": "Adding station times estimates one kit’s processing time without waiting. For the sustained rate of an overlapping line, compare station capacities. These answer different questions.",
+    "practice": [
+      {
+        "q": "A worker takes 6 minutes per kit. What is the hourly capacity?",
+        "answer": 10,
+        "why": "There are ten groups of six minutes in an hour. Multiplying by 60 would use the reciprocal rate.",
+        "hint": "How many six-minute intervals fit in sixty?"
+      },
+      {
+        "q": "Station rates are 15, 9 and 11 per hour. Which station limits steady capacity?",
+        "options": [
+          "First",
+          "Second",
+          "Third"
+        ],
+        "answer": 1,
+        "why": "All finished work passes the second station. Its rate of nine is the smallest.",
+        "hint": "Compare the rates in the same units."
+      },
+      {
+        "q": "A queue receives 14 items per hour and 9 are processed per hour. How many extra waiting items accumulate in two hours?",
+        "answer": 10,
+        "why": "Five more items arrive than leave each hour. Two hours add ten. Counting all arrivals ignores processed items.",
+        "hint": "Find the net change first."
+      },
+      {
+        "q": "Two independent workers each process 8 kits per hour at one stage. What is their combined hourly capacity?",
+        "answer": 16,
+        "why": "They can work simultaneously, so add 8 + 8. Taking the smaller rate would describe required consecutive steps.",
+        "hint": "Each handles a different kit."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "One table takes 4 minutes per item. How many items per hour can it process?",
+        "answer": 15,
+        "why": "Sixty minutes divided by four minutes per item gives 15 items per hour."
+      },
+      {
+        "q": "Stations handle 24, 12 and 16 items per hour. With ample demand and supplies, what is the ideal steady hourly output?",
+        "answer": 12,
+        "why": "The middle station limits all items to 12 per hour. Adding rates would count the same item multiple times."
+      },
+      {
+        "q": "A line has rates 18, 10 and 15. Which single change raises its capacity?",
+        "options": [
+          "Raise 18 to 24",
+          "Raise 15 to 30",
+          "Raise 10 to 14"
+        ],
+        "answer": 2,
+        "why": "Raising the minimum to 14 lifts the line’s capacity to 14. The other changes leave the 10 limit unchanged."
+      },
+      {
+        "q": "Demand is 9 per hour for a line with capacities 14, 17 and 11. If workers only fill requested orders, what is the ideal steady hourly output?",
+        "answer": 9,
+        "why": "The line can handle 11 per hour, yet only nine orders arrive. Demand sets the lower limit."
+      },
+      {
+        "q": "Why might the first round produce zero even with high station capacities?",
+        "options": [
+          "The line starts empty and work must reach the last station",
+          "The first station always has zero capacity",
+          "No line can have simultaneous work"
+        ],
+        "answer": 0,
+        "why": "Startup delays the first completion. Once the line fills, stations can handle different items at once."
+      }
+    ],
+    "summary": "Convert each step into a rate, find the smallest capacity, then account for demand and startup. Recheck every stage after a proposed improvement.",
+    "review": "Draw a fresh three-step process. Predict which queue grows, change one rate and explain why the bottleneck stays or moves.",
+    "refs": [
+      [
+        "California State University, Northridge · Capacity and bottlenecks",
+        "https://www.csun.edu/~aa2035/CourseBase/Chapters/Process_Flow_Engineering.pdf#page=23"
+      ],
+      [
+        "Colorado Health Foundation · Operations management module",
+        "https://coloradohealth.org/sites/default/files/documents/2017-01/BusinessOperationsManagement.pdf#page=6"
+      ]
+    ],
+    "prereqs": [
+      "ratios"
+    ]
+  },
+  {
+    "id": "development-indicators",
+    "stage": 4,
+    "subject": "Society",
+    "course": "Civilization development",
+    "unit": "Evidence for progress",
+    "topic": "Human development indicators",
+    "title": "Who benefits from a more capable city?",
+    "minutes": 18,
+    "difficulty": "Intermediate",
+    "requires": "Calculate fractions and percentages.",
+    "goals": [
+      "Build an access indicator with a clear denominator.",
+      "Identify inequalities hidden by a citywide average.",
+      "Separate measured outcomes from future targets."
+    ],
+    "intro": "A fictional city doubles its electricity production. Several neighborhoods still have no evening study space. Has the city made education more accessible?",
+    "sections": [
+      {
+        "title": "Start with the question",
+        "body": "An indicator is a measurable quantity chosen to represent part of a larger goal. Electricity production describes a physical output. People’s access to a service requires a different measure. A proxy is an indirect measure. For example, counting study spaces can suggest opportunity, yet it cannot show how much a person learned.\n\nReal frameworks choose different indicators for different questions. The UN Development Programme’s Human Development Index summarizes average achievement in health, education and standard of living. The United Nations also tracks the share of people with electricity access. Neither alone describes every feature of a society.",
+        "example": "A city wants more students to have a usable study space after school. What could it count?",
+        "steps": [
+          "Define usable for this project as free, open at least two evenings a week and reachable within 20 minutes by an accessible route.",
+          "Count students with access under that rule and all enrolled students in the same area and term.",
+          "The share meeting the rule directly addresses access. To measure learning, add separate evidence such as comparable assessments."
+        ]
+      },
+      {
+        "title": "Combine counts before percentages",
+        "body": "An access rate is the number meeting a definition divided by the whole eligible group, multiplied by 100 for a percent. The whole group is the denominator. Keep the same rule for each neighborhood. Report group rates alongside the total.\n\nDifferent sized districts contribute different numbers of students. Combining counts gives each student equal weight. A simple average of two district percentages gives each district equal weight and can answer a different question.",
+        "example": "North has 90 of 100 students with access. South has 10 of 20. Find the rate for all students.",
+        "steps": [
+          "North has 90% access and South has 50%. Their difference is 40 percentage points, found by subtraction.",
+          "Together 90 + 10 = 100 students have access out of 100 + 20 = 120. The rate is about 83.3%.",
+          "Averaging 90% and 50% gives 70%, which overweights the smaller district when counting students."
+        ]
+      },
+      {
+        "title": "Label a future scenario",
+        "body": "A measured value describes observations under a stated definition. A target describes a desired result. A scenario describes what would happen under assumptions. A proposed change can improve an indicator on paper and still need evidence from actual use.\n\nCheck changes in who gets counted. If enrollment shifts, recalculate the denominator. If records are missing, report the uncertainty instead of treating every missing record as a success.",
+        "example": "A proposed South study room would reach six additional students. Suppose enrollment and other access stay fixed. What happens to the gap?",
+        "steps": [
+          "South would rise from 10 to 16 students out of 20, or 80%.",
+          "North would remain at 90%. The gap would shrink from 40 to 10 percentage points.",
+          "Label this a scenario. Verify opening hours and actual routes after launch before calling it a measured gain."
+        ]
+      }
+    ],
+    "apply": "Make a one-page proposal for a fictional learning center using invented counts only. Show two district rates, the combined rate, the gap and a target. Propose a change under a fixed room budget. Name a group the enrollment rule might miss and one extra indicator you would report.",
+    "mistake": "More energy can support new services, but total generation tells us little about distribution. Measure access and outcomes separately. Keep a scenario distinct from an observation.",
+    "practice": [
+      {
+        "q": "Of 80 eligible students, 60 have access. What percentage have access? Enter the number before the percent sign.",
+        "answer": 75,
+        "why": "60 ÷ 80 = 0.75. Multiplying by 100 gives 75 percent. Sixty was the count.",
+        "hint": "Use all 80 in the denominator."
+      },
+      {
+        "q": "Two areas have access rates of 85% and 65%. How many percentage points separate them?",
+        "answer": 20,
+        "why": "Subtract the rates to get 20 points. A relative percent change would divide by a reference rate and answer another question.",
+        "hint": "Take the larger rate minus the smaller."
+      },
+      {
+        "q": "A city says a new room could raise access if buses run later. What kind of statement is this?",
+        "options": [
+          "An observation",
+          "A scenario",
+          "A completed assessment"
+        ],
+        "answer": 1,
+        "why": "The claim depends on a future condition. A count after the change would provide observational evidence.",
+        "hint": "Look for the word “if.”"
+      },
+      {
+        "q": "Area A has 40 of 50 served and B has 20 of 30. What percentage of all eligible students are served?",
+        "answer": 75,
+        "why": "Combine 60 served and 80 eligible. The share is 60 ÷ 80 × 100 = 75. The areas differ in size.",
+        "hint": "Add both top counts, then both bottom counts."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which indicator best addresses whether students can reach a free study room within 20 minutes?",
+        "options": [
+          "Total energy produced",
+          "Number of room posters",
+          "Share of eligible students meeting that travel and cost rule"
+        ],
+        "answer": 2,
+        "why": "The share measures the defined access condition. Energy and posters describe resources or publicity."
+      },
+      {
+        "q": "In two districts 30 of 40 and 12 of 20 have access. What percentage of students have access overall?",
+        "answer": 70,
+        "why": "There are 42 successes out of 60 students. Dividing and multiplying by 100 gives 70. Giving the two percentages equal weight would miscount students."
+      },
+      {
+        "q": "One area reaches 92% access and another 68%. Find the difference in percentage points.",
+        "answer": 24,
+        "why": "Subtract 68 from 92. The 24-point gap describes the difference in rates, regardless of district sizes."
+      },
+      {
+        "q": "Which dimensions does the Human Development Index summarize?",
+        "options": [
+          "Health, education and standard of living",
+          "Power output and construction speed",
+          "Only school attendance"
+        ],
+        "answer": 0,
+        "why": "The index combines three broad dimensions. Energy production and a single education measure each cover much less."
+      },
+      {
+        "q": "A city announces a goal of universal access next year. What should an honest chart show today?",
+        "options": [
+          "100% as the current result",
+          "The latest measured rate and a clearly separate target",
+          "Only the target, labeled achieved"
+        ],
+        "answer": 1,
+        "why": "A goal describes an intended future. Keep the dated observation visible so later progress can be assessed."
+      }
+    ],
+    "summary": "Choose an indicator tied to an explicit question. Combine counts carefully, show group differences and identify what the measure leaves out. Label targets and scenarios as future possibilities.",
+    "review": "Create a city where the overall rate rises while one district’s rate falls. Use fixed group sizes and check your totals.",
+    "refs": [
+      [
+        "UN Development Programme · Human Development Index",
+        "https://hdr.undp.org/data-center/human-development-index"
+      ],
+      [
+        "UN Statistics Division · Electricity access indicator 7.1.1",
+        "https://unstats.un.org/sdgs/metadata/files/Metadata-07-01-01.pdf"
+      ]
+    ],
+    "prereqs": [
+      "reading-data",
+      "percentages"
+    ]
+  }
+]

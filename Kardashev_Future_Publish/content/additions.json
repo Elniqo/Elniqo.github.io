@@ -1,0 +1,1221 @@
+[
+  {
+    "id": "periodic",
+    "stage": 2,
+    "subject": "Chemistry",
+    "course": "Periodic table",
+    "unit": "Element patterns",
+    "topic": "Groups and periods",
+    "title": "Read an element’s address",
+    "minutes": 14,
+    "difficulty": "Beginner",
+    "goals": [
+      "Identify an element from its atomic number.",
+      "Use a row and column to make a cautious prediction."
+    ],
+    "requires": "Know that an atom has positively charged protons in its center.",
+    "intro": "Two cards show Mg with 12 and 24.305, and Ca with 20 and 40.078. Which number tells you what the atom is? Which clue suggests these elements might behave alike?",
+    "sections": [
+      {
+        "title": "An element has an ID",
+        "body": "An element is a kind of atom defined by its proton count. The atomic number, often printed above the symbol, gives that count. A symbol is the short name used in formulas. Capitalization matters. Mg is one symbol for magnesium.\n\nRead the key on your table. The number labeled atomic mass describes mass, often averaged over different forms of the element. Rounding it can give the wrong proton count.",
+        "example": "Magnesium has atomic number 12 and average atomic mass 24.305. An atom with 12 protons gains an electron. What element is it?",
+        "steps": [
+          "Changing a negatively charged electron changes the atom’s charge.",
+          "The center still has 12 protons. Its atomic number is still 12.",
+          "It remains magnesium. Rounding 24.305 to 24 would give a different element’s number."
+        ]
+      },
+      {
+        "title": "Read in two directions",
+        "body": "The modern table orders elements by increasing atomic number. A horizontal row is a period. A vertical column is a group. Groups are numbered 1 through 18. Short rows can include gaps, so follow the column labels across any blank spaces.\n\nRead this small window from the left side. In period 2 the first two cells are Li (3) and Be (4). Period 3 begins Na (11), Mg (12). Period 4 begins K (19), Ca (20). The numbers in parentheses here are atomic numbers. Ca stands for calcium.",
+        "example": "Which element occupies period 3, group 2? Which element is directly above it?",
+        "steps": [
+          "Move to the row beginning Na. Period 3 is the row label.",
+          "Move to its second cell. Mg occupies group 2.",
+          "Keep that column and move up to period 2. You reach Be."
+        ]
+      },
+      {
+        "title": "Use a pattern as a prediction",
+        "body": "Electrons occupy regions around an atom’s center. The outer electrons are especially important in chemical bonding. For many elements in the outer columns, members of a group have similar outer electron arrangements. Their behavior often resembles one another’s.\n\nA pattern can guide a comparison. Exact properties still need evidence.",
+        "example": "In the three rows shown, would Na or Ca be a promising first comparison for Mg?",
+        "steps": [
+          "Na and Mg sit next to one another in period 3.",
+          "Ca and Mg occupy group 2 in different periods. This is the stronger clue for similar outer electrons.",
+          "Choose Ca for the first comparison. It can still have a different mass or melting point."
+        ]
+      }
+    ],
+    "apply": "Sketch the six cells on paper. Cover the symbols. Ask someone to name a period and group, then uncover that cell and explain one thing the address suggests and one thing it leaves unknown.",
+    "mistake": "Cell numbers do different jobs. Group 2, period 3 describes a location. Atomic number 12 gives a proton count. Neither group nor period alone identifies Mg.",
+    "practice": [
+      {
+        "q": "On a card marked Li, atomic number 3, average mass 6.94, how many protons are in one atom?",
+        "answer": 3,
+        "why": "The atomic number directly counts protons. Rounding 6.94 gives a mass estimate, so 7 would answer another question.",
+        "hint": "Find the label that counts positive particles."
+      },
+      {
+        "q": "Period 4 begins K, Ca. Which group contains K?",
+        "answer": 1,
+        "why": "K occupies the first column, group 1. The 4 labels the entire row.",
+        "hint": "Read left to right starting at group 1."
+      },
+      {
+        "q": "Be sits directly above Mg. Which label do they share?",
+        "options": [
+          "Period",
+          "Group",
+          "Atomic number"
+        ],
+        "answer": 1,
+        "why": "A vertical line preserves a group. Moving up changes period and atomic number.",
+        "hint": "Draw the two cells vertically."
+      },
+      {
+        "q": "Li, Na and K share a column. What is reasonable to investigate?",
+        "options": [
+          "Whether all have identical masses",
+          "Whether they are the same element",
+          "Whether they show similar chemical behavior"
+        ],
+        "answer": 2,
+        "why": "A group can suggest similar chemistry. Different atomic numbers identify different elements, and a shared group gives no rule of identical masses.",
+        "hint": "Consider which electrons interact with neighbors."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "An atom has 20 protons and 18 electrons. What is its atomic number?",
+        "answer": 20,
+        "why": "Count the 20 protons. The difference of 2 describes charge and 18 counts electrons."
+      },
+      {
+        "q": "A table shows Na (11) then Mg (12) side by side in one row. Which term describes that row?",
+        "options": [
+          "Period",
+          "Group",
+          "Atomic mass"
+        ],
+        "answer": 0,
+        "why": "A period runs across the page. Groups run vertically. Atomic mass is a property of the individual entry."
+      },
+      {
+        "q": "Period 2 begins Li, Be. Period 3 begins Na, Mg. Which is below Li?",
+        "options": [
+          "Be",
+          "Mg",
+          "Na"
+        ],
+        "answer": 2,
+        "why": "Stay in column 1 while moving down one row. Be is to the right and Mg is diagonal."
+      },
+      {
+        "q": "Period 4 begins K (19), Ca (20). Give the group number of the element with 20 protons.",
+        "answer": 2,
+        "why": "20 identifies Ca. It sits in column 2 of row 4, so the group number is 2."
+      },
+      {
+        "q": "What would be weak evidence that two elements have exactly the same melting point?",
+        "options": [
+          "Repeated measurements under matched conditions",
+          "Shared group alone",
+          "Two reliable tables reporting identical values under the same conditions"
+        ],
+        "answer": 1,
+        "why": "The group suggests related behavior without settling a numerical value. Matched measurements or records address the actual melting point."
+      }
+    ],
+    "summary": "Atomic number identifies an element. A period gives its row, a group gives its column, and column patterns can suggest useful comparisons.",
+    "review": "Tomorrow, draw the six-cell window from memory. Use it to explain why the element with atomic number 11 shares a group with 19 and a period with 12.",
+    "refs": [
+      [
+        "BCcampus · The periodic table",
+        "https://pressbooks.bccampus.ca/inorganicchemistrychem250/chapter/the-periodic-table/"
+      ],
+      [
+        "Royal Society of Chemistry · Magnesium",
+        "https://periodic-table.rsc.org/element/12/magnesium"
+      ],
+      [
+        "Royal Society of Chemistry · Calcium",
+        "https://periodic-table.rsc.org/element/20/calcium-Calcium"
+      ]
+    ],
+    "prereqs": [
+      "atoms"
+    ]
+  },
+  {
+    "id": "bonding",
+    "stage": 2,
+    "subject": "Chemistry",
+    "course": "Chemical bonding",
+    "unit": "Forces between particles",
+    "topic": "Ions and shared electrons",
+    "title": "Why atoms hold together",
+    "minutes": 16,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Distinguish ionic attraction from electron sharing.",
+      "Find a neutral ratio of positive and negative ions."
+    ],
+    "requires": "An atom contains positive protons and negative electrons. You can add signed numbers and read a small lower number in a formula as a count.",
+    "intro": "A grain of salt and a molecule of hydrogen both contain particles held together by electrical forces. Why do their formulas, NaCl and H₂, tell such different stories?",
+    "sections": [
+      {
+        "title": "Account for the charge",
+        "body": "An ion is an atom or group of atoms with an overall electric charge. In the units we use here a proton contributes +1 and an electron contributes −1. An atom with equal counts is neutral. A positive ion is a cation. A negative ion is an anion.\n\nA raised sign gives the charge of one ion. Mg²⁺ means a magnesium ion with charge +2. A sign alone means one unit of charge.",
+        "example": "A neutral magnesium atom has 12 protons and 12 electrons. What is its charge after losing two electrons?",
+        "steps": [
+          "Its center still supplies +12.",
+          "Ten electrons remain, contributing −10.",
+          "Adding gives +2. Losing negative charge makes a positive ion."
+        ]
+      },
+      {
+        "title": "Build a neutral pattern",
+        "body": "Opposite charges attract. In an ionic solid this attraction holds positive and negative ions in an extended repeating structure. The simplest whole-number ratio in that structure is called a formula unit. The numbers must make the total charge zero for an electrically neutral compound.\n\nA lower number counts how many of the preceding symbol occur in the ratio. Write no number for one.",
+        "example": "Compare Na⁺ with Cl⁻, then Mg²⁺ with Cl⁻. What formulas describe neutral ratios?",
+        "steps": [
+          "One Na⁺ and one Cl⁻ give +1 − 1 = 0. Write NaCl.",
+          "One Mg²⁺ and one Cl⁻ give +2 − 1 = +1. Another Cl⁻ contributes the missing −1.",
+          "The ratio is one Mg to two Cl, so write MgCl₂. The 2 counts chloride ions."
+        ]
+      },
+      {
+        "title": "Recognize sharing",
+        "body": "In a covalent bond two atoms share electrons. A shared pair can be attracted by both positive centers. At a suitable separation this arrangement can be more stable than distant atoms. Very close centers repel strongly.\n\nA molecule is a distinct group of bonded atoms. In a drawing of a molecule a single line between symbols can represent a shared pair. The two models in this lesson are starting points. Real bonds can share electrons unequally.",
+        "example": "What do H—H and H₂ describe?",
+        "steps": [
+          "Read the line as one shared pair of electrons between two hydrogen atoms.",
+          "Count two H symbols. The formula H₂ records the same two atoms in one molecule.",
+          "Unlike a pair picked from a salt crystal, this pair of atoms forms a distinct molecule."
+        ]
+      }
+    ],
+    "apply": "On paper, draw six circles labeled +2 and twelve labeled −1. Arrange them into repeated neutral groups. Explain why the formula records a ratio even when a crystal contains far more particles than one group.",
+    "mistake": "Keep raised and lowered numbers separate. The 2 in Mg²⁺ measures charge on one ion. The 2 in MgCl₂ counts chloride ions in a formula unit.",
+    "practice": [
+      {
+        "q": "A particle has 9 protons and 10 electrons. What is its signed charge?",
+        "answer": -1,
+        "why": "The protons give +9 and the electrons give −10. Their sum is −1. An extra negative particle makes an anion.",
+        "hint": "Subtract electron count from proton count."
+      },
+      {
+        "q": "How many Cl⁻ ions balance one Ca²⁺ ion?",
+        "answer": 2,
+        "why": "Two contributions of −1 cancel +2. With just one chloride ion the total would be +1.",
+        "hint": "Write +2 and subtract 1 repeatedly until zero."
+      },
+      {
+        "q": "What does a single line in the covalent drawing H—H represent?",
+        "options": [
+          "An electron missing",
+          "Two protons touching",
+          "A shared pair of electrons"
+        ],
+        "answer": 2,
+        "why": "The line marks sharing between atoms. It describes neither the loss of charge nor contact between centers.",
+        "hint": "Name the particles attracted to both centers."
+      },
+      {
+        "q": "Which ratio balances Al³⁺ with O²⁻ in the smallest whole numbers?",
+        "options": [
+          "One Al and one O",
+          "Two Al and three O",
+          "Three Al and two O"
+        ],
+        "answer": 1,
+        "why": "Two positive ions give +6 and three negative ions give −6. One each leaves +1. Reversing the successful counts leaves +5.",
+        "hint": "Look for the first positive multiple common to 3 and 2."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How many electrons remain after a neutral atom with 11 electrons forms a +1 ion?",
+        "answer": 10,
+        "why": "Losing one negative charge gives +1. Gaining an electron instead would make a −1 ion."
+      },
+      {
+        "q": "Which model explains the attraction keeping an ionic crystal together?",
+        "options": [
+          "Opposite charges pulling toward each other",
+          "Positive centers alone attracting each other",
+          "Each ion being electrically neutral"
+        ],
+        "answer": 0,
+        "why": "Positive and negative ions attract. Two positive centers repel and an individual ion has nonzero charge."
+      },
+      {
+        "q": "A model pairs one X³⁺ with singly negative Y⁻ ions. How many Y⁻ ions balance it?",
+        "answer": 3,
+        "why": "Three ions supply −3, balancing +3. A single Y⁻ would leave +2."
+      },
+      {
+        "q": "In a solid made of Mg²⁺ and Cl⁻, what does MgCl₂ describe?",
+        "options": [
+          "A magnesium ion of charge −2",
+          "A crystal containing exactly three particles",
+          "The simplest count ratio, one to two"
+        ],
+        "answer": 2,
+        "why": "The lower number belongs to Cl. The ratio can repeat many times throughout a solid. The raised +2 would describe magnesium charge."
+      },
+      {
+        "q": "Which description fits a covalent hydrogen molecule?",
+        "options": [
+          "A continuous crystal of positive and negative ions",
+          "Two hydrogen atoms with a shared electron pair",
+          "Two bare positive centers with no electrons"
+        ],
+        "answer": 1,
+        "why": "Hydrogen’s two atoms share a pair attracted to both centers. A repeating ionic structure fits a salt, and bare positive centers repel."
+      }
+    ],
+    "summary": "An ion carries net charge. Ionic solids hold oppositely charged ions in ratios that can balance to zero. A covalent bond involves shared electrons.",
+    "review": "Reconstruct the neutral ratios for +1 with −2 and +3 with −2. Then sketch H—H and label what the line means.",
+    "refs": [
+      [
+        "OpenStax · Ionic bonding",
+        "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding"
+      ],
+      [
+        "BCcampus · Covalent bonding",
+        "https://pressbooks.bccampus.ca/inorganicchemistrychem250/chapter/covalent-bonding/"
+      ],
+      [
+        "OpenStax · Molecular and ionic compounds",
+        "https://openstax.org/books/chemistry/pages/2-6-molecular-and-ionic-compounds"
+      ]
+    ],
+    "prereqs": [
+      "atoms",
+      "formulas"
+    ]
+  },
+  {
+    "id": "reactions",
+    "stage": 2,
+    "subject": "Chemistry",
+    "course": "Chemical reactions",
+    "unit": "Conserving atoms",
+    "topic": "Balancing equations",
+    "title": "Where did the iron atoms go?",
+    "minutes": 18,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Count each element on both sides of an equation.",
+      "Choose whole-number coefficients without changing chemical formulas.",
+      "Explain why Fe₂O₃ does not require Fe₂ as a starting substance."
+    ],
+    "requires": "Recognize symbols such as Fe for iron and O for oxygen. Read lower numbers in a chemical formula and multiply whole numbers.",
+    "intro": "A diagram shows individual iron symbols on the left and Fe₂O₃ on the right. Did the iron have to arrive in pairs? An atom count can settle the question.",
+    "sections": [
+      {
+        "title": "Make a before-and-after list",
+        "body": "In an ordinary chemical reaction, atoms rearrange into new substances. The starting substances are reactants. The substances formed are products. An arrow points from reactants to products. A plus sign separates different substances on the same side.\n\nA balanced equation accounts for the same number of atoms of each element on both sides. Checking only the grand total could hide a missing atom of one element and an extra atom of another.",
+        "example": "Read the incomplete equation Fe + O₂ → Fe₂O₃. What is missing from the left-hand count?",
+        "steps": [
+          "Read Fe as one iron atom in the count and O₂ as two oxygen atoms grouped in one oxygen molecule.",
+          "A unit of iron(III) oxide, Fe₂O₃, accounts for two iron and three oxygen atoms.",
+          "With one copy of everything the left side is short one Fe and one O. Whole molecules of O₂ add oxygen in pairs, so simply adding a lone oxygen atom would change the problem."
+        ]
+      },
+      {
+        "title": "Change the number of copies",
+        "body": "A coefficient is the multiplier in front of a whole formula. A subscript is a lower number that belongs inside it. Changing a subscript can change which substance the formula represents. Once the substances are identified, keep their formulas fixed and adjust coefficients.\n\nIn an ionic solid such as iron(III) oxide, the formula gives a ratio in a repeating structure. The two in Fe₂O₃ counts iron in that ratio. It requires no separate Fe₂ molecule.",
+        "example": "Balance Fe + O₂ → Fe₂O₃ using the smallest positive whole numbers.",
+        "steps": [
+          "Oxygen comes in twos on the left and threes on the right. The first shared total is 6.",
+          "Use 3O₂ for six O atoms and 2Fe₂O₃ for the same six O atoms.",
+          "Two units on the right also contain 2 × 2 = 4 Fe atoms. Supply 4Fe on the left.",
+          "Check 4Fe + 3O₂ → 2Fe₂O₃. Both sides have four Fe and six O. The coefficients share no factor greater than one."
+        ]
+      },
+      {
+        "title": "Check every element again",
+        "body": "Fixing one count can disturb another. Keep a two-column list for each element, update it every time a coefficient changes, and stop only when all rows match. A missing coefficient means one. If all coefficients share a factor, divide every coefficient by it for the simplest whole-number form.",
+        "example": "On paper, balance H₂ + O₂ → H₂O. Here H is hydrogen.",
+        "steps": [
+          "O₂ supplies two oxygen atoms, so write 2H₂O on the right.",
+          "This gives four hydrogen atoms on the right. Write 2H₂ on the left.",
+          "Read 2H₂ + O₂ → 2H₂O. Hydrogen counts are four and four. Oxygen counts are two and two. The molecules changed while the atom counts stayed fixed."
+        ]
+      }
+    ],
+    "apply": "Draw four Fe tokens and three pairs of O tokens on paper. Regroup the ten symbols into two copies of the Fe₂O₃ ratio. Label this a counting model. It does not show the crystal’s geometry or the steps a reaction takes.",
+    "mistake": "Writing 3O₂ as O₆ changes the grouping. The first expression represents three two-atom molecules. The second would describe a single formula with six oxygen atoms.",
+    "practice": [
+      {
+        "q": "How many iron atoms are represented by 3Fe₂O₃?",
+        "answer": 6,
+        "why": "Each unit contributes two Fe, so three units contribute 3 × 2 = 6. The other subscript counts oxygen.",
+        "hint": "Read the subscript attached to Fe first, then multiply."
+      },
+      {
+        "q": "Why keep the small 3 in Fe₂O₃ fixed while balancing?",
+        "options": [
+          "It gives the number of reactants",
+          "It defines the oxygen count in the product ratio",
+          "It counts copies of the whole formula"
+        ],
+        "answer": 1,
+        "why": "The subscript is part of the product’s identity. A coefficient counts copies, and reactants are on the opposite side.",
+        "hint": "Ask whether the number sits before the whole formula."
+      },
+      {
+        "q": "What coefficient before O₂ supplies the oxygen in 4Fe₂O₃?",
+        "answer": 6,
+        "why": "Four units contain 12 O atoms. Six pairs supply 12. Writing 12O₂ would supply 24.",
+        "hint": "Calculate the product oxygen count and divide by two."
+      },
+      {
+        "q": "Which equation accounts for every atom?",
+        "options": [
+          "H₂ + O₂ → H₂O",
+          "2H₂ + 2O₂ → 2H₂O",
+          "4H₂ + 2O₂ → 4H₂O"
+        ],
+        "answer": 2,
+        "why": "The last choice has eight H and four O on each side. The others leave excess oxygen on the left. Balanced equations can be larger multiples.",
+        "hint": "Check H and O separately, even if one row already matches."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How many oxygen atoms appear on the product side of 4Fe + 3O₂ → 2Fe₂O₃?",
+        "answer": 6,
+        "why": "Each of the two product units contributes three oxygen atoms. Multiplying 2 × 3 gives six."
+      },
+      {
+        "q": "Which expression counts three separate oxygen molecules?",
+        "options": [
+          "3O₂",
+          "O₃",
+          "O₆"
+        ],
+        "answer": 0,
+        "why": "A leading 3 multiplies the whole O₂ molecule. Each other notation places a number inside a different formula."
+      },
+      {
+        "q": "What coefficient belongs in the blank in __Fe + 6O₂ → 4Fe₂O₃?",
+        "answer": 8,
+        "why": "Four product units each require two Fe, giving eight Fe. Oxygen also balances at 12 atoms on both sides."
+      },
+      {
+        "q": "Does the 2 in Fe₂O₃ require iron to start as Fe₂?",
+        "options": [
+          "Yes, products must preserve each group of atoms",
+          "Only if the equation has an arrow",
+          "No, it counts iron in the product ratio"
+        ],
+        "answer": 2,
+        "why": "Atoms can change partners. The product’s Fe count can be supplied by Fe in the metal, with no Fe₂ molecule required."
+      },
+      {
+        "q": "What is the simplest whole-number form of 6H₂ + 3O₂ → 6H₂O?",
+        "options": [
+          "3H₂ + O₂ → 3H₂O",
+          "2H₂ + O₂ → 2H₂O",
+          "H₂ + O₂ → H₂O"
+        ],
+        "answer": 1,
+        "why": "Divide all three coefficients by 3, keeping every subscript. The other choices give unequal oxygen counts."
+      }
+    ],
+    "summary": "Keep formulas fixed. Count each element separately, use coefficients to match totals, and check every row again.",
+    "review": "Cover the balanced iron equation. Rebuild it from the pairs and triples of oxygen. Explain each of its three coefficients aloud.",
+    "refs": [
+      [
+        "BCcampus · Writing and balancing chemical equations",
+        "https://pressbooks.bccampus.ca/chemistry2eengineering/chapter/4-1-writing-and-balancing-chemical-equations-chemistry-2e/"
+      ],
+      [
+        "OpenStax · Chemistry chapter 4 answer key",
+        "https://openstax.org/books/chemistry/pages/chapter-4"
+      ]
+    ],
+    "prereqs": [
+      "formulas"
+    ]
+  },
+  {
+    "id": "stoichiometry",
+    "stage": 2,
+    "subject": "Chemistry",
+    "course": "Stoichiometry",
+    "unit": "Reaction quantities",
+    "topic": "Ratios and limiting reactants",
+    "title": "How much can the equation make?",
+    "minutes": 17,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Use equation coefficients as ratios of particle counts.",
+      "Predict the maximum product and leftover particles in a paper model."
+    ],
+    "requires": "Read a balanced equation. Multiply and divide whole numbers, including division with a remainder.",
+    "intro": "Suppose a screen shows 10 H₂ tokens and 4 O₂ tokens. Every time you click, the screen trades two H₂ and one O₂ for two H₂O. Can the screen display ten water molecules?",
+    "sections": [
+      {
+        "title": "Read one complete group",
+        "body": "Stoichiometry uses the ratios in a balanced equation to connect amounts of reactants and products. A reactant is a starting substance. A product is a substance formed. In 2H₂ + O₂ → 2H₂O, the coefficients count molecules in the ratio 2 to 1 to 2. The unwritten number before O₂ is 1.\n\nIn this paper model each complete group is one use of that ratio. It is a bookkeeping device. The equation alone cannot tell you how quickly a reaction happens or which particles meet at each step.",
+        "example": "If six O₂ molecules are used, how many H₂O molecules are represented? Assume enough H₂.",
+        "steps": [
+          "One group consumes one O₂. Six O₂ therefore support six groups.",
+          "Each group produces two H₂O. Six groups produce 6 × 2 = 12 H₂O.",
+          "Check the oxygen count. Six O₂ contain 12 oxygen atoms and 12 H₂O contain 12."
+        ]
+      },
+      {
+        "title": "Work backward",
+        "body": "A ratio also works in reverse when you plan the counts. Divide the desired product count by its coefficient to find how many groups the model needs. Multiply that number of groups by the coefficient for the requested reactant.\n\nTrack units such as molecules of O₂ or atoms of Fe. Equal molecule counts can have different masses, so coefficients alone do not give gram ratios.",
+        "example": "In 4Fe + 3O₂ → 2Fe₂O₃, how many O₂ molecules correspond to six formula units of Fe₂O₃?",
+        "steps": [
+          "Each group represents two product units. Six units require 6 ÷ 2 = 3 groups.",
+          "Three groups require 3 × 3 = 9 O₂ molecules.",
+          "Check the product count. Six units contain 18 O atoms, the same as nine pairs."
+        ]
+      },
+      {
+        "title": "Find what runs out",
+        "body": "A limiting reactant is the supply that restricts the maximum amount of product. Divide each available count by its coefficient. For these whole-token puzzles take only complete groups. The smaller group count controls. If both supplies allow the same number of groups with no leftover, they match exactly.\n\nMultiply the completed groups by each coefficient to find consumption and production. Subtract consumption from the starting amount to find the excess left behind.",
+        "example": "With 10 H₂ and 4 O₂, how many H₂O tokens can appear under 2H₂ + O₂ → 2H₂O?",
+        "steps": [
+          "H₂ can cover 10 ÷ 2 = 5 groups. O₂ can cover 4 ÷ 1 = 4 groups.",
+          "Only four groups get both supplies. O₂ limits the count and the maximum product is 4 × 2 = 8 H₂O.",
+          "Those groups use eight H₂, leaving 10 − 8 = 2 H₂. No O₂ remains. A real process may produce less than this ideal maximum."
+        ]
+      }
+    ],
+    "apply": "Draw a two-column inventory for 12 Fe and 12 O₂ under 4Fe + 3O₂ → 2Fe₂O₃. Subtract one group at a time. Compare the stopping point with division. Then add three O₂ tokens and explain why the product total stays fixed.",
+    "mistake": "A smaller starting number can still be the excess supply. Eight H₂ and six O₂ allow four and six groups respectively. H₂ limits production even though eight is larger than six.",
+    "practice": [
+      {
+        "q": "In 2H₂ + O₂ → 2H₂O, how many complete groups can 14 H₂ cover with enough O₂?",
+        "answer": 7,
+        "why": "Each group uses two H₂. Dividing 14 by two gives seven groups. Fourteen is the number of molecules.",
+        "hint": "Divide the available H₂ by its leading coefficient."
+      },
+      {
+        "q": "For 2H₂ + O₂ → 2H₂O, how many O₂ molecules correspond to 18 H₂O molecules?",
+        "answer": 9,
+        "why": "Eighteen products cover nine groups of two. Each group requires one O₂, so nine suffice.",
+        "hint": "Start with the product and work backward."
+      },
+      {
+        "q": "In 4Fe + 3O₂ → 2Fe₂O₃, which supply limits a model with 12 Fe and 6 O₂?",
+        "options": [
+          "Fe",
+          "O₂",
+          "They match exactly"
+        ],
+        "answer": 1,
+        "why": "Fe can support three groups and O₂ only two. The equation needs both supplies, so O₂ sets the limit.",
+        "hint": "Compare 12 divided by 4 with 6 divided by 3."
+      },
+      {
+        "q": "Given 9 H₂ and 6 O₂ in 2H₂ + O₂ → 2H₂O, how many H₂ tokens remain after all possible whole groups?",
+        "answer": 1,
+        "why": "Nine H₂ cover four full groups, leaving one. Six O₂ are enough for those four groups. A fifth would require two H₂.",
+        "hint": "Count complete pairs of H₂ and check O₂ supply."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How many water molecules correspond to 7 O₂ in 2H₂ + O₂ → 2H₂O with ample H₂?",
+        "answer": 14,
+        "why": "Seven O₂ support seven groups. Each gives two H₂O, for 14 molecules."
+      },
+      {
+        "q": "For 4Fe + 3O₂ → 2Fe₂O₃, how many Fe atoms correspond to 10 units of Fe₂O₃?",
+        "answer": 20,
+        "why": "Ten units cover five groups. Each takes four Fe, giving 5 × 4 = 20."
+      },
+      {
+        "q": "Using 2H₂ + O₂ → 2H₂O, how many H₂O molecules can 12 H₂ and 5 O₂ produce at most?",
+        "answer": 10,
+        "why": "The supplies allow six and five groups. Five complete groups give ten water molecules. Twelve would require six O₂."
+      },
+      {
+        "q": "A screen has 8 Fe and 9 O₂ for 4Fe + 3O₂ → 2Fe₂O₃. After the maximum complete groups, how many O₂ tokens remain?",
+        "answer": 3,
+        "why": "Fe allows two groups. O₂ allows three. Two groups use six of nine O₂, leaving three."
+      },
+      {
+        "q": "Which information follows directly from the coefficients in 2H₂ + O₂ → 2H₂O?",
+        "options": [
+          "A ratio of two H₂ molecules to one O₂ molecule",
+          "Exactly two grams of H₂ per gram of O₂",
+          "A reaction time of two seconds"
+        ],
+        "answer": 0,
+        "why": "The numbers relate molecular counts. Mass needs information about the mass per molecule, while time depends on how the process occurs."
+      }
+    ],
+    "summary": "The balanced ratio connects counts. Divide by a coefficient to count groups, compare supplies and multiply the smaller group count by the product coefficient.",
+    "review": "Try 12 Fe and 15 O₂, then 20 Fe and 12 O₂. Identify which supply limits each case and account for every leftover token.",
+    "refs": [
+      [
+        "BCcampus · Reaction stoichiometry",
+        "https://pressbooks.bccampus.ca/aperrott/chapter/reaction-stoichiometry/"
+      ],
+      [
+        "OpenStax · Reaction yields",
+        "https://openstax.org/books/chemistry-2e/pages/4-4-reaction-yields"
+      ]
+    ],
+    "prereqs": [
+      "reactions",
+      "ratios"
+    ]
+  },
+  {
+    "id": "fair-decisions",
+    "stage": 2,
+    "subject": "Humanities and Social Sciences",
+    "course": "Ethics",
+    "unit": "Decisions under constraints",
+    "topic": "Fairness and consequences",
+    "title": "Who gets the last telescope slot?",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "goals": [
+      "Separate a factual premise from a value judgment.",
+      "Compare two allocation rules using fairness and consequences.",
+      "Defend a choice while naming a cost and a reason to reconsider."
+    ],
+    "requires": "None. All information about the fictional club is included.",
+    "intro": "A school has one hour at the observatory and two groups want it. One group booked first. The other has never had a turn. What would make the decision fair?",
+    "sections": [
+      {
+        "title": "Name the question and the people",
+        "body": "Ethics asks how people ought to act and which reasons support a choice. A stakeholder is anyone affected by it. Start by naming the people who gain or lose something, including people absent from the discussion.\n\nA factual premise is a claim you could check against information. A value judgment says what matters or deserves priority. Ethical arguments often need both.",
+        "example": "The club record shows Team North has visited twice and Team South has never visited. A member says South deserves priority. What is the missing reason?",
+        "steps": [
+          "Visit counts are factual premises that can be checked against the record.",
+          "The priority claim depends on a value judgment. The member might believe everyone should have a first chance before anyone gets a third.",
+          "Add that principle and explain why first chances matter. Someone who values keeping earlier promises could reasonably ask about bookings."
+        ]
+      },
+      {
+        "title": "Compare rules using two questions",
+        "body": "A fairness question asks how opportunities and burdens are distributed and which differences matter. A consequences question asks what benefits or harms a choice is likely to produce and for whom. Keep the same facts in view while applying each question.\n\nA rule can treat people alike on paper while giving them different chances in practice. Investigate barriers before assuming access is equal.",
+        "example": "A signup link opens at noon. North has a break then and South is in a class without devices. Is the same link enough to ensure equal opportunity?",
+        "steps": [
+          "Both groups receive the same link. The rule is uniform.",
+          "Their schedules differ in a way that affects who can act first. A fairness concern remains.",
+          "Compare the consequences of keeping the system with a full-day request window and a random draw. The draw gives both groups time to enter, but confirmation takes longer."
+        ]
+      },
+      {
+        "title": "Give reasons someone can challenge",
+        "body": "A useful recommendation names the action, gives a relevant principle, cites a checkable fact and addresses the strongest objection. Include a condition that would change your mind. This makes disagreement productive because others can question a fact or propose a better principle.",
+        "example": "Suppose the first booking was provisional, meaning it had yet to be confirmed. Draft a recommendation.",
+        "steps": [
+          "Give South this session under a published first-visit rule. The visit log shows South has had no turn.",
+          "North may already have arranged transportation. Check whether changes would impose a serious burden.",
+          "If the club had actually guaranteed North a slot, consider honoring it and guaranteeing the next accessible slot to South. Explain the changed weight given to the promise."
+        ]
+      }
+    ],
+    "apply": "Write a five-sentence recommendation for distributing a library’s last study room. Name two stakeholders, one fact to verify, a fairness principle, a likely effect and a condition that could change your choice.",
+    "mistake": "Counting who benefits can overlook the size of a burden on a smaller group. Ask what each person gains or loses, then explain how you weighed those effects.",
+    "practice": [
+      {
+        "q": "Who is a stakeholder in a telescope booking?",
+        "options": [
+          "Only the person who owns the telescope",
+          "A group whose observation time may be lost",
+          "Only the person counting votes"
+        ],
+        "answer": 1,
+        "why": "A lost opportunity makes the group affected. Ownership and voting are possible roles, but neither defines everyone affected.",
+        "hint": "Look for a consequence of the decision."
+      },
+      {
+        "q": "Which sentence reports a checkable fact?",
+        "options": [
+          "First visits should come first.",
+          "A draw is the fairest system.",
+          "The signup window lasted ten minutes."
+        ],
+        "answer": 2,
+        "why": "A timestamp can test the ten-minute claim. The other choices argue about which values should guide a rule.",
+        "hint": "Ask what a clock or record could settle."
+      },
+      {
+        "q": "Which question focuses most directly on consequences?",
+        "options": [
+          "Will a longer window let more students apply?",
+          "Who has the strongest right to a first turn?",
+          "Which principle defines fairness?"
+        ],
+        "answer": 0,
+        "why": "The first question predicts a result of changing the window. The others ask how to judge claims of fairness.",
+        "hint": "Look for an expected change."
+      },
+      {
+        "q": "A proposed rule favors the earliest request. What fact most directly tests equal access to that rule?",
+        "options": [
+          "The telescope’s color",
+          "When each group could first use the form",
+          "The room number printed on the form"
+        ],
+        "answer": 1,
+        "why": "The available times determine whether both groups could compete at opening. Color and room number give no evidence about access here.",
+        "hint": "Look for a barrier to applying early."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A club member says each team should receive the same number of turns. What kind of claim is this?",
+        "options": [
+          "A count from last year",
+          "A verified schedule",
+          "A value judgment"
+        ],
+        "answer": 2,
+        "why": "The word should proposes a principle for sharing opportunities. A record could establish the actual counts, leaving the principle open to debate."
+      },
+      {
+        "q": "Only a teacher votes, but a driver must change shifts if the meeting moves. Who is an affected stakeholder?",
+        "options": [
+          "The driver, even without a vote",
+          "Only the teacher",
+          "Only people who favor the change"
+        ],
+        "answer": 0,
+        "why": "A shift change affects the driver’s time. Voting rights and support for a decision do not define who experiences its effects."
+      },
+      {
+        "q": "A room is assigned by a form open for one minute. Which question examines fairness of access?",
+        "options": [
+          "What color is the room?",
+          "Could all eligible groups reach the form during that minute?",
+          "How many chairs fit along the wall?"
+        ],
+        "answer": 1,
+        "why": "The second question examines comparable opportunity under the procedure. The other details concern the room itself."
+      },
+      {
+        "q": "Which addition gives a reason to reconsider a first-visit rule?",
+        "options": [
+          "Everyone must agree.",
+          "The rule is the rule.",
+          "If an earlier booking was guaranteed, honoring it may take priority."
+        ],
+        "answer": 2,
+        "why": "A guarantee introduces a competing responsibility. Repeating a conclusion or demanding agreement gives no condition for revising it."
+      },
+      {
+        "q": "Which argument connects evidence to a principle?",
+        "options": [
+          "Give Blue the room because Blue should get it.",
+          "Blue has had zero turns. If first access deserves priority over repeat visits, give Blue this turn.",
+          "Blue’s name has four letters."
+        ],
+        "answer": 1,
+        "why": "The turn count connects to a stated rule for sharing access. The first choice repeats itself. Name length offers no relevant reason."
+      }
+    ],
+    "summary": "List affected people, distinguish facts from values, test the same options for fairness and likely consequences, and explain what evidence could change your decision.",
+    "review": "Revisit the observatory case tomorrow. Write the strongest argument for the other group and identify the principle that creates the disagreement.",
+    "refs": [
+      [
+        "Santa Clara University · Markkula Center for Applied Ethics, decision-making framework",
+        "https://www.scu.edu/ethics/ethics-resources/ethical-decision-making/introduction-to-a-framework-for-ethical-decision-making/"
+      ]
+    ],
+    "prereqs": [
+      "inference"
+    ]
+  },
+  {
+    "id": "line-breaks",
+    "stage": 2,
+    "subject": "Humanities and Social Sciences",
+    "course": "Literature",
+    "unit": "Close reading of poetry",
+    "topic": "Enjambment and end-stopping",
+    "title": "What changes at the edge of a line?",
+    "minutes": 14,
+    "difficulty": "Beginner",
+    "goals": [
+      "Distinguish a line ending from a sentence ending.",
+      "Compare two arrangements of the same words.",
+      "Support an interpretation with a precise detail from a poem."
+    ],
+    "requires": "Recognize a sentence and a period. All poems in this lesson are original examples.",
+    "intro": "Read this aloud, treating the slash as a new line. “I kept the light / on for you.” Did you imagine somebody keeping light in a pocket before the next line arrived?",
+    "sections": [
+      {
+        "title": "Follow two kinds of ending",
+        "body": "A poetic line is a row of words chosen by the poet. A line break marks the transition to another line. Here a slash shows that transition. A sentence may fit one line or travel through several.\n\nAn end-stopped line reaches a strong pause or closes a unit of thought at its edge. A period is a clear signal. Enjambment happens when a phrase or sentence runs across a line ending without a closing pause.",
+        "example": "Compare “The gate swung shut. / I waited.” and “The gate swung / shut beside me.”",
+        "steps": [
+          "Read the first pair as ordinary sentences. The period closes the first thought right at the break. It is end-stopped.",
+          "In the second pair, the word “shut” completes the movement across the break. Read through without a full stop.",
+          "The second break carries the action forward. Hearing the grammar helps locate the difference."
+        ]
+      },
+      {
+        "title": "Catch an expectation",
+        "body": "An interpretation is a claim about what a detail might do or mean. Capture the impression you get at the end of one line, then describe how the next words confirm or revise it. The effect can vary with the reader. Ground your reading in the actual words.",
+        "example": "Read “I carried the last / orange home through the rain.” What is delayed?",
+        "steps": [
+          "At the break, “the last” leaves a question. The last what?",
+          "The next line begins with “orange,” an ordinary object made important by that wait.",
+          "A reader might feel the fruit is precious. The delay and the word “last” support that reading. The lines alone cannot establish where the fruit came from."
+        ]
+      },
+      {
+        "title": "Change only the break",
+        "body": "To test a claim about line placement, keep words, order and punctuation fixed. Move one break. Read both versions at a natural speaking pace, then again with a slight lift at each line edge. Listen for a difference in attention.",
+        "example": "Compare A, “The station swallowed / my name in static.” and B, “The station swallowed my name / in static.”",
+        "steps": [
+          "In A, the verb “swallowed” waits for its object. The break creates a question about what disappeared.",
+          "In B, the reader gets “my name” before the break. The next line delays the description of the sound.",
+          "A defensible comparison identifies both delayed details. Neither arrangement guarantees that every reader will feel the same emotion."
+        ]
+      }
+    ],
+    "apply": "Write a two-line poem about missing a bus. Keep all the words and punctuation and move the break twice. Perform the versions aloud. Ask a listener which word they noticed first and connect the response to a specific line ending.",
+    "mistake": "An empty margin is no command to come to a full stop. Let the sentence guide your voice, then try a slight pause to hear what the break can add.",
+    "practice": [
+      {
+        "q": "In “The rain ended. / We opened the door.” what happens at the first edge?",
+        "options": [
+          "A thought closes with a period",
+          "A noun is split from its adjective",
+          "A question is left unfinished"
+        ],
+        "answer": 0,
+        "why": "The first line is a complete statement with a period. The next starts a new sentence, a clear end-stop.",
+        "hint": "Read just the words before the slash."
+      },
+      {
+        "q": "What crosses the break in “She opened the / envelope at noon.”?",
+        "options": [
+          "A complete sentence ending with a period",
+          "A phrase binding “the” to “envelope”",
+          "Two unrelated statements"
+        ],
+        "answer": 1,
+        "why": "The word “the” asks for the noun that follows. The phrase runs across the break, an example of enjambment.",
+        "hint": "Look for the word that completes “the”."
+      },
+      {
+        "q": "In “We waited for the final / train.” which word resolves the uncertainty after “final”?",
+        "options": [
+          "We",
+          "waited",
+          "train"
+        ],
+        "answer": 2,
+        "why": "“Train” identifies what was final. “We” identifies the speakers and “waited” gives the action.",
+        "hint": "Read the first word after the slash."
+      },
+      {
+        "q": "What should stay fixed when testing the effect of moving one break?",
+        "options": [
+          "The break position",
+          "The words and punctuation",
+          "The listener’s interpretation"
+        ],
+        "answer": 1,
+        "why": "Keep the language fixed to isolate line placement. Move the break and listen for a possible change in interpretation.",
+        "hint": "Change only the feature you are studying."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which pair has an unmistakable end-stop at the slash?",
+        "options": [
+          "The lamps went out. / We listened.",
+          "The lamps went / out at dawn.",
+          "The lamps above the / stairs went out."
+        ],
+        "answer": 0,
+        "why": "A complete statement and period meet the edge in the first pair. The other breaks divide connected words in a continuing sentence."
+      },
+      {
+        "q": "What term describes “His pocket held a / map of the coast.” at the slash?",
+        "options": [
+          "End-stopping",
+          "Enjambment",
+          "A sentence ending"
+        ],
+        "answer": 1,
+        "why": "The article “a” leads directly into “map.” The grammar continues without a closing pause."
+      },
+      {
+        "q": "Which interpretation is best supported by “I found the missing / note.”?",
+        "options": [
+          "The speaker lives alone.",
+          "The note came from a singer.",
+          "The line delays the name of the missing object."
+        ],
+        "answer": 2,
+        "why": "The object becomes explicit only with “note” at the start of the next line. The lines give no household or sender details."
+      },
+      {
+        "q": "Which revision of “Snow covered / our footprints.” changes only the line placement?",
+        "options": [
+          "Snow covered our / footprints.",
+          "Snow erased / our footprints.",
+          "Snow covered. / Our footprints."
+        ],
+        "answer": 0,
+        "why": "The first revision moves the break and preserves every word and mark. The others change a verb or add punctuation."
+      },
+      {
+        "q": "A reader says “The break after ‘a’ makes me rush to find the next noun.” What supports this reading?",
+        "options": [
+          "All short lines sound fast to everyone.",
+          "The unfinished phrase carries the reader into the next line.",
+          "Every break requires silence."
+        ],
+        "answer": 1,
+        "why": "The unfinished phrase explains this reader’s experience. Claims about everyone’s pace or a mandatory silence go beyond what the wording shows."
+      }
+    ],
+    "summary": "A line and a sentence can end together or separately. Trace a phrase across a break, identify what is delayed, and explain how that placement shapes one possible reading.",
+    "review": "Read a poem tomorrow and mark two line endings. Find one where the grammar closes and another where it continues. Defend your choices using the words on both sides.",
+    "refs": [
+      [
+        "Poetry Foundation · Enjambment",
+        "https://www.poetryfoundation.org/education/glossary/Enjambment"
+      ],
+      [
+        "Poetry Foundation · End-stopped lines",
+        "https://www.poetryfoundation.org/education/glossary/end-stopped"
+      ]
+    ],
+    "prereqs": [
+      "main-idea"
+    ]
+  },
+  {
+    "id": "evidence-paragraphs",
+    "stage": 2,
+    "subject": "Humanities and Social Sciences",
+    "course": "Writing",
+    "unit": "Building an argument",
+    "topic": "Claims, evidence and analysis",
+    "title": "Give a paragraph a reason to believe",
+    "minutes": 16,
+    "difficulty": "Beginner",
+    "goals": [
+      "Write one focused claim and select relevant evidence.",
+      "Explain how a detail supports a claim.",
+      "Revise a conclusion to fit the limits of the evidence."
+    ],
+    "requires": "Read a short passage and compare small whole numbers.",
+    "intro": "A student writes “The library was better. There were 17.” Better in what way? Seventeen of what? A reader needs a reason to follow you from a detail to a judgment.",
+    "sections": [
+      {
+        "title": "Give the paragraph one job",
+        "body": "A claim is a point you want a reader to accept. A topic sentence often introduces the paragraph’s claim. A useful claim is specific enough that someone could describe what sort of evidence would count for or against it.\n\nEvidence is a relevant observation, quotation, record or result a reader can inspect. Identify the source, the thing measured and the setting. Our examples use invented records for practice.",
+        "example": "A fictional library log records 9 study-room reservations on Monday and 17 on Tuesday. Revise “The library was better.”",
+        "steps": [
+          "Choose a specific feature the log measures. It counts study-room reservations.",
+          "Identify what can be compared. The log covers two days in one library.",
+          "Write “This library recorded more study-room reservations on Tuesday than on Monday.” The log can test that claim. Enjoyment would require different evidence."
+        ]
+      },
+      {
+        "title": "Show the connection",
+        "body": "Analysis is the reasoning that tells readers how the evidence supports a claim. Try asking “What should the reader notice here?” A useful answer may compare amounts, explain a phrase or connect a detail to a larger pattern.\n\nWhen you use a source’s exact words, use quotation marks and identify the source. A paraphrase puts the idea in your own words and still credits the source.",
+        "example": "A fictional story says “Mina folded the ticket twice, opened it, then folded it again.” Support the interpretation that Mina may be nervous.",
+        "steps": [
+          "Claim that Mina’s gestures suggest unease.",
+          "Quote the story’s phrase “then folded it again” after describing the earlier folding and opening.",
+          "Explain that repeatedly folding the ticket gives her hands something to do, a possible sign of unease. Keep “suggest” because other explanations remain possible."
+        ]
+      },
+      {
+        "title": "Check the size of the conclusion",
+        "body": "A claim’s scope is the range of people, places or times it covers. Look for words like “always,” “all” and “caused.” Each requires evidence strong enough for that extra claim. Two events happening together can have other explanations.\n\nA paragraph can acknowledge a limit without losing its point. State the strongest conclusion that the available evidence can actually carry.",
+        "example": "A poster appeared on Tuesday. A writer claims “The poster caused the rise and will always work.” Repair the paragraph using the library log.",
+        "steps": [
+          "Lead with the narrower point that reservations rose on Tuesday.",
+          "Give the figures from the fictional log. Monday had 9 reservations and Tuesday had 17. The difference, 17 − 9 = 8, shows the size of the increase.",
+          "Acknowledge that the log cannot separate the poster’s influence from other possibilities, such as an upcoming exam. More comparisons would be needed."
+        ]
+      }
+    ],
+    "apply": "Take a paragraph from your own writing. Underline the claim, circle a piece of evidence and draw an arrow to the sentence that explains the link. If the arrow points nowhere, add a sentence beginning with what a reader should notice.",
+    "mistake": "A quotation can be accurate while doing little work for your point. After quoting, name the word, action or comparison that matters and explain why.",
+    "practice": [
+      {
+        "q": "A log contains only dates and the number of library visits. Which claim can it test?",
+        "options": [
+          "Visitors were happy.",
+          "The room was too cold.",
+          "Friday had more visits than Thursday."
+        ],
+        "answer": 2,
+        "why": "A count by date can test the Friday comparison. Feelings or temperature require a different kind of record.",
+        "hint": "Match the proposed claim to the columns available."
+      },
+      {
+        "q": "A passage says “He checked the clock five times.” Which sentence analyzes that detail?",
+        "options": [
+          "Repeated checking may suggest impatience because he keeps looking for a change in time.",
+          "The text says “five times.”",
+          "There is a clock."
+        ],
+        "answer": 0,
+        "why": "The first sentence connects the repeated action to a possible interpretation. The other two simply repeat parts of the evidence.",
+        "hint": "Look for a link between an action and a possible meaning."
+      },
+      {
+        "q": "At a single meeting, four of six attendees requested more time. Which claim fits?",
+        "options": [
+          "All students need longer meetings.",
+          "Most attendees at that meeting requested more time.",
+          "Every future meeting must be longer."
+        ],
+        "answer": 1,
+        "why": "Four is more than half of six. The evidence covers the attendees at this particular meeting, with no information about everyone else or future needs.",
+        "hint": "Keep the group and time aligned with the observation."
+      },
+      {
+        "q": "You restate a report’s finding in your own words. What belongs in the paragraph?",
+        "options": [
+          "Quotation marks around your own wording",
+          "No reference because you changed the wording",
+          "Credit to the original report"
+        ],
+        "answer": 2,
+        "why": "Paraphrasing changes the wording while preserving the source of the idea. Quotation marks belong around exact wording.",
+        "hint": "Distinguish the source of the finding from the words used to describe it."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which topic sentence makes a focused claim?",
+        "options": [
+          "There are many things to discuss.",
+          "The final scene uses repeated knocks to build suspense.",
+          "Here is my paragraph."
+        ],
+        "answer": 1,
+        "why": "The second gives a specific detail and an effect to investigate. The other sentences announce writing without establishing a point."
+      },
+      {
+        "q": "A club’s attendance rose from 8 to 12. Which sentence gives the size of the change accurately?",
+        "options": [
+          "Attendance grew by four people.",
+          "Attendance doubled.",
+          "Attendance grew by twelve people."
+        ],
+        "answer": 0,
+        "why": "Subtract the original eight from twelve to get four. Doubling would give sixteen. Twelve is the final total."
+      },
+      {
+        "q": "Which detail best supports a claim that a character avoids attention?",
+        "options": [
+          "It was raining.",
+          "The hall had blue curtains.",
+          "She stepped behind a pillar when the crowd turned toward her."
+        ],
+        "answer": 2,
+        "why": "Moving out of sight as people look her way directly supports the interpretation. Weather and curtains alone describe the setting."
+      },
+      {
+        "q": "The club offered snacks on a day attendance rose. What conclusion is justified by these two observations alone?",
+        "options": [
+          "Snacks guarantee higher attendance.",
+          "The two events coincided. The reason for the increase remains open.",
+          "Snacks were the only possible cause."
+        ],
+        "answer": 1,
+        "why": "The observations establish timing. They leave other possible explanations untested, so neither certainty about the cause nor a future guarantee follows."
+      },
+      {
+        "q": "A paragraph has a claim and a relevant quotation, but readers cannot see the connection. What is most useful next?",
+        "options": [
+          "Repeat the quotation twice.",
+          "Introduce a different topic.",
+          "Explain how a specific word in the quotation supports the claim."
+        ],
+        "answer": 2,
+        "why": "Analysis supplies the missing reasoning. Repetition adds no explanation and a topic change abandons the point."
+      }
+    ],
+    "summary": "Make a focused claim, identify a source, present relevant evidence and explain the connection. Match your conclusion to what the evidence covers.",
+    "review": "Tomorrow use the library numbers to write three sentences from memory. Label each sentence’s job, then add one sentence saying what the log cannot tell you.",
+    "refs": [
+      [
+        "Harvard College Writing Center · Anatomy of a body paragraph",
+        "https://writingcenter.fas.harvard.edu/anatomy-body-paragraph"
+      ]
+    ],
+    "prereqs": [
+      "critical-reading"
+    ]
+  },
+  {
+    "id": "spanish-greetings",
+    "stage": 2,
+    "subject": "Humanities and Social Sciences",
+    "course": "Languages",
+    "unit": "First conversations in Spanish",
+    "topic": "Greetings and register",
+    "title": "Open a conversation in Spanish",
+    "minutes": 13,
+    "difficulty": "Beginner",
+    "goals": [
+      "Choose a greeting for the time of day.",
+      "Match an informal or formal question to a reply.",
+      "Close a conversation with a useful farewell."
+    ],
+    "requires": "No previous Spanish required.",
+    "intro": "A visitor arrives at your school in the morning. A classmate joins you that afternoon. In Spanish, both the time of day and how you address each person can shape your opening words.",
+    "sections": [
+      {
+        "title": "Start with the moment",
+        "body": "Hola means hello. It works at many times of day. A time-specific greeting adds detail. Buenos días means good morning. Buenas tardes means good afternoon. Buenas noches can mean good evening when meeting or good night when leaving.\n\nKeep the two words together as a phrase. Notice the o in buenos días and the a in buenas tardes and buenas noches. Spanish puts an opening ¡ before an exclamation and a closing ! after it.",
+        "example": "You meet a visitor at 9 in the morning and a classmate in the middle of the afternoon. What could you say?",
+        "steps": [
+          "For the visitor, choose the morning phrase “¡Buenos días!”",
+          "For the classmate, use “¡Buenas tardes!”",
+          "“¡Hola!” would also greet either person. The longer phrases give the time cue."
+        ]
+      },
+      {
+        "title": "Match the way you address someone",
+        "body": "Register is the level of formality in your language. Here we practice two common ways of addressing one person. Tú is a familiar you. Usted is a formal you in these examples. Local customs and personal preferences can differ. Follow the form your conversation partner invites you to use.\n\n“How are you?” becomes “¿Cómo estás?” in the familiar form and “¿Cómo está usted?” in the formal form. The final s in estás goes with tú. The opening ¿ and closing ? frame a question. Keep the written accents in cómo, está and estás.",
+        "example": "A classmate asks you to use tú. A guest asks for usted. What question could you ask each?",
+        "steps": [
+          "Use “¿Cómo estás?” with the classmate. The ending already indicates familiar address.",
+          "Use “¿Cómo está usted?” with the guest. The form está has no final s.",
+          "The question has the same general meaning in both exchanges. Your way of addressing the listener changes."
+        ]
+      },
+      {
+        "title": "Answer, return the question and close",
+        "body": "Bien means well. Muy bien means very well. Gracias means thank you. A short reply is “Bien, gracias.” To ask in return, use “¿Y tú?” for familiar address or “¿Y usted?” for formal address. Both mean “And you?”\n\nAdiós means goodbye. Hasta luego means see you later. Hasta mañana means see you tomorrow. Choose the last one when you expect to meet again the next day.",
+        "example": "A friend who uses tú asks “¿Cómo estás?” You feel very well and have class together tomorrow. Build your response.",
+        "steps": [
+          "Answer “Muy bien, gracias.” The word muy strengthens bien.",
+          "Return the question with “¿Y tú?” and give your friend time to respond.",
+          "When leaving, say “¡Hasta mañana!” to refer to the next day."
+        ]
+      }
+    ],
+    "apply": "Write a short dialogue on two cards, one for each speaker. Read both parts aloud. Then switch from afternoon to morning and from tú to usted. Mark the greeting, the question ending and the return question that change.",
+    "mistake": "“¿Cómo estás usted?” mixes two patterns in this lesson. Pair estás with familiar address and está with usted. A missing final s changes who the verb form fits.",
+    "practice": [
+      {
+        "q": "Choose a time-specific greeting for the middle of the afternoon.",
+        "options": [
+          "¡Buenas noches!",
+          "¡Buenas tardes!",
+          "¡Buenos días!"
+        ],
+        "answer": 1,
+        "why": "Tardes points to the afternoon. Noches fits evening or night and días fits morning in this greeting.",
+        "hint": "Match afternoon to the phrase containing tardes."
+      },
+      {
+        "q": "Complete “Muy bien, ___” with the Spanish word for thank you. Type one word.",
+        "answer": [
+          "gracias"
+        ],
+        "why": "Gracias expresses thanks. Muy bien already supplies the answer “very well.”",
+        "hint": "It begins with gr."
+      },
+      {
+        "q": "Your partner requests usted. Which question matches?",
+        "options": [
+          "¿Cómo estás usted?",
+          "¿Y tú?",
+          "¿Cómo está usted?"
+        ],
+        "answer": 2,
+        "why": "The formal pattern uses está without a final s. Tú belongs to the familiar exchange.",
+        "hint": "Read the ending before usted."
+      },
+      {
+        "q": "Which farewell specifically points to the following day?",
+        "options": [
+          "Hasta mañana.",
+          "Hola.",
+          "Hasta luego."
+        ],
+        "answer": 0,
+        "why": "Mañana in this phrase means tomorrow. Luego means later and hola begins an encounter.",
+        "hint": "Choose the phrase that sets the next meeting for tomorrow."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which phrase means good morning?",
+        "options": [
+          "Buenas tardes",
+          "Buenos días",
+          "Buenas noches"
+        ],
+        "answer": 1,
+        "why": "Buenos días is the morning greeting. Tardes marks afternoon. Noches can greet someone in the evening."
+      },
+      {
+        "q": "A friend asks you to use tú. Which full question means “How are you?” in that form?",
+        "options": [
+          "¿Cómo estás?",
+          "¿Cómo está usted?",
+          "¿Y usted?"
+        ],
+        "answer": 0,
+        "why": "Estás carries the familiar ending. Both alternatives address someone with usted, and the last asks “And you?”"
+      },
+      {
+        "q": "After answering a formal “¿Cómo está usted?”, how can you return the question in the same register?",
+        "options": [
+          "¡Hasta mañana!",
+          "¿Y tú?",
+          "¿Y usted?"
+        ],
+        "answer": 2,
+        "why": "“¿Y usted?” keeps formal address. “¿Y tú?” changes register. Hasta mañana ends the conversation."
+      },
+      {
+        "q": "Which single Spanish word from the lesson means hello?",
+        "answer": [
+          "hola",
+          "hola!",
+          "¡hola!"
+        ],
+        "why": "Hola is the general greeting. Adiós says goodbye. The exclamation marks can frame the greeting."
+      },
+      {
+        "q": "Someone greets you after dark with “¡Buenas noches!” Which reading fits that moment?",
+        "options": [
+          "See you tomorrow.",
+          "Good evening.",
+          "Good morning."
+        ],
+        "answer": 1,
+        "why": "At the start of an evening encounter the phrase means good evening. The same words can mean good night at departure."
+      }
+    ],
+    "summary": "Choose a greeting for the moment, keep tú or usted consistent, answer and return the question, then use a farewell that fits your plans.",
+    "review": "Without looking, write a two-person exchange ending with Hasta luego. Rewrite it with the other form of address and check every final s and written accent.",
+    "refs": [
+      [
+        "Mt. Hood Community College · First Year Spanish 1, greetings and farewells",
+        "https://mhcc.pressbooks.pub/spa101/open/download?type=print_pdf#page=8"
+      ],
+      [
+        "SUNY Cortland · Spanish 101, greetings and inquiries",
+        "https://web.cortland.edu/cerosaletti/SPA101/Cap-01/SPA101--Cap1--CONTEXTOS-InfoSheet.pdf#page=1"
+      ]
+    ],
+    "prereqs": []
+  }
+]

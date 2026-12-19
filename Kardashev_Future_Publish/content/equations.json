@@ -1,0 +1,1039 @@
+[
+  {
+    "id": "balance",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Algebra I",
+    "unit": "Linear Equations",
+    "topic": "Equivalent equations and inverse operations",
+    "title": "Why equations stay balanced",
+    "minutes": 20,
+    "difficulty": "Beginner",
+    "goals": [
+      "Test a proposed solution by evaluating both sides.",
+      "Explain what makes two equations equivalent.",
+      "Choose a reversible operation that preserves the solutions."
+    ],
+    "prereqs": [
+      "variables"
+    ],
+    "requires": "Read terms, constants and coefficients. Substitute positive and negative numbers into a simple expression.",
+    "intro": "A sealed pouch and four loose tiles balance eleven identical tiles. You can weigh the pouch without opening it. Each change to the scale will stand for a change you can make to an equation.",
+    "sections": [
+      {
+        "title": "Read the equals sign in either direction",
+        "body": "Two expressions joined by an equals sign make an equation. To read one, pause at the sign and say “has the same value as.” The sentence 9 = 4 + 5 makes just as much sense as 4 + 5 = 9. Both sides can contain calculations.\n\nA solution is a value you can put in for the unknown that makes the equation true. To check a candidate, replace every copy of the letter with the same number. Work out the two sides separately. The solution set collects all the values that pass this test.",
+        "example": "Which of 2 and 3 works in 14 − 5 = 2x + 3?",
+        "steps": [
+          "The left side is 9 for either input.",
+          "For x = 2 the right side is 2(2) + 3 = 7. The two sides disagree.",
+          "For x = 3 it is 2(3) + 3 = 9. Both sides give 9, so 3 works."
+        ]
+      },
+      {
+        "title": "Keep the two sides in balance",
+        "body": "Imagine an equal-arm scale with a pan on each side. Write the total mass on the left as p + 4, measured in tile masses. The right pan holds 11. If the scale balances, the two masses are equal. Remove four tiles from each pan. The new totals still agree because the difference between them has stayed zero.\n\nYou can also put four tiles back on each pan. This way you can travel from either equation to the other. Equations are equivalent when they have exactly the same solutions. Adding or subtracting the same number on both sides keeps this property, even when the numbers are negative.",
+        "example": "The pouch obeys p + 4 = 11. What mass does the pouch have?",
+        "steps": [
+          "Subtract 4 from both sides to write p + 4 − 4 = 11 − 4.",
+          "The pair +4 and −4 adds to zero. The left is p, the right is 7.",
+          "The pouch weighs as much as 7 tiles. Replacing p in the original gives 7 + 4 = 11."
+        ]
+      },
+      {
+        "title": "Choose a move you can undo",
+        "body": "An inverse operation undoes an earlier operation. Subtracting 3 undoes adding 3. Dividing by 3 undoes multiplying by 3 because a product split into three equal groups returns the size of one group. Multiplying or dividing both sides by the same nonzero number is reversible.\n\nMultiplying both sides by zero destroys information. If x = 5, multiplying by zero gives 0 = 0. Even x = 8 now works in the new statement. You cannot recover the original restriction by dividing by zero, since division by zero is undefined.",
+        "example": "A student sees 3m = 18. Should they subtract 3 or divide by 3 to get m alone in one move?",
+        "steps": [
+          "The 3 is a multiplier. Dividing both sides by 3 turns three copies of m into one copy.",
+          "This gives m = 6. Multiplying both sides by 3 brings back the original equation.",
+          "Subtracting 3 on both sides gives another true relation, 3m − 3 = 15, but the multiplier is still there."
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "q": "Which input makes 4 + t = 12 − 3 true?",
+        "why": "The right side is 9. Subtract 4 from 9 to get 5. Using 8 would treat the right side as 12.",
+        "answer": 5,
+        "hint": "Evaluate the expression on the right first."
+      },
+      {
+        "q": "Try n = −2 in 7 = 1 − 3n. What is the value of the right side?",
+        "why": "The product 3(−2) is −6. Taking away −6 adds 6 to 1, so this input is a solution.",
+        "answer": 7,
+        "hint": "Write 1 − 3(−2) and find the product."
+      },
+      {
+        "q": "Both sides of x − 6 = 2 gain 6. Which equation results?",
+        "why": "Adding 6 cancels the −6 on the left and changes 2 to 8 on the right. Keeping 2 would change just one side.",
+        "answer": 1,
+        "options": [
+          "x = 2",
+          "x = 8",
+          "x − 12 = 8"
+        ],
+        "hint": "Write +6 after each complete side."
+      },
+      {
+        "q": "Which single operation isolates v in 9v = 45?",
+        "why": "Divide by the multiplier. The result v = 5 gives 9(5) = 45. Subtraction leaves the multiplier and multiplying makes it 81.",
+        "answer": 2,
+        "options": [
+          "Subtract 9 from both sides",
+          "Multiply both sides by 9",
+          "Divide both sides by 9"
+        ],
+        "hint": "The word “isolates” means leaves the variable alone."
+      },
+      {
+        "q": "Which equation is equivalent to y + 3 = 10?",
+        "why": "Doubling the full totals preserves all solutions. At y = 7 the second option gives 17 = 20, and the last option would force y to be 10.",
+        "answer": 0,
+        "options": [
+          "2(y + 3) = 20",
+          "2y + 3 = 20",
+          "y = 10"
+        ],
+        "hint": "Double each full side, including the 3."
+      },
+      {
+        "q": "A scale has a pouch on the left and 13 tiles on the right. It balances. Six tiles are added to each pan. What is the pouch mass alone, in tile masses?",
+        "why": "The new equation is p + 6 = 19. Taking off six from each side gives p = 13. The mass of the entire pan’s contents is now 19.",
+        "answer": 13,
+        "hint": "Separate the pouch from the extra tiles."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which is true when x = 4?",
+        "why": "The sides of the third equation both equal 7. The other left sides give 8 and 9 respectively, each different from its right side.",
+        "answer": 2,
+        "options": [
+          "2x = 6",
+          "13 − x = 8",
+          "3 + x = 9 − 2"
+        ]
+      },
+      {
+        "q": "For t = −3, what number belongs in the blank in 2t + 10 = ___?",
+        "why": "Two copies of −3 give −6. Adding 10 gives 4. Replacing t with 3 by mistake would give 16.",
+        "answer": 4
+      },
+      {
+        "q": "Which operation undoes dividing by 7?",
+        "why": "Seven equal shares together recover the original amount. Subtracting 7 changes the amount by a fixed step and dividing again makes forty-ninths.",
+        "answer": 0,
+        "options": [
+          "Multiply by 7",
+          "Subtract 7",
+          "Divide by 7 again"
+        ]
+      },
+      {
+        "q": "Which line has the same solutions as 5 + x = 14?",
+        "why": "Adding 7 to each side gives 12 + x = 21. Both equations have x = 9. The other choices have solutions 19 and 2.",
+        "answer": 1,
+        "options": [
+          "x = 19",
+          "12 + x = 21",
+          "5 + x = 7"
+        ]
+      },
+      {
+        "q": "A student multiplies both sides of x = 2 by zero. Which claim explains the problem?",
+        "why": "Both sides of the new equation are zero for any x. Multiplying by zero is defined, but the restriction to 2 has disappeared.",
+        "answer": 2,
+        "options": [
+          "Zero cannot be multiplied by a number.",
+          "The result only works for x = 0.",
+          "The result works for every number, including 3."
+        ]
+      },
+      {
+        "q": "In 6m = 48, what is on the right after dividing both sides by 6?",
+        "why": "Six groups of 8 total 48. Subtracting 6 to get 42 would leave a product on the left.",
+        "answer": 8
+      },
+      {
+        "q": "Which change preserves every solution of a + 9 = 16?",
+        "why": "Subtracting 3 on both sides produces a + 6 = 13 and still allows a = 7. The other changes shift the sides by different amounts.",
+        "answer": 1,
+        "options": [
+          "Take away 9 on the left only",
+          "Subtract 3 on each side",
+          "Add 3 on the left and subtract 3 on the right"
+        ]
+      }
+    ],
+    "refs": [
+      [
+        "OpenStax · Elementary Algebra 2e 2.1 · Addition and subtraction",
+        "https://openstax.org/books/elementary-algebra-2e/pages/2-1-solve-equations-using-the-subtraction-and-addition-properties-of-equality"
+      ],
+      [
+        "OpenStax · Elementary Algebra 2e 2.2 · Multiplication and division",
+        "https://openstax.org/books/elementary-algebra-2e/pages/2-2-solve-equations-using-the-division-and-multiplication-properties-of-equality"
+      ]
+    ],
+    "apply": "Make a balance puzzle using a covered pile of coins or paper squares. Draw the covered pile plus three loose pieces on one side, and nine pieces on the other. Cross out matching pieces on both sides and explain why the covered count stays the same.",
+    "mistake": "A balanced equation can have a calculation on each side. Writing 3 + 4 = 7 + 5 = 12 would claim 7 equals 12. Record the two calculations separately.",
+    "summary": "Check a solution by substitution. Preserve all solutions by making the same reversible change on both sides. Identify the operation before choosing its inverse.",
+    "review": "Tomorrow, use x + 8 = 11 to invent two equivalent equations. Demonstrate how to undo each move and test your answer in all three equations."
+  },
+  {
+    "id": "one-step",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Algebra I",
+    "unit": "Linear Equations",
+    "topic": "One-step equations",
+    "title": "Undo one operation",
+    "minutes": 22,
+    "difficulty": "Beginner",
+    "goals": [
+      "Solve a one-step equation even when the unknown is on the right.",
+      "Choose the inverse of a signed number or a fraction.",
+      "Check that a solution fits its original context."
+    ],
+    "prereqs": [
+      "balance",
+      "fractions",
+      "negative-numbers"
+    ],
+    "requires": "Explain why the same reversible operation on both sides preserves equality. Read signed numbers and fractions.",
+    "intro": "A robot’s distance display reads 9 meters after the robot advances 14 meters. It started behind the zero mark. How far behind? A single inverse operation will recover its signed starting position.",
+    "sections": [
+      {
+        "title": "Undo a change in position",
+        "body": "To isolate a variable, get that letter alone on one side. If a starting value gains 14, subtract 14 from the result to recover it. Picture walking 14 spaces to the right, then moving 14 back to the left. The two moves cancel.\n\nThe same logic works if the original operation was subtraction. Adding back what was removed returns the starting value. When the unknown sits on the right, you can start by exchanging the two sides, since equality can be read in either direction.",
+        "example": "Rightward motion is positive. The robot travels 14 meters to the right and reaches position 9. Find its starting position.",
+        "steps": [
+          "Let s measure the starting position in meters. The final position gives 9 = s + 14.",
+          "Write s + 14 = 9. Subtract 14 from both sides to get s = 9 − 14 = −5.",
+          "Starting five meters left of zero and moving right fourteen meters lands at 9. The signed position is −5 m, and the distance behind zero was 5 m."
+        ]
+      },
+      {
+        "title": "Undo multiplication or division",
+        "body": "In 6x, the 6 tells how many copies of x make the total. Divide the total by 6 to find the size of each copy. If the variable has a negative coefficient, divide by the signed coefficient. In particular, −x means (−1)x, so multiplying by −1 changes it back to x.\n\nIf x was divided by a nonzero number, multiply by that number to undo the division. For x/4 = 3, one quarter equals 3. Combining all four equal quarters gives x = 12.",
+        "example": "Solve −5n = 18.",
+        "steps": [
+          "Divide both sides by −5. The multiplier (−5)/(−5) is 1, so the left becomes n.",
+          "The right becomes 18/(−5) = −18/5 = −3.6. A positive value for n would make −5n negative.",
+          "Check by multiplying −5 by −3.6. The result is positive 18."
+        ]
+      },
+      {
+        "title": "Turn a fractional multiplier into one",
+        "body": "Two numbers are reciprocals when their product is 1. For a nonzero fraction, exchange the numerator and denominator to get its reciprocal. For example, (2/3)(3/2) = 6/6 = 1. Multiplying by the reciprocal therefore removes a nonzero fractional coefficient.\n\nYou can also reason in equal parts. If two thirds of a quantity are 10, then one third is 5 and all three thirds total 15. Dividing by two and multiplying by three has exactly the effect of multiplying by 3/2.",
+        "example": "Three fifths of a sheet’s length is 12 centimeters. Find the full length.",
+        "steps": [
+          "Let L be the length in centimeters. Write (3/5)L = 12.",
+          "Multiply both sides by 5/3. The coefficient becomes 1 and the length is (5/3) × 12 = 20.",
+          "Check that each fifth is 4 cm. Three fifths give 12 cm, as required."
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "q": "Solve t − 8 = 15.",
+        "why": "Add 8 to both sides. Then 23 − 8 = 15. Subtracting 8 again would give 7, and 7 − 8 is −1.",
+        "answer": 23,
+        "hint": "Put back the amount removed from t."
+      },
+      {
+        "q": "Solve −2 = h + 9.",
+        "why": "Exchange the sides and subtract 9. The starting value −11 plus 9 gives −2. Taking the opposite difference gives the wrong sign.",
+        "answer": -11,
+        "hint": "Imagine walking nine spaces left from −2."
+      },
+      {
+        "q": "Find x if −x = −12.",
+        "why": "Multiply both sides by −1. The opposite of 12 is −12, whereas the opposite of −12 is positive.",
+        "answer": 12,
+        "hint": "Write the hidden coefficient as −1."
+      },
+      {
+        "q": "Find n if n/6 = −2.5.",
+        "why": "Six equal groups of −2.5 make −15. Dividing by 6 again would shrink the size of one share.",
+        "answer": -15,
+        "hint": "Multiply by the original divisor."
+      },
+      {
+        "q": "Which factor will isolate x in (−2/7)x = 4?",
+        "why": "The two negative signs make a positive product. (−7/2)(−2/7) = 1. A positive factor would give −1, and the original factor squared gives 4/49.",
+        "answer": 1,
+        "options": [
+          "7/2",
+          "−7/2",
+          "−2/7"
+        ],
+        "hint": "Find a factor whose product with −2/7 is 1."
+      },
+      {
+        "q": "Four ninths of a mural’s area cover 12 square meters. How many square meters are in the entire mural?",
+        "why": "One ninth covers 12 ÷ 4 = 3. Nine such parts cover 27. Taking four ninths of 12 would make the whole smaller than the given part.",
+        "answer": 27,
+        "hint": "Find the area of a single ninth."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Solve n + 16 = −5.",
+        "why": "Subtract 16 from −5 to get −21. The check is −21 + 16 = −5. Adding 16 on the right would put the starting point above the final one.",
+        "answer": -21
+      },
+      {
+        "q": "Solve 4 = r − 6.",
+        "why": "Add 6 on each side. The check is 10 − 6 = 4. Subtraction gives −2, which misses the required total.",
+        "answer": 10
+      },
+      {
+        "q": "Find b when −8b = −20.",
+        "why": "Divide −20 by −8. The quotient is positive 5/2. A negative b would give a positive product.",
+        "answer": 2.5
+      },
+      {
+        "q": "If k/9 = 2/3, what is k?",
+        "why": "Multiply by 9 to get 9 × 2/3 = 6. The check 6/9 = 2/3 confirms the answer. Dividing again would make a smaller fraction.",
+        "answer": 6
+      },
+      {
+        "q": "Solve (5/8)p = −10.",
+        "why": "Multiply by 8/5. Five eighths represent −10, so each eighth represents −2 and all eight give −16. Multiplying by 5/8 again would leave the variable scaled.",
+        "answer": -16
+      },
+      {
+        "q": "A rover has position −7 meters after moving 11 meters left. Right is positive. What was its starting position in meters?",
+        "why": "Its position obeys x − 11 = −7. Add 11 to get x = 4. Moving another 11 meters left would give the location after a second move.",
+        "answer": 4
+      },
+      {
+        "q": "Which idea explains why dividing both sides of −3t = 21 by −3 works?",
+        "why": "The ratio (−3)/(−3) is 1, leaving t. The right side becomes −7. Neither side is forced to zero, and the sign of a quotient depends on both inputs.",
+        "answer": 0,
+        "options": [
+          "The coefficient becomes 1.",
+          "Dividing cancels every term to zero.",
+          "Any number divided by −3 is positive."
+        ]
+      }
+    ],
+    "refs": [
+      [
+        "OpenStax · Elementary Algebra 2e 2.1 · Addition and subtraction",
+        "https://openstax.org/books/elementary-algebra-2e/pages/2-1-solve-equations-using-the-subtraction-and-addition-properties-of-equality"
+      ],
+      [
+        "OpenStax · Elementary Algebra 2e 2.2 · Multiplication and division",
+        "https://openstax.org/books/elementary-algebra-2e/pages/2-2-solve-equations-using-the-division-and-multiplication-properties-of-equality"
+      ]
+    ],
+    "apply": "Mark a short number line on paper. Choose your own starting position and draw one move left or right. Give a partner only the move and the final position. Check the reconstructed start by walking the move forward.",
+    "mistake": "Pay attention to what is being undone. In x − 4 the 4 was subtracted. In −4x it is part of a multiplier. Choose addition for the first and division by −4 for the second.",
+    "summary": "Undo addition with subtraction, subtraction with addition, multiplication with division and division with multiplication. Use the entire signed multiplier and check by substitution.",
+    "review": "Write four equations whose solution is −3, one for each operation. The next day, solve them without looking at the target and explain how you checked each answer."
+  },
+  {
+    "id": "two-step",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Algebra I",
+    "unit": "Linear Equations",
+    "topic": "Two-step equations",
+    "title": "Read a rule backward",
+    "minutes": 22,
+    "difficulty": "Beginner",
+    "goals": [
+      "Identify the last operation applied to the unknown.",
+      "Undo two operations in a valid order.",
+      "Translate a fixed amount plus a rate into a checked equation."
+    ],
+    "prereqs": [
+      "one-step",
+      "operation-order"
+    ],
+    "requires": "Isolate a variable in one step and evaluate an expression with signed numbers using the order of operations.",
+    "intro": "A print shop charges $4 to set up a design and $3 for each poster. The school club spent $25. The bill includes a single setup fee, so dividing the entire bill by the poster price would give the wrong count.",
+    "sections": [
+      {
+        "title": "Rewind the calculation",
+        "body": "Think of 3p + 4 as instructions. Start with the poster count p. Multiply by 3, then add 4. To get back to p, undo the last action first. Remove the fee and then divide what remains among the identical units.\n\nFor a rule of the form ax + b = c with a nonzero, subtracting b from both sides leaves ax = c − b. Now divide the full difference by a. The general result is x = (c − b)/a. Parentheses keep that difference together.",
+        "example": "If 3p + 4 = 25, how many posters did the club order?",
+        "steps": [
+          "Subtract the single $4 setup fee from both sides to leave 3p = 21.",
+          "Divide by 3. The number of posters is p = 7.",
+          "Check the actual bill. Seven posters at $3 each cost $21 and one fee brings the total to $25."
+        ]
+      },
+      {
+        "title": "Notice what the grouping changes",
+        "body": "There is a difference between x/5 + 2 and (x + 2)/5. In the first expression only x is divided. In the second, the entire sum is divided. Parentheses record what must happen before the division.\n\nRead the expression from the variable outward. When you see x/5 + 2 = 8, take away 2 to get x/5 = 6, then multiply by 5 to get x = 30. Changing the grouping changes the answer.",
+        "example": "Solve (x + 2)/5 = 8.",
+        "steps": [
+          "The last operation on the entire group was division by 5. Multiply both sides by 5 to get x + 2 = 40.",
+          "Subtract 2 to obtain x = 38.",
+          "Check that (38 + 2)/5 = 8. Substituting 30 would give 32/5, so grouping matters."
+        ]
+      },
+      {
+        "title": "Keep the sign with the rate",
+        "body": "A fixed starting amount can decrease at a steady rate. In 40 − 6t the term involving time is −6t. To separate it, subtract 40 on each side. Keep −6 intact as the multiplier of t.\n\nAfter solving, name the units and ask whether the result is possible. A duration might include part of a minute. A count of complete items must be a whole number. A decimal answer for a count can signal that the exact total cannot be reached under the given rule.",
+        "example": "A 40-liter tank drains at 6 liters per minute. When does it contain 13 liters?",
+        "steps": [
+          "Use minutes for t and write 40 − 6t = 13. Subtract 40 to leave −6t = −27.",
+          "Divide by −6 to get t = 27/6 = 4.5 minutes. A negative time here would place the reading before draining began.",
+          "The tank loses 6 × 4.5 = 27 liters. The remaining 40 − 27 = 13 liters checks the model."
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "q": "For 4x + 5 = 29, which first move leaves the product 4x alone?",
+        "why": "Subtract 5 to get 4x = 24. Adding 5 would leave a +10 on the left. Dividing just one side breaks equality.",
+        "answer": 2,
+        "options": [
+          "Divide only the right side by 4",
+          "Add 5 to both sides",
+          "Subtract 5 from both sides"
+        ],
+        "hint": "Which operation was applied last to 4x?"
+      },
+      {
+        "q": "Solve 7n − 4 = 31.",
+        "why": "Add 4 to get 7n = 35. Divide by 7 to get 5. The check is 35 − 4 = 31. Subtracting 4 twice would leave the wrong product.",
+        "answer": 5,
+        "hint": "Recover the full multiple of seven first."
+      },
+      {
+        "q": "Find x in x/3 + 5 = 1.",
+        "why": "Subtract 5 to get x/3 = −4. Three such parts total −12. Multiplying 1 by 3 before accounting for the 5 would ignore part of the equation.",
+        "answer": -12,
+        "hint": "Only x is divided by 3."
+      },
+      {
+        "q": "Solve (x − 1)/4 = −3.",
+        "why": "Multiply the entire equation by 4. The group x − 1 is −12, so x is one higher at −11. The check is (−11 − 1)/4 = −3.",
+        "answer": -11,
+        "hint": "Which operation surrounds the entire group?"
+      },
+      {
+        "q": "A starting supply of 60 sheets drops by 4 per team. How many teams received paper if 16 sheets remain?",
+        "why": "Write 60 − 4t = 16. Subtract 60 and divide −44 by −4. The result is 11 teams. Dividing the remaining sheets by 4 would count future teams.",
+        "answer": 11,
+        "hint": "Find how many sheets have already been handed out."
+      },
+      {
+        "q": "Tickets cost $4 each with one $3 booking fee. Can a whole number of tickets cost exactly $21 including the fee?",
+        "why": "Subtract the fee to get $18. Dividing by 4 gives 4.5. Four tickets total $19 and five total $23. Neither reaches $21.",
+        "answer": 1,
+        "options": [
+          "Yes, four tickets",
+          "No whole number works",
+          "Yes, five tickets"
+        ],
+        "hint": "Solve the equation and check the kind of number a ticket count can be."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Find t if 6t + 7 = 1.",
+        "why": "Subtract 7 to get 6t = −6. Division gives −1. A positive 1 would increase the 7 instead of reducing it.",
+        "answer": -1
+      },
+      {
+        "q": "Find n if 9 = 2n − 6.",
+        "why": "Add 6 on both sides and divide 15 by 2. The result 7.5 gives 15 − 6 = 9. The variable can be fractional.",
+        "answer": 7.5
+      },
+      {
+        "q": "Find y in 18 − 5y = 38.",
+        "why": "Subtract 18 to get −5y = 20. Divide by −5. The negative answer makes the original subtraction add 20.",
+        "answer": -4
+      },
+      {
+        "q": "Solve z/4 − 8 = 2.",
+        "why": "First add 8 to get z/4 = 10. Then multiply by 4 to get 40. Multiplying 2 by 4 alone would miss the change of eight.",
+        "answer": 40
+      },
+      {
+        "q": "Which equation has solution x = 13?",
+        "why": "The complete sum 13 + 2 is 15. Dividing this sum by 3 gives 5. The first divides only 13 and the last multiplies 15.",
+        "answer": 1,
+        "options": [
+          "x/3 + 2 = 5",
+          "(x + 2)/3 = 5",
+          "3(x + 2) = 5"
+        ]
+      },
+      {
+        "q": "A museum charges $8 per visitor plus $12 for one guide. A group pays $84. How many visitors are in the group?",
+        "why": "One guide leaves $72 for admission. Nine tickets cost $72. Dividing $84 directly by 8 would spread the guide fee across the ticket count.",
+        "answer": 9
+      },
+      {
+        "q": "A reading light starts with 90 units of charge and consumes 12 per hour. How many hours pass before it reaches 60 units?",
+        "why": "The lamp uses 90 − 60 = 30 units. At 12 per hour that takes 30/12 = 2.5 hours. Dividing 60 by 12 would describe the time left before zero.",
+        "answer": 2.5
+      }
+    ],
+    "refs": [
+      [
+        "OpenStax · Elementary Algebra 2e 2.2 · Multiplication and division",
+        "https://openstax.org/books/elementary-algebra-2e/pages/2-2-solve-equations-using-the-division-and-multiplication-properties-of-equality"
+      ],
+      [
+        "OpenStax · Elementary Algebra 2e 2.4 · A strategy for linear equations",
+        "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations"
+      ]
+    ],
+    "apply": "Design a receipt for a club activity with a flat fee and a cost per participant. Choose a count, calculate the total and hide the count. Recover it by working backward, then check using the original rule.",
+    "mistake": "Dividing first can be legal, provided every term on both sides is divided. For 3p + 4 = 25, that gives p + 4/3 = 25/3. Removing the 4 first keeps the arithmetic simpler.",
+    "summary": "Describe the forward operations, undo them from the outside in and verify in the original equation. Context determines which numerical solutions make sense.",
+    "review": "Compare x/2 + 6 = 10 and (x + 6)/2 = 10 from memory. Your results should be 8 and 14. Explain why one pair of parentheses changed the first move."
+  },
+  {
+    "id": "distribution",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Algebra I",
+    "unit": "Linear Equations",
+    "topic": "Equations with parentheses",
+    "title": "Open a group without changing its value",
+    "minutes": 23,
+    "difficulty": "Beginner",
+    "goals": [
+      "Justify the distributive property with an area model.",
+      "Expand a negative multiple of a group.",
+      "Choose between expanding and undoing an outer factor."
+    ],
+    "prereqs": [
+      "two-step",
+      "variables"
+    ],
+    "requires": "Combine like terms, multiply signed numbers and solve two-step equations.",
+    "intro": "A garden includes two adjacent rectangles, one x meters wide and the other 3 meters wide. Both have a length of 4 meters. You can find their combined area by counting one large rectangle or adding two smaller ones. Both descriptions must agree.",
+    "sections": [
+      {
+        "title": "Count one rectangle in two ways",
+        "body": "A rectangle’s area counts the unit squares inside it. Four rows of x + 3 squares hold 4(x + 3) squares in total. A cut between the x and the 3 splits those four rows into a piece with 4x squares and a piece with 12 squares.\n\nThis illustrates the distributive property, a(b + c) = ab + ac. The letter outside multiplies every term inside. Rewriting a product of this kind as a sum is called expanding. Reading it in reverse is called factoring. The area model uses positive measurements. The arithmetic rule also holds for signed numbers.",
+        "example": "Write the garden’s area as a sum, then compare both expressions at x = 5.",
+        "steps": [
+          "A length of 4 multiplies each width. The two areas are 4x and 4 × 3 = 12.",
+          "The combined area is 4x + 12. For x = 5 this gives 20 + 12 = 32 square meters.",
+          "The full width is 5 + 3 = 8 meters. One rectangle of length 4 and width 8 also has area 32 square meters."
+        ]
+      },
+      {
+        "title": "Carry a minus sign through the group",
+        "body": "Subtraction can be rewritten as addition of a negative. For instance, −3(x − 2) means (−3) times the sum x + (−2). Multiplying each term gives −3x + 6. Two negative factors produce a positive product.\n\nA lone minus sign in front of parentheses acts as multiplication by −1. In 9 − (x + 4), you take away the entire sum. Expanding gives 9 − x − 4 = 5 − x. Terms outside the group keep their own values.",
+        "example": "Solve 10 − 2(x − 3) = 8.",
+        "steps": [
+          "The multiplier of the group is −2. Expanding gives 10 − 2x + 6 = 8. Only the two terms inside the parentheses receive the factor.",
+          "Combine the constants, giving 16 − 2x = 8. Subtract 16 and divide by −2 to obtain x = 4.",
+          "Substitute in the original. With x = 4 the group is 1, so the left side becomes 10 − 2 = 8."
+        ]
+      },
+      {
+        "title": "Decide whether to expand",
+        "body": "If a whole side consists of a group multiplied by one nonzero number, division can remove that factor in one step. This often saves work when the other side divides evenly. With several groups, expanding can make like terms easier to see.\n\nBoth approaches use equivalent equations. Try predicting which approach will avoid fractions or large numbers. Check the answer in the original grouping, since rechecking only the expanded line cannot catch an expansion error.",
+        "example": "Solve 5(2x + 1) = 35 two ways.",
+        "steps": [
+          "Divide both sides by 5 to get 2x + 1 = 7. Subtract 1 and divide by 2 to obtain x = 3.",
+          "Alternatively expand to 10x + 5 = 35. Subtract 5 and divide by 10 to get the same x = 3.",
+          "Check in the original. The value inside is 2(3) + 1 = 7, and 5 × 7 = 35."
+        ]
+      },
+      {
+        "title": "Collect terms from more than one group",
+        "body": "When a sum contains two products, expand them separately. Put a sign in front of every term you copy onto the next line. Once there are no parentheses to open, collect all the terms that have the same variable part. Combine the constants separately.",
+        "example": "Solve 3(x + 2) + 2(x − 1) = 19.",
+        "steps": [
+          "Expand to 3x + 6 + 2x − 2 = 19.",
+          "Collect the x terms into 5x and the numbers into 4. Then 5x + 4 = 19 gives 5x = 15 and x = 3.",
+          "At x = 3 the left side is 3(5) + 2(2) = 15 + 4 = 19."
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "q": "Which expression equals 6(t + 4) for every t?",
+        "why": "Six groups contribute six copies of each part. That makes 6t + 24. The first choice includes only one 4 and the last drops the constant altogether.",
+        "answer": 1,
+        "options": [
+          "6t + 4",
+          "6t + 24",
+          "10t"
+        ],
+        "hint": "Imagine six bags with t large beads and four small beads each."
+      },
+      {
+        "q": "What constant term results when −4(n − 5) is expanded?",
+        "why": "The factor −4 multiplies the signed constant −5. The product is positive 20. Losing either minus would produce −20.",
+        "answer": 20,
+        "hint": "Rewrite n − 5 as n + (−5)."
+      },
+      {
+        "q": "Simplify 8 − (x + 3).",
+        "why": "Multiply x and 3 by −1. The result is 8 − x − 3 = 5 − x. Each other answer changes only one of the two signs.",
+        "answer": 2,
+        "options": [
+          "11 − x",
+          "5 + x",
+          "5 − x"
+        ],
+        "hint": "Use the hidden multiplier of −1."
+      },
+      {
+        "q": "Solve 4(x − 2) = −12.",
+        "why": "Divide by 4 to get x − 2 = −3. Add 2 to get −1. Substituting gives four copies of −3, as required.",
+        "answer": -1,
+        "hint": "The entire left side is a product."
+      },
+      {
+        "q": "Solve 6 − 3(x + 1) = 15.",
+        "why": "Expand to 6 − 3x − 3 = 15. Then −3x = 12 and x = −4. In the original, 6 − 3(−3) = 15. The outside 6 stays unchanged.",
+        "answer": -4,
+        "hint": "Start by marking the negative factor just before the parentheses."
+      },
+      {
+        "q": "Solve 2(x + 4) + 3(x − 1) = 25.",
+        "why": "Expansion yields 2x + 8 + 3x − 3 = 25. Combine to get 5x + 5 = 25, so x = 4. Counting both constants as positive would change the total.",
+        "answer": 4,
+        "hint": "Expand each group before collecting the variable terms."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A 7-meter-long garden has two adjoining widths, x meters and 2 meters. Which sum gives its area in square meters?",
+        "why": "The two pieces have areas 7x and 7 × 2. The second choice gives a width as the second area and the last combines lengths in the wrong direction.",
+        "answer": 0,
+        "options": [
+          "7x + 14",
+          "7x + 2",
+          "9x"
+        ]
+      },
+      {
+        "q": "In 5 − 2(3x − 4), what is the coefficient of x after expansion?",
+        "why": "The multiplier −2 times 3 is −6. The 5 and the positive product (−2)(−4) are constants. They cannot alter the coefficient.",
+        "answer": -6
+      },
+      {
+        "q": "Which equals 12 − (2a − 6) for every a?",
+        "why": "The negative factor changes 2a to −2a and −6 to +6. Add 12 and 6 to get 18. Each wrong choice retains one original sign.",
+        "answer": 2,
+        "options": [
+          "6 − 2a",
+          "18 + 2a",
+          "18 − 2a"
+        ]
+      },
+      {
+        "q": "Solve 8(3x − 1) = 40.",
+        "why": "Dividing by 8 gives 3x − 1 = 5. Add 1 and divide by 3 to get 2. The inner group must equal 5, so 5 is an intermediate result.",
+        "answer": 2
+      },
+      {
+        "q": "Solve 3(x + 2) − 2x = 14.",
+        "why": "Expand to 3x + 6 − 2x = 14. One x remains, and x + 6 = 14 gives 8. Forgetting to triple the 2 would lead to 12.",
+        "answer": 8
+      },
+      {
+        "q": "Solve −2(4 − x) = 6.",
+        "why": "Expanding gives −8 + 2x = 6. Add 8 and divide by 2. The answer 7 gives a group worth −3, and multiplying by −2 gives 6.",
+        "answer": 7
+      },
+      {
+        "q": "Two packets contain n + 3 stickers each. Three more packets contain n stickers each. The total is 46 stickers. Find n.",
+        "why": "The first pair contributes 2(n + 3) and the other packets contribute 3n. The equation becomes 5n + 6 = 46. Removing 6 and dividing by 5 gives n = 8. Only the first two packets get extras.",
+        "answer": 8
+      }
+    ],
+    "refs": [
+      [
+        "OpenStax · Elementary Algebra 2e 1.9 · Properties of real numbers",
+        "https://openstax.org/books/elementary-algebra-2e/pages/1-9-properties-of-real-numbers"
+      ],
+      [
+        "OpenStax · Elementary Algebra 2e 2.4 · A strategy for linear equations",
+        "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations"
+      ]
+    ],
+    "apply": "Draw a rectangle with one side 6 units and the other divided into x and 4 units. Choose a whole number for x. Count the squares both ways, then explain why the same drawing cannot use a negative width even though the algebraic rule still works with negative inputs.",
+    "mistake": "The outside factor reaches only the grouped terms. In 2 + 3(x + 1), the 2 is already separate. Expanding yields 2 + 3x + 3, which simplifies to 3x + 5.",
+    "summary": "Distribute a factor to every signed term inside its group. Collect matching terms on each side, then isolate the unknown. Divide first when that removes a full outer factor cleanly.",
+    "review": "Try 5 − 2(3 − x) = 9 tomorrow. Solve by expansion, then subtract 5 first and solve again without expanding. Both routes should give x = 5."
+  },
+  {
+    "id": "both-sides",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Algebra I",
+    "unit": "Linear Equations",
+    "topic": "Linear equations with variables on both sides",
+    "title": "When do two rules agree?",
+    "minutes": 25,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Collect variable terms by subtracting the same expression on both sides.",
+      "Recognize one solution, no solution and every allowed value as a solution.",
+      "Find when two totals agree and interpret the result."
+    ],
+    "prereqs": [
+      "distribution"
+    ],
+    "requires": "Expand signed groups, combine terms and solve two-step equations.",
+    "intro": "Two groups are gathering books for a library. One begins with 18 books and adds 2 a day. The other starts with 6 and adds 5 a day. Can the second group catch up? Both totals change, so the same day count belongs on both sides of the equation.",
+    "sections": [
+      {
+        "title": "Compare the gap and the rates",
+        "body": "A linear equation in one variable can be written as ax + b = cx + d, with fixed numbers a, b, c and d. The variable occurs only to the first power after simplifying. Think of its two coefficients as rates of change and the constants as starting amounts.\n\nYou can subtract the same expression involving the variable on both sides. For every proposed input, that expression has the same numerical value wherever it appears. Subtracting it preserves equality, and adding it back reverses the move.",
+        "example": "On which day do the book collections have equal totals?",
+        "steps": [
+          "With d days elapsed, the equation is 18 + 2d = 6 + 5d. Subtract 2d from each side. Then 18 = 6 + 3d.",
+          "Subtract 6 to get 12 = 3d. The second group closes the initial gap of 12 by 3 books per day. Divide by 3 to get d = 4.",
+          "Check both totals at day 4. The first group has 18 + 8 = 26 books, and the second has 6 + 20 = 26."
+        ]
+      },
+      {
+        "title": "Pick the simpler direction",
+        "body": "You can gather the variable terms on either side. Subtracting the smaller coefficient times the variable from both sides usually leaves a positive coefficient. If you subtract the larger one, the remaining coefficient will be negative. Both choices are valid.\n\nA check compares the two original totals. It can catch an accidental sign change that a check in the last line would miss.",
+        "example": "Solve 3x + 8 = 7x − 2.",
+        "steps": [
+          "Subtract 3x from both sides to get 8 = 4x − 2. Add 2 to get 10 = 4x, so x = 10/4 = 2.5.",
+          "The other direction gives −4x + 8 = −2 after subtracting 7x. Subtract 8 and divide by −4 to obtain 2.5 again.",
+          "In the original, 3(2.5) + 8 = 15.5 and 7(2.5) − 2 = 15.5."
+        ]
+      },
+      {
+        "title": "Recognize an impossible equality",
+        "body": "Sometimes the variable terms disappear when you subtract matching amounts. Read the numerical statement that remains. A contradiction is a statement that cannot be true. If reversible steps lead to a contradiction, there is no solution.\n\nTwo totals that start apart and increase by the same amount each day keep their original gap. Testing a few dates might suggest this. Canceling the equal rates accounts for every date at once.",
+        "example": "Can 5t + 7 and 5t + 10 ever agree?",
+        "steps": [
+          "Set the expressions equal and subtract 5t from both sides. This leaves 7 = 10.",
+          "No value of t can make those constants equal. The solution set is empty.",
+          "Trying t = 0 gives 7 and 10. A missing variable does not automatically mean zero is a solution."
+        ]
+      },
+      {
+        "title": "Recognize an identity",
+        "body": "An identity is an equation true for every allowed input. If the variable terms disappear and you reach a true numerical statement, all the original values allowed by the model are solutions. Unless a problem adds a restriction, let the variable represent any real number, meaning any point on the usual number line.\n\nFor a story about whole days, the allowed values could instead be 0, 1, 2 and so on. Decide what the letter counts before reporting the answer.",
+        "example": "Classify 4(x + 3) = 4x + 12.",
+        "steps": [
+          "Expand the left side to get 4x + 12 = 4x + 12.",
+          "Subtract 4x and reach the true statement 12 = 12. Every real number works.",
+          "For instance x = −2 gives 4 on both sides. The expansion establishes the claim for all x, while the test illustrates one case."
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "q": "After subtracting 3x on both sides of 8x + 2 = 3x + 17, what coefficient of x remains on the left?",
+        "why": "The coefficient becomes 8 − 3 = 5. The constants stay at 2 and 17. Subtracting a multiple of x does not remove the 2.",
+        "answer": 5,
+        "hint": "Count how many of the original eight copies of x are left."
+      },
+      {
+        "q": "Solve 5a + 4 = 2a + 25.",
+        "why": "Subtract 2a and then 4 to get 3a = 21. Division gives 7. Both original sides become 39. Adding the coefficients would fail to remove the right-hand variable.",
+        "answer": 7,
+        "hint": "Leave one group of a terms on the left."
+      },
+      {
+        "q": "Solve 2p − 9 = 6p + 3.",
+        "why": "Subtract 2p to get −9 = 4p + 3. Subtract 3, giving −12 = 4p. The result −3 makes each original side −15.",
+        "answer": -3,
+        "hint": "A positive remaining coefficient can still give a negative answer."
+      },
+      {
+        "q": "Classify 2(x + 6) = 2x + 10.",
+        "why": "Expand and cancel 2x. The result 12 = 10 is false even at x = 0, and no variable is left to change it.",
+        "answer": 0,
+        "options": [
+          "No solution",
+          "Only x = 0",
+          "Every real number"
+        ],
+        "hint": "Compare the constants after expanding."
+      },
+      {
+        "q": "Classify 5(x − 2) + 1 = 5x − 9.",
+        "why": "Both sides simplify to 5x − 9. Subtracting 5x leaves −9 = −9. The repeated constant does not set the value of the variable.",
+        "answer": 2,
+        "options": [
+          "Only x = −9",
+          "No solution",
+          "Every real number"
+        ],
+        "hint": "Combine the two constants on the left first."
+      },
+      {
+        "q": "Team A starts with 32 points and earns 2 each round. Team B starts with 12 and earns 6 each round. After how many rounds are the scores equal?",
+        "why": "The gap is 20 points. Team B closes it by 6 − 2 = 4 per round. Both teams have 42 after 5 rounds. Dividing the gap by 6 assumes A stops scoring.",
+        "answer": 5,
+        "hint": "Subtract one team’s rate from the other."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which subtraction leaves a positive coefficient on the right and no variable on the left in 2x + 8 = 9x + 1?",
+        "why": "Removing 2x leaves 8 = 7x + 1. Subtracting 9x would keep a negative coefficient on the left. Subtracting 8 would leave both variables.",
+        "answer": 1,
+        "options": [
+          "Subtract 9x on both sides",
+          "Subtract 2x on both sides",
+          "Subtract 8 on both sides"
+        ]
+      },
+      {
+        "q": "Solve 9x − 4 = 5x + 10.",
+        "why": "Subtract 5x to get 4x − 4 = 10. Add 4 and divide 14 by 4. Both sides become 27.5 at x = 3.5. Rounding to a whole number would break the equality.",
+        "answer": 3.5
+      },
+      {
+        "q": "Find t if 4t − 15 = 7t.",
+        "why": "Subtract 4t from both sides, leaving −15 = 3t. Divide by 3. A positive 5 would give different totals, while −5 gives −35 twice.",
+        "answer": -5
+      },
+      {
+        "q": "Solve 3(y + 4) = 2y + 8.",
+        "why": "Expand to 3y + 12 = 2y + 8. Subtract 2y and then 12. The resulting y = −4 gives zero on both sides. Forgetting to triple the 4 would change the answer.",
+        "answer": -4
+      },
+      {
+        "q": "Which describes 6u + 2 = 2(3u + 1)?",
+        "why": "The right side expands to 6u + 2. Both sides now match for any u, including nonzero values.",
+        "answer": 2,
+        "options": [
+          "Only u = 0",
+          "No solution",
+          "Every real number"
+        ]
+      },
+      {
+        "q": "Which describes 4(x − 2) = 4x + 2?",
+        "why": "Cancel 4x after expanding. The remaining −8 = 2 is false. The −8 comes from a constant product and cannot supply a solution.",
+        "answer": 1,
+        "options": [
+          "Every real number",
+          "No solution",
+          "Only x = −8"
+        ]
+      },
+      {
+        "q": "A tank holds 50 liters and gains 3 liters each minute. A second holds 20 and gains 8 liters each minute. At the moment their volumes agree, how many liters does each hold?",
+        "why": "The difference of 30 liters shrinks by 5 each minute, so they meet after 6 minutes. Substitute to get 50 + 18 = 68 and 20 + 48 = 68. Six is the time, while the question asks for volume.",
+        "answer": 68
+      }
+    ],
+    "refs": [
+      [
+        "OpenStax · Elementary Algebra 2e 2.3 · Variables and constants on both sides",
+        "https://openstax.org/books/elementary-algebra-2e/pages/2-3-solve-equations-with-variables-and-constants-on-both-sides"
+      ],
+      [
+        "OpenStax · Elementary Algebra 2e 2.4 · A strategy for linear equations",
+        "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations"
+      ]
+    ],
+    "apply": "Invent two clubs with different starting supply counts and weekly gains. Choose a future week, then adjust one starting count so the totals match that week. Check one week earlier and one week later to see how the gap changes.",
+    "mistake": "When all the variable terms cancel, read the remaining statement. A false equality means no solution. A true equality means all allowed values work. Dividing by the vanished coefficient would mean dividing by zero.",
+    "summary": "Collect variable terms on one side with a reversible operation. A nonzero remaining coefficient gives a single numerical candidate. When coefficients cancel, the constants decide whether the equality always holds or never holds.",
+    "review": "Write three equations starting with 4x + 2 on the left. Make one true only at x = 3, another true everywhere and the last impossible. Explain how the right-hand coefficients and constants determine each case."
+  },
+  {
+    "id": "inequalities",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Algebra I",
+    "unit": "Inequalities",
+    "topic": "One-variable inequalities",
+    "title": "Where does the solution stop?",
+    "minutes": 25,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Read a number line including open and closed endpoints.",
+      "Explain why a negative factor reverses order.",
+      "Choose a feasible whole number when a limit falls between integers."
+    ],
+    "prereqs": [
+      "two-step",
+      "negative-numbers"
+    ],
+    "requires": "Solve two-step equations, order negative numbers and multiply by negative numbers.",
+    "intro": "Ten students fit at a table. A group of eight fits too. An equation can tell us when the table is full, but we need a way to describe every group that fits.",
+    "sections": [
+      {
+        "title": "A range of answers",
+        "body": "An inequality compares two quantities. Read x < 4 as “x is less than 4” and x > 4 as “x is greater than 4.” The pointed end faces the smaller value. A line under the symbol includes equality. Thus x ≤ 4 means at most 4, while x ≥ 4 means at least 4.\n\nA number line places larger numbers farther right. To show a set of solutions, mark the boundary with an open circle if excluded or a solid dot if included. Shade every position that works, including fractions between marks when the problem allows them.",
+        "example": "Show t ≥ −2 on a number line. Do −3, −2 and −1.5 belong?",
+        "steps": [
+          "Mark −2 two units left of zero. The equality bar includes −2 itself, so fill the dot.",
+          "The sign allows greater values. Shade to the right from −2 and extend the shading with an arrow.",
+          "The point −3 is too far left. Both −2 and −1.5 belong, even though they are negative."
+        ]
+      },
+      {
+        "title": "Shift or stretch the line",
+        "body": "Imagine moving every dot on a number line three spaces to the left. The order of the dots stays the same. Adding or subtracting the same number on both sides preserves an inequality. Multiplying or dividing both sides by a positive number changes distances from zero but keeps the order too.\n\nUse these operations to isolate the variable just as you did with equations. Test the boundary and a value on each side to check the direction and the inclusion of the endpoint.",
+        "example": "A file already contains 5 MB of data. Each second adds 2 MB at a steady rate. For what times t is the total strictly below 17 MB?",
+        "steps": [
+          "Write 5 + 2t < 17. Subtract 5 from both sides to find 2t < 12.",
+          "Divide both sides by positive 2 to get t < 6. The time starts at zero, so include times from zero up to but excluding 6 seconds.",
+          "At 5 seconds the file has 15 MB. At 6 seconds it has exactly 17 MB and at 7 seconds it has 19 MB. Both later times fail the strict limit."
+        ]
+      },
+      {
+        "title": "Why a negative factor reverses the sign",
+        "body": "Start with 2 < 5. Multiplying by −1 reflects both points across zero. The point −2 now lies to the right of −5, giving −2 > −5. Any negative multiplier combines this reflection with a positive change of scale. Dividing by a negative number has the same effect on order because its reciprocal is negative too.\n\nReverse the sign exactly when multiplying or dividing both sides by a negative number. Subtracting a positive number moves both points left and preserves their order.",
+        "example": "Solve 4 − 3x ≤ 13 and check your result.",
+        "steps": [
+          "Subtract 4 from both sides. The result is −3x ≤ 9. Subtraction keeps the direction.",
+          "Divide both sides by −3. The order reverses, giving x ≥ −3.",
+          "At x = −3 the left side is 13. For x = −2 it falls to 10, which works. For x = −4 it rises to 16, which fails. Shade right with a solid dot at −3."
+        ]
+      },
+      {
+        "title": "Choose a number that fits the situation",
+        "body": "A solution must fit both the inequality and the context. The allowed inputs are called the domain. A length can be fractional. A count of full boxes must be a nonnegative integer, meaning 0, 1, 2 and so on. To find the greatest allowed count, look for the last integer inside the shaded region. For the least allowed count, look for the first one. The direction of the limit decides which way to round.",
+        "example": "An empty tote weighs 2 kg. Each full kit weighs 3 kg. The total may weigh at most 16 kg. How many full kits fit?",
+        "steps": [
+          "Let k count kits. At most includes equality, so 2 + 3k ≤ 16.",
+          "Subtract 2 and divide by 3. This gives k ≤ 14/3, or 4 and 2/3.",
+          "The allowed counts are 0, 1, 2, 3 and 4. Four kits weigh 14 kg with the tote. Five weigh 17 kg. The maximum is 4."
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "q": "Which drawing represents x < −1?",
+        "why": "The strict sign excludes −1, so the dot must be open. Try −2. It is less than −1, so the shaded region lies to the left.",
+        "answer": 2,
+        "options": [
+          "Solid dot at −1, shaded left",
+          "Open circle at −1, shaded right",
+          "Open circle at −1, shaded left"
+        ],
+        "hint": "First decide if −1 itself is allowed."
+      },
+      {
+        "q": "A room must hold at least 18 people. Which capacities c qualify?",
+        "why": "A capacity of 18 is enough. So is 19. The first passes the equality test and the second tells us to include larger capacities.",
+        "answer": 0,
+        "options": [
+          "c ≥ 18",
+          "c ≤ 18",
+          "c > 18"
+        ],
+        "hint": "Check the capacities 18 and 19 separately."
+      },
+      {
+        "q": "Find the boundary value b in x < b after solving 3x + 7 < 22.",
+        "why": "Subtract 7 to get 3x < 15. Divide by positive 3 to get x < 5. The boundary 5 gives equality and is excluded. Giving 15 skips the division.",
+        "answer": 5,
+        "hint": "Subtract the constant before undoing multiplication."
+      },
+      {
+        "q": "Which is equivalent to −4x > 12?",
+        "why": "Divide by −4 to obtain −3 and reverse the order. As a check, x = −4 gives 16 > 12. Taking x = 0 gives 0 > 12, which is false. Only x < −3 matches both checks.",
+        "answer": 1,
+        "options": [
+          "x > −3",
+          "x < −3",
+          "x < 3"
+        ],
+        "hint": "Reflect the points as you divide by the negative coefficient."
+      },
+      {
+        "q": "A booklet needs 38 labels. There are 5 left. New sheets have 6 labels each. What is the smallest number of whole sheets needed?",
+        "why": "Write 5 + 6s ≥ 38, giving s ≥ 33/6 = 5.5. Five sheets bring the total to just 35. Six bring it to 41. The lower bound pushes the count up.",
+        "answer": 6,
+        "hint": "The final total can equal or exceed 38."
+      },
+      {
+        "q": "Which whole counts solve 18 − 2n ≥ 12 for n starting at zero?",
+        "why": "Subtract 18 to get −2n ≥ −6. Division by −2 reverses the sign, giving n ≤ 3. At 3 the left side equals 12, so the boundary is included.",
+        "answer": 2,
+        "options": [
+          "3, 4, 5 and all larger integers",
+          "0, 1, 2",
+          "0, 1, 2, 3"
+        ],
+        "hint": "The equality bar and the negative coefficient each matter."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A solid dot at 7 is shaded right. Which inequality does it show?",
+        "why": "A solid dot includes equality. The right side contains numbers such as 8, so the inequality must also include greater values.",
+        "answer": 1,
+        "options": [
+          "x > 7",
+          "x ≥ 7",
+          "x ≤ 7"
+        ]
+      },
+      {
+        "q": "Which comparison is true when x = −4?",
+        "why": "On the number line −4 lies to the left of −2 and −3, and to the right of −5. Only the last comparison follows that order.",
+        "answer": 2,
+        "options": [
+          "x > −2",
+          "x ≤ −5",
+          "x < −3"
+        ]
+      },
+      {
+        "q": "Solve x − 5 ≥ −9. Enter only the smallest allowed value.",
+        "why": "Add 5 to both sides to get x ≥ −4. Subtracting 5 again would give −14, which fails the original inequality. The equality bar includes −4.",
+        "answer": -4
+      },
+      {
+        "q": "Which inputs satisfy 6 − 2x < 10?",
+        "why": "Subtract 6 to get −2x < 4. Divide by −2 and reverse the sign. The value −2 makes the original sides equal, so the boundary stays open.",
+        "answer": 0,
+        "options": [
+          "x > −2",
+          "x < −2",
+          "x ≥ −2"
+        ]
+      },
+      {
+        "q": "For which operation must the direction of an inequality reverse?",
+        "why": "A negative multiplier reflects the line. Subtracting 12 slides all points to the left and division by 4 shrinks distances, both preserving order.",
+        "answer": 1,
+        "options": [
+          "Subtract 12 from both sides",
+          "Multiply both sides by −3",
+          "Divide both sides by 4"
+        ]
+      },
+      {
+        "q": "You have 41 minutes. Setup takes 6 minutes. A round takes 8 minutes. How many full rounds can finish within the available time?",
+        "why": "From 6 + 8r ≤ 41, find r ≤ 35/8 = 4.375. Four rounds take 38 minutes with setup. A fifth would take the total to 46. Counting only round time misses setup.",
+        "answer": 4
+      },
+      {
+        "q": "What is the greatest integer x for which 2x + 4 < 20?",
+        "why": "Subtract 4 and divide by 2 to get x < 8. The endpoint 8 gives 20, failing the strict comparison. The preceding integer 7 gives 18 and works.",
+        "answer": 7
+      }
+    ],
+    "refs": [
+      [
+        "OpenStax · Elementary Algebra 2e 2.7 · Solving linear inequalities",
+        "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+      ],
+      [
+        "OpenStax · Elementary Algebra 2e 3.6 · Applications of inequalities",
+        "https://openstax.org/books/elementary-algebra-2e/pages/3-6-solve-applications-with-linear-inequalities"
+      ]
+    ],
+    "apply": "Plan a 30-minute club meeting with a 4-minute opening and 7-minute demonstrations. Draw the inequality for the possible number of full demonstrations. Check the largest count and one more. How does reserving 5 minutes for questions change your plan?",
+    "mistake": "Seeing a minus sign can prompt an unnecessary reversal. In x − 6 < 3 you add 6 and keep the sign. In −6x < 3 you divide by −6 and reverse it.",
+    "summary": "Choose a strict or inclusive boundary, isolate the variable and test points. Negative multiplication or division reverses order. Apply any restrictions from the context before choosing a final value.",
+    "review": "Tomorrow, draw x > −2 and x ≥ −2 on separate number lines. Then solve 9 − 2x ≥ 13. Check the endpoint and one value on each side before comparing your diagrams."
+  }
+]

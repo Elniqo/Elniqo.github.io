@@ -1,0 +1,1221 @@
+[
+  {
+    "id": "test-sets",
+    "subject": "Computing",
+    "stage": 4,
+    "course": "Machine learning",
+    "unit": "Testing a model",
+    "topic": "Validation and leakage",
+    "title": "Will the model recognize a new bird?",
+    "difficulty": "Intermediate",
+    "minutes": 19,
+    "prereqs": [
+      "ai-classifier",
+      "percentages"
+    ],
+    "requires": "Read a percentage and compare a predicted category to the correct category.",
+    "goals": [
+      "Separate the jobs of training, validation and test examples.",
+      "Explain why a score can be misleading even when every calculation is correct."
+    ],
+    "intro": "A birdwatching club has five photographs of each of 100 birds. An image classifier names each species correctly 98% of the time on a quiz. Then it struggles on a new trip. Start by asking which birds appeared on its quiz.",
+    "sections": [
+      {
+        "title": "Give each example a job",
+        "body": "A model is a rule learned from examples. In supervised learning, each example carries a label, such as the species a bird expert identified. Training examples help the model learn patterns. A separate validation set helps a designer choose between versions. A final test set checks the chosen version on examples kept out of both steps.\n\nGeneralization means getting useful answers on new cases. Keeping examples apart gives an established way to estimate that ability. The split sizes depend on how much evidence you have.",
+        "example": "The club assigns 60 birds to training and 20 to validation. How many pictures can it reserve for testing?",
+        "steps": [
+          "Count the groups first. Of 100 birds, 100 − 60 − 20 = 20 remain.",
+          "All five photos of each remaining bird go to testing. That makes 20 × 5 = 100 images from 20 individual birds."
+        ]
+      },
+      {
+        "title": "Keep related images together",
+        "body": "Data leakage occurs when information that should be unavailable influences learning or model selection. Photos taken moments apart can share a background or nearly identical pose. A model could use a familiar branch as a clue.\n\nChoose the unit of separation to match the claim. Testing on new birds calls for keeping each bird together. Testing on new parks may call for holding out entire parks.",
+        "example": "Two photos of a hawk on a blue fence are in training. Three photos of that same hawk go to testing. What would you change?",
+        "steps": [
+          "The hawk appears on both sides of the split, so the test does little to challenge recognition of that individual.",
+          "Move all five photos into the same group before training. Set aside different hawks for the final test."
+        ]
+      },
+      {
+        "title": "Read a result in context",
+        "body": "Accuracy is the number correct divided by the number checked. Multiply the fraction by 100 for a percent. A percentage point is the difference between two percentages. If you keep choosing versions by their test scores, the test set effectively starts doing the job of validation. Reserve fresh examples for a final estimate.",
+        "example": "Version A recognizes 36 of 40 validation pictures, and version B recognizes 34. How large is A’s lead?",
+        "steps": [
+          "Calculate 36 ÷ 40 × 100 = 90% and 34 ÷ 40 × 100 = 85%.",
+          "The gap is 90 − 85 = 5 percentage points. That difference is only two photos here.",
+          "Choose A if validation accuracy is the agreed criterion. Its future performance still needs an independent test."
+        ]
+      }
+    ],
+    "apply": "Sketch twelve imaginary birds with two photos each. Assign each bird a number. Make a split for evaluating new birds, then a different split for evaluating a new habitat. Write what each score could support.",
+    "mistake": "A randomly shuffled pile can still put almost identical photos in different groups. Check individual birds and locations before trusting the split.",
+    "practice": [
+      {
+        "q": "A collection contains 70 birds. Training uses 40 and validation uses 15. How many birds remain for testing?",
+        "why": "Subtract both assigned groups. Taking only 40 away leaves validation birds in your count.",
+        "answer": 15,
+        "hint": "Start with the total number of individual birds."
+      },
+      {
+        "q": "A team chooses the version with the fewest errors. Which set should guide the choice?",
+        "why": "Validation is reserved for comparing versions. Training develops them, while the final test estimates new performance.",
+        "answer": 1,
+        "options": [
+          "Training",
+          "Validation",
+          "Final test"
+        ],
+        "hint": "Which group supports design decisions?"
+      },
+      {
+        "q": "A model gets 16 of 20 images right. Enter its accuracy as a percentage, without the percent sign.",
+        "why": "Divide 16 by 20 to get 0.8, then multiply by 100. Four errors give the complementary 20%.",
+        "answer": 80,
+        "hint": "Use correct answers over total images."
+      },
+      {
+        "q": "Which split best tests performance in a previously unseen park?",
+        "why": "The whole park must be absent during training and validation to make the claim about unfamiliar parks.",
+        "answer": 2,
+        "options": [
+          "Reserve one photo from each bird",
+          "Reserve later photos from every park",
+          "Reserve an entire park"
+        ],
+        "hint": "Identify what must be new at test time."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which examples directly teach the model its patterns?",
+        "why": "Training adjusts the rule. Validation helps select it, and a test evaluates the selected rule.",
+        "answer": 0,
+        "options": [
+          "Training examples",
+          "Validation examples",
+          "Final test examples"
+        ]
+      },
+      {
+        "q": "A test contains 30 birds with 4 photos each. How many images are on that test?",
+        "why": "Multiply 30 groups by 4 images per group. This gives 120 photos from only 30 individuals.",
+        "answer": 120
+      },
+      {
+        "q": "A model correctly labels 45 out of 50 images. What percentage is correct?",
+        "why": "45 ÷ 50 = 0.9, which is 90%. The five errors account for 10%.",
+        "answer": 90
+      },
+      {
+        "q": "Two validation scores are 86% and 79%. How many percentage points separate them?",
+        "why": "Subtract the two percentages directly. A relative percentage change would answer a different question.",
+        "answer": 7
+      },
+      {
+        "q": "A team chose among ten models by repeatedly viewing final test scores. What would give the best new estimate?",
+        "why": "The earlier set influenced model selection. A fresh set held apart from that selection can provide new evidence.",
+        "answer": 1,
+        "options": [
+          "Report the highest of those ten scores",
+          "Evaluate the chosen model on a fresh representative set",
+          "Run the same ten tests again"
+        ]
+      }
+    ],
+    "summary": "Train on one group, make design choices with another and reserve genuinely new cases for testing. Match the split to the claim.",
+    "review": "Tomorrow, explain why 100 photographs of 20 birds give different evidence from one photograph each of 100 birds.",
+    "refs": [
+      [
+        "Google · Dividing a dataset",
+        "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets"
+      ],
+      [
+        "Google · Monitoring machine learning pipelines",
+        "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring"
+      ]
+    ]
+  },
+  {
+    "id": "thermostat",
+    "subject": "Computing",
+    "stage": 4,
+    "course": "Automation",
+    "unit": "Control rules",
+    "topic": "State and hysteresis",
+    "title": "Why does a thermostat remember?",
+    "difficulty": "Intermediate",
+    "minutes": 15,
+    "prereqs": [
+      "boundary-tests",
+      "feedback"
+    ],
+    "requires": "Compare whole numbers and follow an if–then rule.",
+    "goals": [
+      "Trace the state of a two-threshold controller.",
+      "Predict how changing the gap affects switching."
+    ],
+    "intro": "A pretend greenhouse heater switches on, off and back on as a sensor drifts around one temperature. Can a rule with a little memory reduce the switching?",
+    "sections": [
+      {
+        "title": "Build one decision",
+        "body": "Automation lets a system follow rules without a person issuing each command. A sensor reports a measurement. A controller reads it and chooses an action. The current condition of a device is its state. Here we track two states, on and off.\n\nFor a one-threshold rule, turn on below 20°C and off at or above 20°C. A threshold is the boundary value at which the rule changes.",
+        "example": "Start off. Read 19, 20 and 19°C in order. Count the changes.",
+        "steps": [
+          "At 19°C the heater turns on. At 20°C the rule switches it off.",
+          "At 19°C it turns on again. Each reading changed the state, for three switches."
+        ]
+      },
+      {
+        "title": "Add a band of memory",
+        "body": "For the rest of the lesson, turn on at 18°C or below. Turn off at 22°C or above. Between those boundaries, keep the previous state. The same reading in the middle can lead to different results depending on the past. This behavior is called hysteresis. Two-threshold temperature control is an established use of it.",
+        "example": "How can 20°C give two answers?",
+        "steps": [
+          "After 17°C the heater is on. At 20°C, inside the band, it stays on.",
+          "After 23°C the heater is off. At 20°C it stays off. The reading and the earlier state together determine the answer."
+        ]
+      },
+      {
+        "title": "Test the boundaries",
+        "body": "The gap equals the higher threshold minus the lower one. A wider gap can prevent small fluctuations from making the device alternate, but it can allow a larger temperature swing. Real temperatures also depend on weather, heat loss and the time it takes the room to respond.",
+        "example": "Start off. Read 18, 20, 22, 21°C. How often does the heater switch?",
+        "steps": [
+          "The first reading turns it on. The second keeps it on.",
+          "The third turns it off. The fourth keeps it off. There are two changes across four readings."
+        ]
+      }
+    ],
+    "apply": "Make two paper cards labeled ON and OFF. Predict the state at 20, 19, 21, 18, 20, 22°C under both rules, starting off. Write down the number of flips and one disadvantage of each rule. Leave real equipment alone.",
+    "mistake": "A reading inside the gap keeps the previous state. It does not always mean the heater turns off.",
+    "practice": [
+      {
+        "q": "Starting off at 17°C, what is the new state?",
+        "why": "17 is below 18, so the low threshold forces the heater on.",
+        "answer": 1,
+        "options": [
+          "Off",
+          "On",
+          "Unknown"
+        ],
+        "hint": "Look at the lower boundary."
+      },
+      {
+        "q": "If it was on and reads 21°C now, which state follows?",
+        "why": "21 is inside the band. The previous on state is retained.",
+        "answer": 2,
+        "options": [
+          "Off",
+          "Always unknown",
+          "On"
+        ],
+        "hint": "Check whether either boundary was reached."
+      },
+      {
+        "q": "How wide is the gap between the 18 °C and 22 °C thresholds, in degrees?",
+        "why": "Subtract the endpoints. Counting both endpoint labels would overstate the distance.",
+        "answer": 4,
+        "hint": "Find the temperature difference."
+      },
+      {
+        "q": "Turn on at or below 18 °C, off at or above 22 °C, and otherwise keep the previous state. Start on. Read 22, 20, 18°C. How many changes occur?",
+        "why": "The heater turns off, holds off, then turns on. There are three readings and two changes.",
+        "answer": 2,
+        "hint": "List one state after each reading."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is the job of a sensor?",
+        "why": "The sensor supplies readings. The controller applies a policy to those readings.",
+        "answer": 2,
+        "options": [
+          "Choose the control policy",
+          "Remember every prior command",
+          "Measure a condition"
+        ]
+      },
+      {
+        "q": "At exactly 18°C, what state does the two-threshold rule demand?",
+        "why": "The lower rule includes equality. The keep rule only applies strictly between the thresholds.",
+        "answer": 0,
+        "options": [
+          "On",
+          "Off",
+          "Stay in whatever state came before"
+        ]
+      },
+      {
+        "q": "At 19°C with no earlier state supplied, what can you determine?",
+        "why": "19 lies in the memory band. Both states are possible until the earlier state is known.",
+        "answer": 1,
+        "options": [
+          "The state must be off",
+          "More information is needed",
+          "The state must be on"
+        ]
+      },
+      {
+        "q": "Turn on at or below 18 °C, off at or above 22 °C, and otherwise keep the previous state. Start off. Read 20, 18, 19, 22, 18°C. Count the state changes.",
+        "why": "The sequence is off, on, on, off, on. Only changes count.",
+        "answer": 3
+      },
+      {
+        "q": "What is a possible cost of a wider band?",
+        "why": "A wider gap permits a greater change before reaching the opposite boundary. Small variations may cause fewer switches.",
+        "answer": 1,
+        "options": [
+          "The sensor can no longer read temperatures",
+          "A larger swing before switching",
+          "The heater switches at every reading"
+        ]
+      }
+    ],
+    "summary": "Two thresholds and a remembered state let an automatic controller ignore small fluctuations. The size of the gap is a design choice.",
+    "review": "Try a trace with two different starting states. Find the first reading that makes the two histories agree.",
+    "refs": [
+      [
+        "MathWorks · Model house heating system",
+        "https://ch.mathworks.com/help/simulink/ug/model-a-house-heating-system.html"
+      ]
+    ]
+  },
+  {
+    "id": "parallel-work",
+    "subject": "Computing",
+    "stage": 4,
+    "course": "Advanced computing",
+    "unit": "Parallel performance",
+    "topic": "Amdahl’s law",
+    "title": "Why eight processors can finish only twice as fast",
+    "difficulty": "Intermediate",
+    "minutes": 20,
+    "prereqs": [
+      "decomposition",
+      "ratios"
+    ],
+    "requires": "Divide whole numbers, evaluate expressions and compare ratios.",
+    "goals": [
+      "Break a task into serial and parallel work.",
+      "Calculate ideal speedup and explain its limit."
+    ],
+    "intro": "A team wants to render a short animation faster. A processor is a computing unit that carries out instructions. Would renting eight processors make the same job eight times faster?",
+    "sections": [
+      {
+        "title": "Look for dependencies",
+        "body": "A dependency means one step needs the result of another. Serial work must proceed in sequence. Parallel work can happen at the same time on separate processors. Rendering turns the scene description into a finished image. Our model treats the frames as independent once a shared scene is ready.",
+        "example": "A serial preparation step takes 12 seconds. Independent frames need 16 seconds on one processor. Find the time on eight identical processors with even sharing.",
+        "steps": [
+          "Preparation still takes 12 seconds. Split only the independent part to get 16 ÷ 8 = 2 seconds.",
+          "Add to get 14 seconds. The one-processor job took 28 seconds, so eight processors halve the time."
+        ]
+      },
+      {
+        "title": "Calculate speedup",
+        "body": "Speedup is the original time divided by the new time. With a fixed amount of work, Amdahl’s law describes the limit from the serial part. For serial time S, parallelizable time P on one processor and N processors, ideal time is S + P/N.\n\nThe ideal model assumes perfectly even division and no extra work. Even if P/N becomes tiny, S remains.",
+        "example": "A second scene needs 5 serial seconds and 45 parallelizable seconds. Compare five processors with the ideal ceiling.",
+        "steps": [
+          "One processor takes 50 seconds. Five take 5 + 45/5 = 14 seconds. The speedup is 50/14, about 3.57.",
+          "As processor count grows, the ideal time approaches 5 seconds. The speedup approaches 50/5 = 10."
+        ]
+      },
+      {
+        "title": "Measure the extra work",
+        "body": "Parallel computing is established technology. Coordination can add overhead, meaning time spent splitting work, communicating and combining results. Uneven chunks can also leave fast workers waiting. A proposed speedup remains a prediction until you measure the same workload.",
+        "example": "A job takes 48 seconds on one processor. On four, the ideal estimate is 15 seconds and the run adds 9 seconds of overhead. What is the measured speedup?",
+        "steps": [
+          "Use total measured time, 15 + 9 = 24 seconds.",
+          "Compute 48/24 = 2. Using the ideal time alone would overstate the benefit."
+        ]
+      }
+    ],
+    "apply": "Draw a timeline for 8 seconds of shared setup and 24 seconds of independent rendering on one, two and four processors. Add 2 seconds of coordination to each multiprocessor run. Explain which timeline changed most as a fraction of its original length.",
+    "mistake": "Dividing the entire time by N assumes that every step can run in parallel. Find any shared preparation before dividing.",
+    "practice": [
+      {
+        "q": "For S = 6 seconds, P = 18 seconds and N = 3, give ideal time in seconds.",
+        "why": "The independent share is 18/3 = 6. Keep all 6 serial seconds, giving 12.",
+        "answer": 12,
+        "hint": "Divide only P."
+      },
+      {
+        "q": "A run drops from 40 seconds to 10. What is the speedup factor?",
+        "why": "Original divided by new gives 40/10 = 4. The 30 seconds saved is a time difference.",
+        "answer": 4,
+        "hint": "Ask how many new runs fit inside one old run."
+      },
+      {
+        "q": "Which pair can run together if both use the same finished scene?",
+        "why": "Independent frames have no dependency on one another. The other choices require a result first.",
+        "answer": 0,
+        "options": [
+          "Two independent frames",
+          "Prepare the scene and use its unfinished result",
+          "Combine images and wait for those images to exist"
+        ],
+        "hint": "Which tasks already have all their inputs?"
+      },
+      {
+        "q": "An ideal 13-second run needs 3 seconds of communication. How many seconds total?",
+        "why": "Overhead uses additional time, so add 3 rather than dividing by 3.",
+        "answer": 16,
+        "hint": "Account for time spent coordinating."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "For S = 8 seconds, P = 32 seconds and N = 4, give the ideal time in seconds.",
+        "why": "8 + 32/4 = 16. Dividing the full 40 seconds would incorrectly split the serial work.",
+        "answer": 16
+      },
+      {
+        "q": "A job takes 60 seconds originally and 20 seconds after sharing. What is its speedup factor?",
+        "why": "60/20 = 3. A speedup is a ratio with no time units.",
+        "answer": 3
+      },
+      {
+        "q": "Of a 100-second workload, 25 seconds must remain serial. What speedup factor does the ideal model approach as N grows?",
+        "why": "Even with almost no time spent on the parallel part, 25 seconds remain. Divide 100 by 25.",
+        "answer": 4
+      },
+      {
+        "q": "Processors exchange results for 4 seconds. Which term describes this time?",
+        "why": "These seconds support cooperation between workers. They take time even though no image is being rendered.",
+        "answer": 2,
+        "options": [
+          "Useful rendering",
+          "Speedup",
+          "Coordination overhead"
+        ]
+      },
+      {
+        "q": "A run beats another by completing half as many frames in half the time. Can that alone show a speedup for the same job?",
+        "why": "The model compares identical workloads. Fewer frames can shorten a run even without faster processors.",
+        "answer": 1,
+        "options": [
+          "Yes, time was lower",
+          "No, the amount of work changed",
+          "Yes, two numbers are enough"
+        ]
+      }
+    ],
+    "summary": "Split only the work that can happen independently. Compare the same workload and include coordination time. A serial step limits total speedup.",
+    "review": "Sketch one job where improving the serial step would help more than doubling the processor count. Check your claim with numbers.",
+    "refs": [
+      [
+        "Lawrence Livermore National Laboratory · Introduction to Parallel Computing",
+        "https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial"
+      ]
+    ]
+  },
+  {
+    "id": "fusion-gain",
+    "subject": "Energy",
+    "stage": 4,
+    "course": "Advanced energy science",
+    "unit": "Evaluating energy claims",
+    "topic": "Energy gain and system boundaries",
+    "title": "Did the experiment power the building?",
+    "difficulty": "Intermediate",
+    "minutes": 19,
+    "prereqs": [
+      "solar-storage",
+      "ratios"
+    ],
+    "requires": "Compare ratios and take a percentage of a number.",
+    "goals": [
+      "Explain how the system boundary changes the meaning of a gain claim.",
+      "Distinguish fusion energy, electrical output and total facility inputs."
+    ],
+    "intro": "A headline says a fusion experiment released more energy than it received. Another says the building still used electricity from the grid. Both accounts can describe the same event.",
+    "sections": [
+      {
+        "title": "Choose the boundary",
+        "body": "A nucleus is the small central part of an atom. Nuclear fusion joins light nuclei into heavier ones. Some such reactions release energy. A joule (J) measures energy, and a megajoule (MJ) is one million joules.\n\nFor a laser fusion experiment, imagine drawing a line around the target, the small object receiving light. Target gain is fusion energy released divided by light energy arriving there. The U.S. National Ignition Facility has demonstrated target gain greater than one. All numbers below are fictional examples.",
+        "example": "Suppose 2 MJ of light reaches the target and fusion releases 5 MJ. What is target gain?",
+        "steps": [
+          "Use the energy crossing the target boundary. Divide 5 MJ by 2 MJ.",
+          "Gain is 2.5. The units cancel. The difference of 3 MJ would be an energy difference."
+        ]
+      },
+      {
+        "title": "Widen the accounting",
+        "body": "A facility must supply electrical energy to create light and operate other equipment. Some energy becomes heat along the way. A possible power station would also need to convert energy released by fusion into usable electricity. Efficiency is the share that becomes the desired output.",
+        "example": "Imagine a plant drawing 60 MJ of electricity per cycle. It releases 50 MJ of fusion energy. A converter delivers 40% of this as electricity. What is its net electrical balance?",
+        "steps": [
+          "Gross electricity is the total produced before subtracting use. Compute 50 × 0.40 = 20 MJ.",
+          "Net electricity equals gross production minus electricity used, so 20 − 60 = −40 MJ. The plant still needs 40 MJ from outside."
+        ]
+      },
+      {
+        "title": "Check the time scale",
+        "body": "Energy measures a total. Power measures how quickly energy is transferred. Dividing megajoules by seconds gives megawatts (MW). A pulse can be brief and powerful while the average over a long interval is much lower. Commercial fusion power still faces engineering challenges including repeated operation and energy conversion.",
+        "example": "A hypothetical system supplies 100 MJ of net electricity during a 20-second cycle, including waiting time. Find the average power.",
+        "steps": [
+          "The whole cycle is the period of interest, even if most energy arrives in a short burst.",
+          "100 MJ ÷ 20 seconds = 5 MW. A single cycle cannot establish the output over a year."
+        ]
+      }
+    ],
+    "apply": "Make a headline fact-check sheet with four boxes. Label them energy at the target, facility electricity used, electricity delivered and time period. Fill them from a fictional example and circle any missing data before writing your headline.",
+    "mistake": "Target gain above one can be a genuine milestone even when the facility’s overall electrical balance remains negative. Always name the boundary.",
+    "practice": [
+      {
+        "q": "A target receives 4 MJ of light and releases 6 MJ of fusion energy. Find target gain.",
+        "why": "6/4 = 1.5. Subtracting gives 2 MJ, which answers a different question.",
+        "answer": 1.5,
+        "hint": "Put fusion output in the numerator."
+      },
+      {
+        "q": "What is 25% of 80 MJ in MJ?",
+        "why": "One quarter of 80 is 20. This is the converted portion before subtracting facility costs.",
+        "answer": 20,
+        "hint": "Divide by four."
+      },
+      {
+        "q": "Gross electricity is 30 MJ and use is 42 MJ. Give net electricity in MJ.",
+        "why": "30 − 42 = −12. The negative sign records a shortfall.",
+        "answer": -12,
+        "hint": "Start with production."
+      },
+      {
+        "q": "What average power in MW corresponds to 72 MJ over 12 seconds?",
+        "why": "Divide the energy by the entire time, giving 72/12 = 6 MW.",
+        "answer": 6,
+        "hint": "Use MJ per second."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A report gives only the target gain. Which result is established?",
+        "why": "The other claims require facility accounting or evidence from repeated operation.",
+        "answer": 2,
+        "options": [
+          "The plant supplied its own electricity",
+          "The process will run reliably for years",
+          "A ratio between fusion energy and incoming light energy"
+        ]
+      },
+      {
+        "q": "Light energy reaching a target is 3 MJ. Fusion releases 9 MJ. Find target gain.",
+        "why": "9 divided by 3 gives the ratio of released energy to incident energy.",
+        "answer": 3
+      },
+      {
+        "q": "A hypothetical converter turns 30% of 120 MJ into electricity. Give gross electrical output in MJ.",
+        "why": "Multiply 120 by 0.30. The remaining 84 MJ is outside the desired electrical output.",
+        "answer": 36
+      },
+      {
+        "q": "A facility produces 45 MJ of electricity and uses 35 MJ over one cycle. Give its net electrical output in MJ.",
+        "why": "Subtract its full internal use from the electricity produced. The result is positive.",
+        "answer": 10
+      },
+      {
+        "q": "A system delivers 48 MJ in a 2-second pulse followed by 6 seconds of waiting. What is its average power in MW over the whole cycle?",
+        "why": "Add the pulse and waiting times to obtain 8 seconds. 48/8 = 6 MW. Dividing by 2 would measure only the pulse.",
+        "answer": 6
+      }
+    ],
+    "summary": "Target gain, net electricity and average power answer different questions. Identify the boundary, type of energy and time window before drawing conclusions.",
+    "review": "Tomorrow, make up a target gain above one and a negative facility balance that could coexist. Explain both without using the phrase “more energy out” by itself.",
+    "refs": [
+      [
+        "U.S. Department of Energy · Fusion energy",
+        "https://www.energy.gov/topics/fusion-energy"
+      ],
+      [
+        "U.S. Department of Energy · Fusion science and technology roadmap",
+        "https://www.energy.gov/documents/fusion-st-roadmap-060926pdf#page=25"
+      ],
+      [
+        "Lawrence Livermore National Laboratory · National Ignition Facility, 2024",
+        "https://annual.llnl.gov/fy-2024/national-ignition-facility-2024"
+      ]
+    ]
+  },
+  {
+    "id": "runoff",
+    "subject": "Sustainability",
+    "stage": 4,
+    "course": "Sustainable infrastructure",
+    "unit": "Design for rain",
+    "topic": "Runoff and storage",
+    "title": "Where will the rain go?",
+    "difficulty": "Intermediate",
+    "minutes": 17,
+    "prereqs": [
+      "measure-shapes",
+      "percentages"
+    ],
+    "requires": "Find the area of a rectangle and calculate a fraction of a total.",
+    "goals": [
+      "Turn rainfall depth over an area into liters of water.",
+      "Compare two surfaces and explain the limit of a simple storage model."
+    ],
+    "intro": "A paved schoolyard has puddles after rain. A student suggests replacing some paving with planted ground. Estimate what that change could do before deciding which details a real design would need.",
+    "sections": [
+      {
+        "title": "From depth to volume",
+        "body": "Rainfall depth describes the layer of water that would collect on a level surface if none drained away. One millimeter is one thousandth of a meter. Over one square meter, that depth gives 0.001 cubic meter of water. Since one cubic meter holds 1,000 liters, the result is one liter.\n\nThis gives a convenient rule. Multiply rainfall in millimeters by horizontal area in square meters to get liters.",
+        "example": "A rectangular yard measures 10 m by 6 m. It receives 8 mm of rain. Find the volume.",
+        "steps": [
+          "Area is 10 × 6 = 60 square meters.",
+          "Each square meter receives 8 liters, so the whole yard receives 8 × 60 = 480 liters."
+        ]
+      },
+      {
+        "title": "Follow the water",
+        "body": "Runoff is water flowing over the surface and away from an area. Other water can soak into soil, stay in shallow depressions or evaporate. In our classroom model, the runoff fraction is the share leaving the area during this storm. Fractions here are invented assumptions, and real fractions vary with soil and weather.",
+        "example": "Suppose 100 square meters receive 10 mm of rain. Compare runoff fractions of 0.9 and 0.4.",
+        "steps": [
+          "Rainfall supplies 1,000 liters. The first surface sheds 0.9 × 1,000 = 900 liters.",
+          "The second sheds 400 liters. It reduces modeled runoff by 500 liters. Both surfaces receive equal rainfall."
+        ]
+      },
+      {
+        "title": "Plan for overflow",
+        "body": "Rain gardens are established infrastructure. These planted low areas can temporarily hold runoff and allow some water to enter the ground. A simple storage model assumes all incoming runoff reaches the garden before any drains. Begin with the empty space actually available. Water above that capacity overflows.",
+        "example": "A garden can hold 300 liters and already contains 80 liters. Another 270 liters arrive before any drains away. How much overflows?",
+        "steps": [
+          "Find the unused volume, 300 − 80 = 220 liters.",
+          "The incoming water exceeds that space by 270 − 220 = 50 liters. If it had fit, overflow would have been zero."
+        ]
+      }
+    ],
+    "apply": "Sketch a 100-square-meter courtyard split equally between paving and planting. Model a 12 mm storm using runoff fractions 0.8 and 0.3 respectively. Compare with all paving. Show where overflow would go on paper. A real site needs professional study of soil, drainage and nearby buildings.",
+    "mistake": "The storage capacity printed on a plan may exceed the space available at the start of a storm. Check how much is already occupied.",
+    "practice": [
+      {
+        "q": "A 4 m by 5 m court receives 3 mm of rain. How many liters land on it?",
+        "why": "The area is 20 square meters. Each square meter gets 3 liters, giving 60 liters.",
+        "answer": 60,
+        "hint": "Multiply the two lengths before using the rainfall."
+      },
+      {
+        "q": "Of 400 liters, 70% runs off. How many liters is that?",
+        "why": "0.70 × 400 gives 280. The remaining 120 liters stays elsewhere in this model.",
+        "answer": 280,
+        "hint": "Write the percentage as a decimal."
+      },
+      {
+        "q": "A 250-liter basin already holds 100 liters. How many more liters will fit?",
+        "why": "Subtract the occupied space to obtain 150 liters of unused space.",
+        "answer": 150,
+        "hint": "Focus on what remains empty."
+      },
+      {
+        "q": "How many liters overflow if 90 liters arrive at a garden with 120 liters of free space?",
+        "why": "All 90 fit. The 30-liter difference is unused room.",
+        "answer": 0,
+        "hint": "Overflow cannot be negative."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What volume in liters falls on 40 square meters during 15 mm of rain?",
+        "why": "Each square meter receives 15 liters, so multiply 40 by 15.",
+        "answer": 600
+      },
+      {
+        "q": "A surface receives 500 liters and sheds 0.6 of it. How many liters run off?",
+        "why": "500 × 0.6 = 300. The 200 left behind is the complementary share.",
+        "answer": 300
+      },
+      {
+        "q": "For the same 800 liters of rain, a redesign lowers the runoff fraction from 0.75 to 0.5. How many liters of runoff are avoided?",
+        "why": "The fraction falls by 0.25. One quarter of 800 liters is 200.",
+        "answer": 200
+      },
+      {
+        "q": "Storage holds 500 liters. It already contains 120 liters and 420 liters arrive without draining. Give overflow in liters.",
+        "why": "Only 380 liters fit. Subtract that amount from the incoming 420 liters.",
+        "answer": 40
+      },
+      {
+        "q": "Why check the soil before using a classroom runoff estimate for a real place?",
+        "why": "The unit conversion is fixed. The fraction entering the ground depends on conditions at the site.",
+        "answer": 1,
+        "options": [
+          "Soil changes the number of liters in a cubic meter",
+          "Water enters different soils at different rates",
+          "Every soil absorbs all rainfall"
+        ]
+      }
+    ],
+    "summary": "Rainfall volume equals depth times area with compatible units. Estimate the fraction leaving the surface, then compare incoming runoff with unused storage.",
+    "review": "Redraw the courtyard for a second storm before the garden has emptied. Identify which quantities change and which remain fixed.",
+    "refs": [
+      [
+        "US EPA · Types of green infrastructure",
+        "https://www.epa.gov/green-infrastructure/types-green-infrastructure"
+      ],
+      [
+        "Columbia University · Water volume conversions",
+        "https://www.ldeo.columbia.edu/~martins/climate_water/conversion.htm"
+      ]
+    ]
+  },
+  {
+    "id": "delayed-feedback",
+    "subject": "Sustainability",
+    "stage": 4,
+    "course": "Systems thinking",
+    "unit": "Stocks and feedback",
+    "topic": "Delayed responses",
+    "title": "Why did the library order too many books?",
+    "difficulty": "Intermediate",
+    "minutes": 18,
+    "prereqs": [
+      "water-budget"
+    ],
+    "requires": "Add and subtract counts, and follow events in time order.",
+    "goals": [
+      "Separate an inventory from the rates changing it.",
+      "Trace a delayed decision and prevent counting the same shortage twice."
+    ],
+    "intro": "The library wants ten copies of a popular novel. It has six. On Monday it orders four copies. On Tuesday it still has six and orders four more. What went wrong?",
+    "sections": [
+      {
+        "title": "Follow what accumulates",
+        "body": "A system is a group of parts that affect each other. A stock is an amount present at a moment. A flow changes that stock over time. Our stock is copies physically available on the shelf. Returns and deliveries add copies. Checkouts take them away.\n\nEnd stock equals start stock plus arrivals minus departures. Use counts for the same time interval. An order placed today changes the shelf only when the books arrive.",
+        "example": "On Friday morning the shelf holds 8 copies. During the day 3 come back, 2 new copies arrive and 5 are borrowed. How many remain?",
+        "steps": [
+          "Count the inflows, 3 + 2 = 5 copies. The outflow is 5 copies.",
+          "8 + 5 − 5 = 8 remain. A stable stock can hide a busy day."
+        ]
+      },
+      {
+        "title": "Trace a loop",
+        "body": "Feedback means the result of a decision influences the next decision. A balancing loop tends to close a gap. A shortage prompts an order, the delivery raises inventory and the next shortage is smaller. A delay separates the action from its effect. A delayed balancing loop can overshoot its goal.",
+        "example": "Orders arrive two mornings later. Start Monday with six copies and order the shortage each morning. Assume no borrowing or returns. What happens by Thursday?",
+        "steps": [
+          "Monday and Tuesday each show six on the shelf, so two orders of four are placed.",
+          "Wednesday’s delivery gives ten. No more copies are ordered. Thursday’s delivery gives fourteen, four above the goal."
+        ]
+      },
+      {
+        "title": "Include what is on its way",
+        "body": "A pending order has been placed and has yet to arrive. A better rule in this simplified model counts shelf copies plus pending orders. Order the positive gap below the goal. If there is no gap, order zero. Systems models like this are established planning tools. Their predictions depend on assumptions such as reliable delivery.",
+        "example": "The goal is 12 copies. Five are available and three are pending. How many more should be ordered?",
+        "steps": [
+          "The expected count is 5 + 3 = 8. The gap is 12 − 8 = 4.",
+          "Order four. When all seven pending books arrive, the shelf will reach 12 if nothing else changes."
+        ]
+      }
+    ],
+    "apply": "Make a five-day table with columns for starting stock, deliveries, checkouts, new orders and pending orders. Compare the two ordering rules with one surprise checkout on Tuesday. Record the largest overshoot and which assumption mattered.",
+    "mistake": "When a delivery arrives, remove it from the pending count as you add it to the shelf. Leaving it in both places counts the same books twice.",
+    "practice": [
+      {
+        "q": "Twelve books are available. Five leave and two return. How many remain?",
+        "why": "12 − 5 + 2 = 9. A return is an inflow.",
+        "answer": 9,
+        "hint": "Label each flow as adding or removing books."
+      },
+      {
+        "q": "Which is a stock?",
+        "why": "A stock is measured at a moment. The other quantities describe events over intervals.",
+        "answer": 2,
+        "options": [
+          "Three checkouts each day",
+          "Four deliveries each week",
+          "Eight books on the shelf at noon"
+        ],
+        "hint": "Which number could a single snapshot show?"
+      },
+      {
+        "q": "A goal is 15. Shelf stock is 8 and pending orders total 4. How many more should be ordered?",
+        "why": "8 + 4 = 12 expected. The gap is 3. Ordering 7 would ignore incoming copies.",
+        "answer": 3,
+        "hint": "Count the pending orders once."
+      },
+      {
+        "q": "With a goal of 10, 9 available and 4 pending, how many new copies should be ordered?",
+        "why": "The expected count is already 13, so there is no positive shortage.",
+        "answer": 0,
+        "hint": "The rule allows zero orders."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which action increases the shelf stock immediately?",
+        "why": "The return creates an immediate inflow. A new order is pending, while a checkout decreases stock.",
+        "answer": 1,
+        "options": [
+          "Placing a future order",
+          "Putting a returned copy on the shelf",
+          "Checking out a copy"
+        ]
+      },
+      {
+        "q": "Ten books start the day on the shelf. Six arrive and four leave. How many are on the shelf at closing?",
+        "why": "The net change is +2. Add that to the original 10.",
+        "answer": 12
+      },
+      {
+        "q": "The goal is 20, shelf stock is 11 and five copies are pending. How many more does the improved rule order?",
+        "why": "Expected stock is 16. Only four more are needed.",
+        "answer": 4
+      },
+      {
+        "q": "A system starts with 7 copies and a target of 10. It places two orders of 3 before either arrives. If all arrive and nothing leaves, how many copies above target will it have?",
+        "why": "7 + 3 + 3 = 13 copies in total. The excess over the goal is 13 − 10 = 3.",
+        "answer": 3
+      },
+      {
+        "q": "What makes the ordering rule a feedback loop?",
+        "why": "Feedback requires an effect to return to the next decision. A time delay or physical limit on its own cannot close that loop.",
+        "answer": 0,
+        "options": [
+          "Shelf counts affect orders, and deliveries affect later shelf counts",
+          "Every order takes the same number of days",
+          "Shelves have limited space"
+        ]
+      }
+    ],
+    "summary": "Track both the stock you see and changes already set in motion. A sensible response to old information can create an overshoot.",
+    "review": "Draw the loop from shortage to order to delivery and back to shortage. Mark the delay and explain what information could help during the wait.",
+    "refs": [
+      [
+        "MIT Sloan · Business dynamics and systems thinking",
+        "https://executive.mit.edu/blog/what-is-business-dynamics-a-system-thinking-guide.html"
+      ]
+    ]
+  },
+  {
+    "id": "carbon-budget",
+    "subject": "Sustainability",
+    "stage": 4,
+    "course": "Planetary sustainability",
+    "unit": "Climate accounting",
+    "topic": "Cumulative carbon dioxide emissions",
+    "title": "Can falling emissions still use up a budget?",
+    "difficulty": "Intermediate",
+    "minutes": 18,
+    "prereqs": [
+      "climate-baseline",
+      "negative-numbers"
+    ],
+    "requires": "Read a time series, subtract signed numbers and add annual totals.",
+    "goals": [
+      "Distinguish a yearly emissions rate from the total added over time.",
+      "Compute the balance of an illustrative carbon budget and explain its limits."
+    ],
+    "intro": "Two imaginary districts both reach zero net carbon dioxide emissions in year four. One started reducing much sooner. Would their four-year totals be the same?",
+    "sections": [
+      {
+        "title": "Distinguish a rate from a total",
+        "body": "Carbon dioxide, written CO₂, is a gas that contributes to warming. Emissions release it into the atmosphere. A metric tonne is 1,000 kilograms. An annual rate in tonnes per year describes how quickly an amount is being released. Cumulative emissions add up across the whole period.\n\nClimate research links cumulative human CO₂ emissions approximately linearly to the warming they cause. A carbon budget estimates the total amount of additional CO₂ consistent with a chosen warming limit and likelihood under stated assumptions. The district budgets here are invented for practice.",
+        "example": "An imaginary district averages 9, 6 and 3 tonnes per year over three successive one-year intervals. What is its total?",
+        "steps": [
+          "Each interval lasts one year, so those rates represent 9, 6 and 3 tonnes released.",
+          "The total is 18 tonnes. The rate fell every year while the cumulative amount kept growing."
+        ]
+      },
+      {
+        "title": "Compare pathways",
+        "body": "A pathway describes how a quantity changes over time. Different pathways can have identical final rates. With equal one-year columns on a graph, the sum of their heights represents the accumulated total in the chosen units.",
+        "example": "Compare annual emissions A of 10, 5, 2, 0 tonnes with B of 10, 9, 8, 0 tonnes. Both have a four-year budget of 20 tonnes.",
+        "steps": [
+          "A releases 17 tonnes and finishes 3 tonnes under budget. B releases 27 tonnes and exceeds the budget by 7.",
+          "Both finish at zero. B has added 10 more tonnes over the period."
+        ]
+      },
+      {
+        "title": "Count removals carefully",
+        "body": "A removal takes CO₂ from the atmosphere and stores it. Net emissions equal releases minus removals over the same period. Net zero CO₂ means those amounts balance. Earlier emissions still count. Storage can be temporary, and planned future removals are uncertain.\n\nA budget is an estimate. It depends on warming from other gases and how the climate responds. Our ledger tracks human additions. It cannot directly predict atmospheric concentration because oceans and land also exchange carbon with the air.",
+        "example": "A town releases 8 tonnes and records 3 tonnes of verified removal this year. It hopes for 5 more next year. What is this year’s net addition?",
+        "steps": [
+          "For the current year count only the recorded removal. Compute 8 − 3 = 5 tonnes.",
+          "The hoped-for 5 belongs to a future scenario. Subtracting it now would incorrectly report net zero."
+        ]
+      }
+    ],
+    "apply": "Draw two five-year pathways starting at 12 tonnes per year and ending at zero. Give each a budget of 30 tonnes. Add the yearly amounts and show which needs earlier reductions. Label the numbers as a fictional allocation.",
+    "mistake": "A budget is a cumulative allowance over a period. Resetting it each January changes the question. A planned removal can also fail or be reversed.",
+    "practice": [
+      {
+        "q": "Two one-year periods average 7 and 4 tonnes per year. Give their cumulative emissions in tonnes.",
+        "why": "7 + 4 = 11. The fall of 3 describes the change in the rate.",
+        "answer": 11,
+        "hint": "Add the amounts for both years."
+      },
+      {
+        "q": "A project emits 12 tonnes and removes 5 in the same year. Give net emissions in tonnes.",
+        "why": "12 − 5 gives 7 tonnes added. Adding both numbers would treat removals as releases.",
+        "answer": 7,
+        "hint": "Subtract what left the atmosphere."
+      },
+      {
+        "q": "With 25 tonnes available and 18 already used, how many tonnes remain?",
+        "why": "The leftover allowance is 25 − 18, giving 7 tonnes.",
+        "answer": 7,
+        "hint": "Begin with the budget."
+      },
+      {
+        "q": "What supports an observed net-zero claim for one period?",
+        "why": "A falling positive rate still adds CO₂. Promises describe future actions. Equal current amounts balance.",
+        "answer": 2,
+        "options": [
+          "A promise of future removals",
+          "A decrease in annual emissions",
+          "Equal measured releases and removals in that period"
+        ],
+        "hint": "Use observations from the same period."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A community emits 8, 6, 4 and 2 tonnes in four successive years. What total in tonnes has it emitted?",
+        "why": "Add all four nonnegative amounts. Each year contributes, even as its amount shrinks.",
+        "answer": 20
+      },
+      {
+        "q": "A budget is 32 tonnes. Annual totals of 12, 10 and 7 tonnes have been used. How many remain?",
+        "why": "The amounts sum to 29 tonnes. Subtract from 32.",
+        "answer": 3
+      },
+      {
+        "q": "Releases are 5 tonnes and removals are 7 tonnes in the same year. Give net emissions in tonnes.",
+        "why": "5 − 7 = −2. The negative sign means the recorded removals exceed releases.",
+        "answer": -2
+      },
+      {
+        "q": "Two pathways reach zero in the same year. What else is needed to compare their cumulative impact from CO₂?",
+        "why": "The total depends on every interval, including the years before zero was reached.",
+        "answer": 1,
+        "options": [
+          "Only the final date",
+          "The net amounts through the whole period",
+          "Only the largest annual value"
+        ]
+      },
+      {
+        "q": "Why report a carbon budget with its assumptions?",
+        "why": "The budget relates an uncertain physical response to a stated goal. Removal takes time and can be uncertain.",
+        "answer": 0,
+        "options": [
+          "Its estimate depends on climate response and other warming influences",
+          "CO₂ is always removed immediately",
+          "Every future removal is certain"
+        ]
+      }
+    ],
+    "summary": "Track what happens during every interval. Net zero stops further net additions from the activities counted. It leaves earlier totals in the ledger.",
+    "review": "Explain in two sentences how a lower yearly rate can accompany a higher cumulative total. Add a numerical example.",
+    "refs": [
+      [
+        "IPCC · Sixth Assessment Report, WGI summary for policymakers",
+        "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM_final.pdf#page=32"
+      ],
+      [
+        "Our World in Data · Cumulative CO₂ emissions",
+        "https://ourworldindata.org/grapher/cumulative-co-emissions"
+      ],
+      [
+        "MIT Climate Portal · Carbon storage duration",
+        "https://climate.mit.edu/ask-mit/when-we-remove-carbon-dioxide-atmosphere-how-long-does-it-stay-locked-away"
+      ]
+    ]
+  },
+  {
+    "id": "gene-expression",
+    "subject": "Materials",
+    "stage": 4,
+    "course": "Biotechnology concepts",
+    "unit": "Information in cells",
+    "topic": "Gene expression",
+    "title": "How can cells with the same DNA do different jobs?",
+    "difficulty": "Intermediate",
+    "minutes": 16,
+    "prereqs": [
+      "cell-parts"
+    ],
+    "requires": "Distinguish an observation from a possible explanation. Biology vocabulary is introduced here.",
+    "goals": [
+      "Describe the roles of DNA, messenger RNA and proteins in a human cell.",
+      "Tell what a measurement of a message can establish about the finished product."
+    ],
+    "intro": "A skin cell and a muscle cell in one person can share nearly the same genetic instructions and still do different jobs. Imagine two students using the same library while checking out different books.",
+    "sections": [
+      {
+        "title": "A shared library",
+        "body": "A cell is a basic unit of life. DNA is a molecule that stores inherited information. A gene is a stretch of DNA with information used to make a functional product. Many genes carry instructions for making proteins, molecules that do jobs such as providing structure or helping chemical changes take place. Some genes produce functional RNA as their final product.\n\nGene expression is the use of a gene’s information. Gene regulation changes when and how much a gene is used. Differences in expression help explain why cells with similar DNA can specialize.",
+        "example": "Two imaginary cells contain the same protein-coding gene. Only one currently makes many copies of its message. Must the other cell have lost the gene?",
+        "steps": [
+          "The observation describes how often a message is made. Both cells still have the gene in this example.",
+          "Different regulation could explain different levels of expression. The library can hold a book even when no one checks it out."
+        ]
+      },
+      {
+        "title": "A message and a product",
+        "body": "For a typical human protein-coding gene, transcription produces an RNA copy from DNA in the nucleus, the compartment containing most of the cell’s DNA. The working message is called messenger RNA, or mRNA. The message can travel out of the nucleus.\n\nDuring translation, a cellular structure called a ribosome reads that message and links building blocks called amino acids to form a chain. A protein’s structure allows it to carry out particular tasks. The copy, the reader and the product have distinct roles.",
+        "example": "A drawing shows a ribosome reading a message and adding to a chain. Which stage does it show?",
+        "steps": [
+          "Spot the material being assembled. A chain of amino acids is growing.",
+          "That identifies translation. A drawing of RNA being copied from DNA would show transcription."
+        ]
+      },
+      {
+        "title": "Decide what the evidence supports",
+        "body": "Biotechnology uses living systems or biological components for practical purposes. Understanding how cells use information helps people interpret biotechnology claims. The distinction between transcription and translation is established science. Claims about a future product need evidence that the product exists and performs its intended job.",
+        "example": "A fictional display reports “Message detected.” A second label says “Working protein confirmed.” Does the first label justify the second?",
+        "steps": [
+          "The first observation establishes the presence of the RNA message. Translation is a further step.",
+          "Even a finished chain would raise a separate question about function. Direct evidence of the protein and its activity would support the stronger claim."
+        ]
+      }
+    ],
+    "apply": "Design a museum caption using a library book, a copied instruction sheet and a finished sculpture to represent DNA, messenger RNA and a protein. Add a fourth symbol for the reader. Include one limit of the comparison, such as the fact that some RNA molecules have jobs of their own.",
+    "mistake": "Two cells can contain a shared gene and use it to different degrees. A silent gene may still be present in the DNA.",
+    "practice": [
+      {
+        "q": "Which molecule stores inherited instructions in a human cell?",
+        "why": "DNA stores the information. Proteins carry out many jobs, and amino acids are protein building blocks.",
+        "answer": 1,
+        "options": [
+          "A finished protein",
+          "DNA",
+          "An amino acid"
+        ],
+        "hint": "Think of the library."
+      },
+      {
+        "q": "A diagram shows RNA being copied from a gene. Name that process.",
+        "why": "Transcription makes an RNA copy. Translation uses a message to assemble a chain.",
+        "answer": [
+          "transcription"
+        ],
+        "hint": "The product is an RNA molecule."
+      },
+      {
+        "q": "Which structure reads the message during translation?",
+        "why": "The ribosome reads mRNA. Amino acids are linked into the growing chain, while DNA stores the inherited information.",
+        "answer": 0,
+        "options": [
+          "Ribosome",
+          "DNA",
+          "Amino acid"
+        ],
+        "hint": "Find the reader in the analogy."
+      },
+      {
+        "q": "A message is present. Which conclusion follows directly?",
+        "why": "Evidence of the message alone leaves translation and function open. It also says nothing about every other cell.",
+        "answer": 2,
+        "options": [
+          "Every cell uses the gene equally",
+          "A working protein is guaranteed",
+          "This RNA message was detected"
+        ],
+        "hint": "Choose the narrowest claim supported by the observation."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How can two human cells use nearly identical DNA for different jobs?",
+        "why": "Different amounts and combinations of gene products allow cells to specialize without deleting every unused gene.",
+        "answer": 2,
+        "options": [
+          "Each must have a different genetic library",
+          "A ribosome removes unused genes",
+          "Regulation can change which genes are expressed"
+        ]
+      },
+      {
+        "q": "What carries instructions from a typical protein-coding gene to a ribosome?",
+        "why": "Messenger RNA carries a working copy. The nucleus is a compartment, and the protein comes later.",
+        "answer": 0,
+        "options": [
+          "Messenger RNA",
+          "A finished protein",
+          "The whole nucleus"
+        ]
+      },
+      {
+        "q": "What is the name of the process in which a ribosome reads an RNA message to form an amino acid chain?",
+        "why": "Translation reads the message to assemble a product. Transcription is the earlier copying step.",
+        "answer": [
+          "translation"
+        ]
+      },
+      {
+        "q": "Which claim fits a gene whose final product is a functional RNA?",
+        "why": "Some genes produce RNA that does useful work directly. That fits the broader definition of gene expression.",
+        "answer": 1,
+        "options": [
+          "Every RNA must become a protein",
+          "A gene can have a useful product without protein production from that RNA",
+          "The cell cannot contain DNA"
+        ]
+      },
+      {
+        "q": "A proposed product is supposed to perform a particular task. What would best support that specific claim?",
+        "why": "A functional claim needs evidence about function. An instruction or an illustration leaves the outcome uncertain.",
+        "answer": 1,
+        "options": [
+          "A list of possible names",
+          "Evidence that the product carries out the stated task",
+          "A drawing of DNA alone"
+        ]
+      }
+    ],
+    "summary": "Cells can share information and regulate its use differently. For many genes, transcription produces a message and translation uses that message to make an amino acid chain. Presence and function are separate claims.",
+    "review": "Without looking, explain the library comparison and identify which stage makes the message. Then name one kind of gene product that the simple analogy leaves out.",
+    "refs": [
+      [
+        "MedlinePlus Genetics · How genes direct the production of proteins",
+        "https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/"
+      ],
+      [
+        "NHGRI · Transcription",
+        "https://www.genome.gov/genetics-glossary/Transcription"
+      ],
+      [
+        "MedlinePlus Genetics · Can genes be turned on and off?",
+        "https://medlineplus.gov/genetics/understanding/howgeneswork/geneonoff/"
+      ]
+    ]
+  },
+  {
+    "id": "opportunity-cost",
+    "subject": "Society",
+    "stage": 4,
+    "course": "Future economics",
+    "unit": "Technology and trade-offs",
+    "topic": "Opportunity cost and productivity",
+    "title": "What could a faster workshop give up?",
+    "difficulty": "Intermediate",
+    "minutes": 18,
+    "prereqs": [
+      "tradeoffs"
+    ],
+    "requires": "Calculate a rate per hour and subtract whole numbers.",
+    "goals": [
+      "Find the opportunity cost of one activity in units of another.",
+      "Compare production choices before and after an improvement in productivity."
+    ],
+    "intro": "A community workshop makes two things for a science fair, display stands and reusable signs. A faster sign-making tool could leave more time for stands. How much more? And who chooses what to do with the saved time?",
+    "sections": [
+      {
+        "title": "Name the alternative",
+        "body": "Scarcity means available resources cannot satisfy every possible use. Here the scarce resource is workshop time. Opportunity cost is the value of the best alternative given up. Under a two-product model with fully used time, you can measure the cost of extra stands by how many signs the group could have made instead.",
+        "example": "One hour can produce 2 stands or 6 signs. What does one stand cost in forgone signs?",
+        "steps": [
+          "At a steady rate one stand takes half an hour.",
+          "Half an hour could produce 3 signs, so the cost is 3 signs per stand. The reverse cost is one third of a stand per sign in this divisible-time model."
+        ]
+      },
+      {
+        "title": "Map the feasible choices",
+        "body": "A production possibilities frontier describes the most of one product that can be made for each chosen amount of the other with current resources. A combination is feasible if it fits the time available. For this model, assume fixed rates, materials in abundance, no time lost switching tasks and a single work team.",
+        "example": "The workshop has 4 hours at the original rates of 2 stands or 6 signs per hour. Can it make 4 stands and 18 signs?",
+        "steps": [
+          "The stands take 4/2 = 2 hours. The signs take 18/6 = 3 hours.",
+          "Five hours exceeds four, so this plan is outside the frontier. With 4 stands, only 2 hours remain for 12 signs."
+        ]
+      },
+      {
+        "title": "Change one assumption",
+        "body": "Labor productivity measures output per unit of labor input, such as signs per hour. If a tool increases only sign productivity, the sign maximum expands. The maximum number of stands stays fixed. This is an established way to model choices. Any particular future productivity gain is a scenario until someone measures it.",
+        "example": "Suppose signs now take half as long. Keep the 4-hour budget and the goal of 12 signs. What changes?",
+        "steps": [
+          "The sign rate doubles from 6 to 12 per hour. Making 12 signs now uses one hour.",
+          "Three hours remain for 6 stands, up from 4. A team might instead choose more signs or an earlier finish. The technology alone cannot settle that choice."
+        ]
+      }
+    ],
+    "apply": "Draw a four-row planning table for a three-hour workshop. Assign zero, one, two or three hours to stands, then the rest to signs. Compare the original and faster sign rates. Choose a plan for a fair that needs at least six signs and explain your priority.",
+    "mistake": "A faster sign tool can increase the number of signs sacrificed for an hour of stand-making. A falling time cost for one product can raise the opportunity cost of its alternative.",
+    "practice": [
+      {
+        "q": "A team can make 4 tables or 8 signs per hour. How many signs does one table cost in forgone production?",
+        "why": "One table takes a quarter of the hour. A quarter of 8 signs is 2.",
+        "answer": 2,
+        "hint": "Divide signs per hour by tables per hour."
+      },
+      {
+        "q": "A single team makes 5 posters per hour. How many hours do 20 posters take?",
+        "why": "20 posters divided by 5 posters per hour gives 4 hours.",
+        "answer": 4,
+        "hint": "Divide output by the rate."
+      },
+      {
+        "q": "Two jobs need 2 hours and 3 hours. A single team has 4 hours and must do them separately. Which claim fits?",
+        "why": "Together they need 5 hours. A single team cannot overlap them.",
+        "answer": 1,
+        "options": [
+          "There is an hour left",
+          "The plan exceeds the budget by one hour",
+          "The plan fits exactly"
+        ],
+        "hint": "Add the hours before comparing."
+      },
+      {
+        "q": "The sign rate rises from 6 to 12 per hour. How many signs fit in two full hours at the new rate?",
+        "why": "Two hours at 12 signs per hour makes 24 signs. The earlier rate describes the old process.",
+        "answer": 24,
+        "hint": "Use the new rate twice."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A team makes 3 stands or 15 signs per hour. Give the opportunity cost of one stand in signs.",
+        "why": "Each stand takes a third of an hour. A third of 15 signs is 5.",
+        "answer": 5
+      },
+      {
+        "q": "A team has five hours. It uses two hours on signs and makes 4 stands per hour for the remaining time. How many stands result?",
+        "why": "Three hours remain. Multiply by 4 stands per hour.",
+        "answer": 12
+      },
+      {
+        "q": "A four-hour team makes 2 stands or 5 signs per hour. Which plan uses exactly four hours?",
+        "why": "The first uses 2 + 2 hours. The second uses 3 + 2 and the third uses 1 + 1.",
+        "answer": 0,
+        "options": [
+          "4 stands and 10 signs",
+          "6 stands and 10 signs",
+          "2 stands and 5 signs"
+        ]
+      },
+      {
+        "q": "Which observation directly indicates higher labor productivity for signs of equal quality?",
+        "why": "Productivity compares output to labor input. Extending hours can raise total output without raising the hourly rate.",
+        "answer": 2,
+        "options": [
+          "The team worked longer",
+          "The team used more hours to make the same signs",
+          "The same team made more signs in each hour"
+        ]
+      },
+      {
+        "q": "Only the sign-making rate doubles. What happens to the maximum number of stands if every hour is spent on stands?",
+        "why": "Stand productivity and total hours are unchanged. The sign-making tool helps only when signs are made.",
+        "answer": 1,
+        "options": [
+          "It doubles",
+          "It stays the same",
+          "It must fall to zero"
+        ]
+      }
+    ],
+    "summary": "Opportunity cost follows from the next best use of limited resources. Productivity can reshape the choices on a frontier. A community still chooses how to use its time.",
+    "review": "Invent an improvement that affects only stand-making. Compare its effect on both maximum outputs and on the sign cost of a stand.",
+    "refs": [
+      [
+        "Federal Reserve Bank of St. Louis · Opportunity cost",
+        "https://www.stlouisfed.org/open-vault/2020/january/real-life-examples-opportunity-cost"
+      ],
+      [
+        "Federal Reserve Bank of St. Louis · Production possibilities frontier",
+        "https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/education/lessons/pdf/production-possibilities-frontier-powerpoint-lesson.pdf#page=2"
+      ],
+      [
+        "U.S. Bureau of Labor Statistics · What is productivity?",
+        "https://www.bls.gov/k12/productivity-101/content/what-is-productivity/home.htm"
+      ]
+    ]
+  }
+]

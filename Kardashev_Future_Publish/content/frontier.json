@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "kardashev",
+    "subject": "Society",
+    "course": "Kardashev scale",
+    "unit": "Energy and civilization",
+    "topic": "Interpreting power scales",
+    "title": "What does Type I measure?",
+    "minutes": 15,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Compare power levels using powers of ten.",
+      "Distinguish two historical conventions for Type I.",
+      "Decide which claims the scale can support."
+    ],
+    "requires": "Multiplication, division and a basic idea of energy.",
+    "intro": "One book calls the Earth of 1964 a Type I civilization. Another treats Type I as a distant goal. Can both writers be using numbers correctly? Start with what each writer chose to measure.",
+    "sections": [
+      {
+        "title": "Energy, time and power",
+        "body": "Energy is an amount that can be transferred, for instance from sunlight to a solar panel. One unit of energy is the joule (J). Power measures the rate of energy transfer. One watt (W) means one joule every second. For a whole society we have to agree on a boundary, such as all energy used by that society, and a time interval. Dividing total energy by elapsed time gives average power.\n\nAstronomers use powers of ten to write very large numbers. The small raised digit counts factors of ten. For instance, 10³ = 10 × 10 × 10 = 1,000. To compare powers, cancel matching factors of ten above and below the fraction bar.",
+        "example": "Two imaginary stations use 10⁶ J and 10⁸ J respectively over the same 100 seconds. How do their average powers compare?",
+        "steps": [
+          "Station A uses 1,000,000 J in 100 seconds. Its average power is 10,000 W, or 10⁴ W.",
+          "Station B uses 100,000,000 J in 100 seconds. That is 1,000,000 W, or 10⁶ W.",
+          "Divide 10⁶ by 10⁴. Four factors cancel, leaving 10². B uses 100 times as much average power."
+        ]
+      },
+      {
+        "title": "Why the labels changed",
+        "body": "In 1964, astronomer Nikolai Kardashev asked how powerful radio signals from distant societies might be. His original Type I used the Earth of his time as a reference, roughly 4 × 10¹² W. His proposed Types II and III referred to power comparable to a star and a galaxy, respectively. A galaxy is a vast group of stars, gas and other matter held together by gravity.\n\nLater writers revised the thresholds. Here we use a common rounded convention inspired by Carl Sagan, with Type I at 10¹⁶ W (planetary scale), Type II at 10²⁶ W (stellar scale) and Type III at 10³⁶ W (galactic scale). These are reference points chosen by people. Planetary scale here does not require controlling every process on a planet.",
+        "example": "How far below this lesson’s Type I threshold is a fictional society using 2 × 10¹⁴ W?",
+        "steps": [
+          "Use 10¹⁶ W for the target. Keep both measurements in watts.",
+          "Divide the target by the example. The powers give 10¹⁶ ÷ 10¹⁴ = 100. Then divide by the factor 2.",
+          "The target is 50 times the example. To compare this answer to another writer’s, check which Type I threshold they used."
+        ]
+      },
+      {
+        "title": "Separate evidence from ambition",
+        "body": "Measuring power is established physics. The scale is a theoretical classification. Societies harvesting a whole star’s output remain speculative. A number assigned to a hypothetical society is no evidence that such a society exists. A projection also depends on assumptions about growth, technology and resources.\n\nKardashev Future uses planetary capability as inspiration. Education, health and sustainable access to energy each need their own indicators. A higher power total alone tells us little about who benefits.",
+        "example": "A city introduces more efficient lighting. The same streets receive the same light with half the electrical power. Has the city become less capable?",
+        "steps": [
+          "For the lighting system, measured power falls. The useful lighting service stays the same.",
+          "Power per unit of light has improved. Record both the power input and the service delivered.",
+          "Neither the city’s overall power nor the wellbeing of its people can be inferred from this single project."
+        ]
+      }
+    ],
+    "apply": "Design a two-column scorecard for an imaginary settlement. In one column record average power. In the other record a service such as classrooms with dependable lighting. Sketch two possible years where one measure rises while the other falls. Explain how this could happen.",
+    "mistake": "A jump of ten in the exponent multiplies power by ten billion. Reading the three type labels as equal additions of watts loses this scale difference.",
+    "practice": [
+      {
+        "q": "A device transfers 600 J in 20 seconds. What is its average power in watts?",
+        "answer": 30,
+        "why": "600 J ÷ 20 s = 30 J per second, which is 30 W. Multiplying would count time twice.",
+        "hint": "Start with the number of joules. Divide it evenly among the seconds."
+      },
+      {
+        "q": "By what factor does 10⁹ W exceed 10⁶ W? Divide the larger power by the smaller one.",
+        "answer": 1000,
+        "why": "Cancel six factors of 10. Three remain, so the ratio is 10 × 10 × 10 = 1,000. The difference of 3 describes the exponent.",
+        "hint": "First subtract the exponents, then evaluate the resulting power of ten."
+      },
+      {
+        "q": "Which response helps explain two different Type I values?",
+        "answer": 1,
+        "why": "The original Earth reference and the later rounded scale use different definitions. Averaging or ranking them hides that distinction.",
+        "hint": "Think about what changed between the 1964 and later descriptions.",
+        "options": [
+          "Average the thresholds",
+          "Ask which convention each author used",
+          "Pick the larger value as more accurate"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which quantity places a society on the version of the scale used here?",
+        "answer": 2,
+        "why": "Watts describe a rate. Lifetime energy depends on duration and a planet count gives no energy use.",
+        "options": [
+          "Total lifetime energy in joules",
+          "Number of inhabited planets",
+          "Average power in watts"
+        ]
+      },
+      {
+        "q": "Which is the reference for the original 1964 Type I?",
+        "answer": 0,
+        "why": "Kardashev used Earth of that period for Type I. The stellar and galactic cases corresponded to Types II and III.",
+        "options": [
+          "Earth around the time of publication",
+          "The output of one star",
+          "A galaxy’s combined output"
+        ]
+      },
+      {
+        "q": "A fictional society uses 5 × 10¹⁵ W. By what factor would it have to multiply its power to reach 10¹⁶ W?",
+        "answer": 2,
+        "why": "Divide the target by the starting value. 10¹⁶ ÷ 10¹⁵ = 10, and 10 ÷ 5 = 2. Doubling 5 × 10¹⁵ gives 10 × 10¹⁵."
+      },
+      {
+        "q": "In the rounded convention, 10²⁶ W is associated with which scale?",
+        "answer": 1,
+        "why": "The stellar reference is Type II. Planetary and galactic are the neighboring benchmarks at 10¹⁶ and 10³⁶ W.",
+        "options": [
+          "Planetary",
+          "Stellar",
+          "Galactic"
+        ]
+      },
+      {
+        "q": "Which statement cannot be checked from a year of total power readings and a stated threshold?",
+        "answer": 2,
+        "why": "Distribution requires evidence about residents. The first two claims can be checked with the threshold and appropriately timed power readings.",
+        "options": [
+          "The power exceeds a specified threshold.",
+          "The power doubled in a year of readings.",
+          "Every resident has reliable access to energy."
+        ]
+      }
+    ],
+    "summary": "Power is energy per unit time. Different conventions set different thresholds. The scale organizes hypotheses about power use and leaves social outcomes open.",
+    "review": "Draw the three rounded benchmarks from memory. Add a note to Type I explaining why a reader of the original paper might expect a different number.",
+    "refs": [
+      [
+        "N. Kardashev (1964) · Transmission of Information by Extraterrestrial Civilizations",
+        "https://technosearch.seti.org/wp-content/uploads/2018-09/Kardashev_CTA102.pdf"
+      ],
+      [
+        "The Astronomical Journal · The Extended Kardashev Scale",
+        "https://iopscience.iop.org/article/10.3847/1538-3881/ab792b"
+      ],
+      [
+        "NIST · The watt",
+        "https://www.nist.gov/glossary-term/34606"
+      ]
+    ],
+    "stage": 4,
+    "prereqs": [
+      "operation-order",
+      "ratios"
+    ]
+  },
+  {
+    "id": "signal-delay",
+    "subject": "Space",
+    "course": "Space exploration",
+    "unit": "Mission planning",
+    "topic": "Radio signals",
+    "title": "Why a rover must make some decisions on its own",
+    "minutes": 13,
+    "difficulty": "Beginner",
+    "goals": [
+      "Compute one-way and round-trip travel times for radio signals.",
+      "Decide whether a rover can wait for an instruction from Earth."
+    ],
+    "requires": "Division of large numbers and converting seconds to minutes.",
+    "intro": "Your rover sends a photo of a ridge ahead. It will reach the ridge in 90 seconds. Would the team on Earth even see the photo before the rover arrived?",
+    "sections": [
+      {
+        "title": "Follow the first bit of a message",
+        "body": "Radio waves and visible light are two kinds of electromagnetic waves. Both travel through empty space at about 300,000 kilometers per second (km/s). A signal can carry data by changing a property of the wave in a pattern that the receiver can read.\n\nTravel delay, also called propagation latency, is the time needed for a signal to cross the distance between sender and receiver. A bit is one binary digit, a 0 or 1. Many bits together can describe a picture. Each second of travel covers another 300,000 km. Counting how many of those distances fit along a path gives the travel time. Use distance in kilometers divided by speed in km/s. All the journeys in these examples use rounded distances, a direct path through space and the same rounded speed.",
+        "example": "An imaginary rover is 180 million km away. When could the first bit of a transmitted picture reach Earth?",
+        "steps": [
+          "Write the distance as 180,000,000 km. Divide by 300,000 km for each second.",
+          "180,000,000 ÷ 300,000 = 600 seconds. Divide by 60 to get 10 minutes.",
+          "The rover will reach the ridge in only 90 seconds. Even the first part of the picture arrives too late."
+        ]
+      },
+      {
+        "title": "Give the reply time to arrive",
+        "body": "A round trip includes the outgoing signal and the return signal. For a nearly constant separation, double the one-way time, then add time spent processing the message. A higher data rate means more bits can be sent each second. It can shorten the time spent sending a whole file, but the first bit still has the same journey.\n\nEarth and Mars move around the Sun, changing the distance between them. A useful plan allows for changing delays and lost opportunities to communicate. Autonomous navigation, where the rover chooses parts of a route itself, is an established capability. NASA’s Perseverance can use onboard images to identify obstacles and plan a way around them.",
+        "example": "A signal needs 7 minutes each way. A team spends 3 minutes deciding what to send back. When does the rover receive the reply?",
+        "steps": [
+          "Start the clock when the rover reports a problem. At minute 7 the report reaches Earth.",
+          "The team finishes at minute 10. The return signal takes another 7 minutes, arriving at minute 17.",
+          "This simplified estimate ignores file transfer time and waiting for a connection. A decision due in 12 minutes would require a local response, such as pausing the rover."
+        ]
+      }
+    ],
+    "apply": "Draw time on two parallel lines labeled Earth and rover. Mark an 8-minute one-way delay and connect the report and reply with diagonal lines. Give Earth 4 minutes to think. Mark the earliest reply at minute 20. Circle one decision the spacecraft must handle locally if the deadline is minute 15.",
+    "mistake": "Doubling the total of signal time and thinking time counts one decision twice. Double only the travel time when the team thinks once.",
+    "practice": [
+      {
+        "q": "A probe is 90,000,000 km away. At 300,000 km/s, how many seconds does its signal take to reach Earth?",
+        "answer": 300,
+        "why": "90,000,000 ÷ 300,000 gives 300 seconds. Dividing again by 60 gives 5 minutes, a different unit.",
+        "hint": "Cancel four zeros from both numbers before dividing. Keep the answer in seconds."
+      },
+      {
+        "q": "One-way delay is 9 minutes. The team decides in 5 minutes. How many minutes pass before the rover hears back?",
+        "answer": 23,
+        "why": "9 + 5 + 9 = 23 minutes. The team’s 5 minutes happen once.",
+        "hint": "Draw the outward leg, the waiting period and the return leg."
+      },
+      {
+        "q": "A rover must pick a path within a minute. Earth is 6 light-minutes away, meaning a signal takes 6 minutes each way. Which plan meets the deadline?",
+        "answer": 1,
+        "why": "Onboard decisions avoid the 12 minutes of travel. Smaller files and quicker processing still leave the propagation delay.",
+        "hint": "Which option removes the need for a round trip?",
+        "options": [
+          "Ask for a smaller reply file",
+          "Let onboard navigation choose among approved routes",
+          "Wait for a faster Earth computer"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "At 300,000 km/s, how many minutes does a radio signal take to cross 144,000,000 km one way?",
+        "answer": 8,
+        "why": "144,000,000 ÷ 300,000 = 480 seconds. Dividing 480 by 60 gives 8 minutes."
+      },
+      {
+        "q": "A probe doubles its distance from Earth. What happens to the one-way delay in the model?",
+        "answer": 0,
+        "why": "Each second covers the same distance, so twice as many seconds are needed to cover twice as much space.",
+        "options": [
+          "It doubles.",
+          "It halves.",
+          "It stays the same."
+        ]
+      },
+      {
+        "q": "The one-way travel time is 11 minutes. After receiving the signal the team needs 2 minutes to decide. What is the minimum total time in minutes from the report to receipt of the reply?",
+        "answer": 24,
+        "why": "11 minutes out, 2 minutes for the decision and 11 back make 24. A 13-minute estimate leaves out the return journey."
+      },
+      {
+        "q": "A new transmitter sends more bits per second at the same distance. Which time stays unchanged?",
+        "answer": 1,
+        "why": "The first bit still travels at light speed. Sending the remaining bits faster can shorten the whole transfer.",
+        "options": [
+          "Time to send all bits of a large image",
+          "Time for the first bit to travel through space",
+          "Time from first bit sent to last bit received for a large file"
+        ]
+      },
+      {
+        "q": "A rover can pause itself or wait for instructions. Which task is best suited to Earth when the round trip takes 15 minutes?",
+        "answer": 2,
+        "why": "Tomorrow’s decision allows enough time for the message and reply. The other two decisions are due within seconds.",
+        "options": [
+          "React to an obstacle in 10 seconds",
+          "Stop before a wheel slips in 5 seconds",
+          "Select tomorrow’s research target"
+        ]
+      }
+    ],
+    "summary": "Divide distance by signal speed to estimate a one-way delay. Count both travel legs and any time on the ground before assigning a decision to Earth.",
+    "review": "Imagine a 12-minute one-way delay. Without looking, draw a timeline for a 6-minute human decision and explain where each part of the 30 minutes goes.",
+    "refs": [
+      [
+        "NASA · Basics of Space Flight, Electromagnetics",
+        "https://science.nasa.gov/learn/basics-of-space-flight/chapter6-1/"
+      ],
+      [
+        "NASA · Space communications",
+        "https://www.nasa.gov/centers-and-facilities/goddard/space-communications-7-things-you-need-to-know/"
+      ],
+      [
+        "NASA · How Perseverance drives on Mars",
+        "https://science.nasa.gov/resource/how-perseverance-drives-on-mars/"
+      ]
+    ],
+    "stage": 4,
+    "prereqs": [
+      "ratios",
+      "variables"
+    ]
+  },
+  {
+    "id": "solar-storage",
+    "subject": "Energy",
+    "course": "Renewable energy",
+    "unit": "Balancing supply and demand",
+    "topic": "Solar power and storage",
+    "title": "Can daytime sunlight run a classroom after dark?",
+    "minutes": 15,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Calculate electrical energy from average power and time.",
+      "Predict how much energy can be used after storage losses.",
+      "Identify a power limit that a daily energy total can hide."
+    ],
+    "requires": "Multiplication, division, decimals and percentages.",
+    "intro": "A classroom has solar panels, a battery and an evening study group. The panels produce plenty of electricity at noon. What else would you need to know before promising students four hours of light?",
+    "sections": [
+      {
+        "title": "Translate a rate into a total",
+        "body": "Photovoltaic cells in a solar panel convert sunlight into electrical energy. Power is the rate of energy transfer. The kilowatt (kW) is a unit of power equal to 1,000 watts. A kilowatt-hour (kWh) is the energy delivered by 1 kW for one hour.\n\nTo find energy in kWh, multiply average power in kW by hours. Think of adding a strip to a bar for each hour of operation. If the rate changes, calculate each interval separately and add the energies. The rating printed on a panel gives power under specified conditions. Actual production depends on sunlight and operating conditions.",
+        "example": "Panels average 2 kW for three hours and 0.5 kW for another two. What energy do they supply?",
+        "steps": [
+          "The first three hours contribute 2 × 3 = 6 kWh.",
+          "The next two add 0.5 × 2 = 1 kWh.",
+          "The total is 7 kWh over five hours. Assuming 2 kW all afternoon would predict 10 kWh and overstate production."
+        ]
+      },
+      {
+        "title": "Account for losses and timing",
+        "body": "Battery storage is an established technology for shifting energy to a later hour. A battery and its electronics return only part of the electricity put in. The fraction recovered over a full charge and discharge cycle is called round-trip efficiency. With 80% efficiency, every 1 kWh sent into storage yields 0.8 kWh of usable electricity.\n\nSubtract any energy used immediately from production first. Apply the efficiency only to the surplus sent through storage. Our model assumes a battery with room for the whole surplus, no further generation after sunset and no other loads. A load is anything drawing electrical power. All numbers here describe a fictional classroom.",
+        "example": "Of 7 kWh produced during the day, 4 kWh go directly to classes. Can the remaining energy, stored at 80% efficiency, power 0.5 kW of lights for four hours?",
+        "steps": [
+          "7 − 4 = 3 kWh enter storage. The battery returns 0.8 × 3 = 2.4 kWh.",
+          "The lights require 0.5 × 4 = 2 kWh. The margin is 2.4 − 2 = 0.4 kWh.",
+          "There is enough energy in this model. The battery must also supply power at a rate of at least 0.5 kW while the lights are on."
+        ]
+      },
+      {
+        "title": "Check the maximum rate",
+        "body": "A battery system has both a usable energy capacity in kWh and a maximum output power in kW. Think of a tank of water and the width of its outlet. A full tank could supply plenty of water over a day even if the outlet is too narrow to fill a bucket in one minute.",
+        "example": "A charged battery can deliver 3 kWh, with output limited to 1 kW. Can it run two 0.8 kW devices simultaneously for one hour?",
+        "steps": [
+          "The devices need (0.8 + 0.8) × 1 = 1.6 kWh. The stored energy would cover that amount.",
+          "Together they demand 1.6 kW. The 1 kW output limit prevents simultaneous use.",
+          "If the schedule is flexible, running one for an hour and then the other keeps demand at 0.8 kW and still uses 1.6 kWh."
+        ]
+      }
+    ],
+    "apply": "On paper, give an imaginary library 10 kWh of daytime production, 6 kWh of direct daytime use, 75% round-trip efficiency and a 1 kW output limit. Design an evening schedule for two 0.75 kW devices, each needed for two hours. Draw one row per hour. Check your schedule against the 3 kWh available.",
+    "mistake": "The energy already listed as usable at the output has accounted for losses. Applying the round-trip efficiency a second time underestimates what can be used.",
+    "practice": [
+      {
+        "q": "Panels average 1.5 kW for 4 hours. How many kWh do they produce?",
+        "answer": 6,
+        "why": "Each hour contributes 1.5 kWh. Four equal intervals yield 1.5 × 4 = 6 kWh.",
+        "hint": "Multiply the energy for one hour by the number of hours."
+      },
+      {
+        "q": "A school produces 12 kWh and uses 7 kWh directly. All surplus enters storage at 80% round-trip efficiency. How many kWh return?",
+        "answer": 4,
+        "why": "12 − 7 = 5 kWh enter storage. 5 × 0.8 = 4 kWh return. The first 7 kWh bypass storage.",
+        "hint": "Find the surplus before multiplying by the efficiency."
+      },
+      {
+        "q": "The battery can deliver 5 kWh with a 1.5 kW output limit. Can a steady 2 kW load run for one hour?",
+        "answer": 1,
+        "why": "The load would use only 2 kWh, but it needs 2 kW at every moment. That exceeds 1.5 kW.",
+        "hint": "Check the units on both limits.",
+        "options": [
+          "Yes, there are 5 kWh",
+          "No, the demand exceeds the power limit",
+          "No, it needs more than 5 kWh"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which unit measures a total amount of electrical energy?",
+        "answer": 2,
+        "why": "Multiplying power by time gives energy. Watts and kilowatts are rates.",
+        "options": [
+          "W",
+          "kW",
+          "kWh"
+        ]
+      },
+      {
+        "q": "A solar system averages 3 kW for two hours and 1 kW for another three hours. How many kWh does it produce in total?",
+        "answer": 9,
+        "why": "The two intervals contribute 3 × 2 = 6 and 1 × 3 = 3 kWh. Add to get 9 kWh."
+      },
+      {
+        "q": "A battery takes in 8 kWh at 75% round-trip efficiency. How many kWh are recoverable?",
+        "answer": 6,
+        "why": "75% is three quarters. Three quarters of 8 kWh is 6 kWh. The remaining 2 kWh represent losses."
+      },
+      {
+        "q": "Two devices each draw 0.7 kW for an hour. A battery can deliver 2 kWh at up to 1 kW. Which schedule works?",
+        "answer": 0,
+        "why": "Together they need 1.4 kW, above the limit. In separate hours the peak demand is 0.7 kW and the total energy is 1.4 kWh.",
+        "options": [
+          "Use the devices in separate hours.",
+          "Run both together for an hour.",
+          "Neither schedule can work."
+        ]
+      },
+      {
+        "q": "Daytime generation is 15 kWh, direct use is 5 kWh and all remaining energy enters storage at 90% round-trip efficiency. For how many hours can a steady 3 kW load run afterward if power output allows it?",
+        "answer": 3,
+        "why": "The surplus is 10 kWh. Storage returns 9 kWh. At 3 kW the load uses 3 kWh each hour, so 9 ÷ 3 = 3 hours."
+      }
+    ],
+    "summary": "Energy equals average power times duration. Separate immediate use from stored energy, account for losses and check the peak demand.",
+    "review": "Draw the classroom energy path from sunlight to study lights. Label each arrow in kWh and mark the one place where a limit in kW matters.",
+    "refs": [
+      [
+        "U.S. Energy Information Administration · Measuring electricity",
+        "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php"
+      ],
+      [
+        "U.S. Department of Energy · Energy storage basics",
+        "https://www.energy.gov/cmei/systems/energy-storage-basics"
+      ],
+      [
+        "U.S. Department of Energy · How solar energy works",
+        "https://www.energy.gov/cmei/systems/how-does-solar-energy-work"
+      ],
+      [
+        "DOE and EPRI · Electricity Storage Handbook",
+        "https://www.energy.gov/sites/prod/files/2013/08/f2/ElecStorageHndbk2013.pdf"
+      ]
+    ],
+    "stage": 4,
+    "prereqs": [
+      "percentages",
+      "variables"
+    ]
+  },
+  {
+    "id": "ai-classifier",
+    "subject": "Computing",
+    "course": "Artificial intelligence",
+    "unit": "Testing predictions",
+    "topic": "Classification errors",
+    "title": "How a 95% accurate model can miss every meteor",
+    "minutes": 16,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Classify a prediction as a hit, a miss, a false alarm or a correct rejection.",
+      "Compute accuracy and recall from counts.",
+      "Design a fair test using previously unseen examples."
+    ],
+    "requires": "Fractions and percentages. To turn a fraction into a percent, divide the top by the bottom and multiply by 100.",
+    "intro": "An astronomy club wants an artificial intelligence tool to flag meteor streaks in sky photographs. An assistant reports that a new system gets 95 out of 100 photos right. Before letting it choose what the club sees, ask what it does on the five photos with meteors.",
+    "sections": [
+      {
+        "title": "What the classifier decides",
+        "body": "Artificial intelligence (AI) includes computer systems that make predictions or decisions. A classifier assigns an input to a category. In this example it tags a photograph as “meteor” or “no meteor.” In machine learning, a model learns patterns from training examples. Each labeled example pairs an image with the category assigned by a reviewer.\n\nTo test the model, set aside a separate group of labeled images. Do this before training. Keep near-duplicates of the same photo together so the final test cannot reward memorizing an almost identical picture. During development, a separate validation set helps the team choose a model. Save the final test for the chosen system. Use images reflecting the conditions in which it will work.",
+        "example": "The club has 200 photos from 40 nights, with five nearly identical photos per night. How could it split them?",
+        "steps": [
+          "Reserve 8 entire nights for a final test. That leaves 32 nights for development.",
+          "Use 6 of the remaining nights for validation and 26 for training. The counts add up to 40.",
+          "Check that the sets include varied skies and enough meteor examples. A split by night helps keep near-duplicates apart."
+        ]
+      },
+      {
+        "title": "Count four kinds of outcome",
+        "body": "Call a predicted meteor a positive and a predicted empty sky a negative. Compare the prediction to a trusted label. A true positive is a hit. A false positive is a false alarm. A false negative is a miss. A true negative is a correct rejection. “Positive” always describes the prediction in these four names.\n\nAccuracy asks how often the answer was right across all images. Add hits and correct rejections, then divide by all images. Recall asks how many actual meteors the model found. Divide hits by all true meteor images, including misses. When there are no meteor images, that test cannot tell us meteor recall.",
+        "example": "A test includes 5 meteor photos and 95 empty skies. System A says “no meteor” every time. How good is it?",
+        "steps": [
+          "All 95 empty skies are correct rejections. The 5 meteor photos are misses. There are no hits and no false alarms.",
+          "Accuracy = 95 ÷ 100 = 95%. The 95 empty-sky images dominate this score.",
+          "Recall = 0 ÷ 5 = 0%. A person relying on these alerts would never see the meteors."
+        ]
+      },
+      {
+        "title": "Choose a metric for the task",
+        "body": "A metric is a number chosen to describe performance. The right choice depends on the consequences of an error. If the club wants to catch rare meteors, recall matters. If volunteers must inspect every alert, count false alarms and total alerts as well. Classification is an established technique. All model results in this lesson are fictional.",
+        "example": "System B finds 4 of 5 meteors and raises 9 false alarms among 95 empty skies. Does the club gain anything?",
+        "steps": [
+          "There are 4 hits, 1 miss, 9 false alarms and 95 − 9 = 86 correct rejections.",
+          "Accuracy is (4 + 86) ÷ 100 = 90%. Recall is 4 ÷ 5 = 80%.",
+          "The club now sees four meteors by reviewing 4 + 9 = 13 alerts. It must judge whether that improvement is worth the extra review time."
+        ]
+      }
+    ],
+    "apply": "On paper make a grid with “meteor” and “empty” for the rows of true labels and the same headings for the columns of predictions. Place 8 hits, 2 misses, 6 false alarms and 24 correct rejections. Calculate accuracy and recall. Both should equal 80%. Move two correct rejections to false alarms and explain why only accuracy changes.",
+    "mistake": "A model can reach perfect recall by flagging everything when at least one meteor is present. Check how many false alarms people would have to review before adopting it.",
+    "practice": [
+      {
+        "q": "The photo shows an actual meteor. The model predicts an empty sky. What happened?",
+        "answer": 1,
+        "why": "The prediction is negative and wrong. This is a false negative, or miss. A false positive would have triggered an alert.",
+        "hint": "Name the prediction first, then ask whether it matched the photo.",
+        "options": [
+          "False positive",
+          "False negative",
+          "True negative"
+        ]
+      },
+      {
+        "q": "There are 6 hits and 4 misses. What is recall as a percentage? Enter the number without a percent sign.",
+        "answer": 60,
+        "why": "The 10 true meteor images include both hits and misses. 6 ÷ 10 × 100 = 60. Dividing by misses alone would use the wrong group.",
+        "hint": "For the denominator, count every actual meteor image."
+      },
+      {
+        "q": "Which arrangement best checks whether a model can handle unfamiliar images?",
+        "answer": 2,
+        "why": "Other nights provide new examples. Copies or repeats reward recognition of familiar photos.",
+        "hint": "Consider which photographs the model has already seen.",
+        "options": [
+          "Test only on training photos",
+          "Save a copy of every training image for the test",
+          "Hold back fresh images from other nights for a final test"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A model flags an empty sky as a meteor. Which label fits?",
+        "answer": 0,
+        "why": "The alert is a positive prediction. It is wrong, so it is a false positive. A false negative is a missed meteor.",
+        "options": [
+          "False positive",
+          "True positive",
+          "False negative"
+        ]
+      },
+      {
+        "q": "Of 50 images, there are 7 hits, 3 misses, 2 false alarms and 38 correct rejections. What is accuracy as a percent? Enter the number alone.",
+        "answer": 90,
+        "why": "7 + 38 = 45 predictions are correct. 45 ÷ 50 × 100 = 90. Looking at meteor images alone would measure recall."
+      },
+      {
+        "q": "A system detects 9 of 12 actual meteor photos. What is recall as a percent? Enter the number alone.",
+        "answer": 75,
+        "why": "9 ÷ 12 × 100 = 75. The remaining 3 images are misses, so 25% is the missed share."
+      },
+      {
+        "q": "A test contains only empty skies. The model labels them all correctly. What do you know?",
+        "answer": 2,
+        "why": "There are no actual meteor images to divide by. A perfect accuracy score on this test cannot answer how meteors are handled.",
+        "options": [
+          "Meteor recall is 100%.",
+          "Meteor recall is zero.",
+          "This test cannot measure meteor recall."
+        ]
+      },
+      {
+        "q": "Which action protects the final test as a check on unfamiliar data?",
+        "answer": 1,
+        "why": "Validation supports model selection. Reusing the final set to train or make choices lets its answers influence development.",
+        "options": [
+          "Use the final test to choose every setting.",
+          "Choose settings with validation data and evaluate once on the held-back test.",
+          "Train on the combined test and training images first."
+        ]
+      }
+    ],
+    "summary": "Evaluate predictions against separate labeled examples. Accuracy counts all correct predictions, while recall focuses on the actual examples of interest. Count the workload created by false alarms too.",
+    "review": "Tomorrow, recreate the four outcome labels for a system that flags blurry photos. Give an example where a high accuracy score hides poor recall.",
+    "refs": [
+      [
+        "Google Machine Learning Crash Course · Accuracy, recall and precision",
+        "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall"
+      ],
+      [
+        "Google Machine Learning Crash Course · Dividing a dataset",
+        "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets"
+      ]
+    ],
+    "stage": 4,
+    "prereqs": [
+      "percentages",
+      "reading-data"
+    ]
+  },
+  {
+    "id": "feedback-robot",
+    "subject": "Computing",
+    "course": "Robotics",
+    "unit": "Motion control",
+    "topic": "Proportional feedback",
+    "title": "Steer a paper robot with feedback",
+    "minutes": 14,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Find a signed position error.",
+      "Predict several steps of a proportional controller.",
+      "Explain overshoot and a limit of a simplified model."
+    ],
+    "requires": "Subtraction with negative numbers and multiplication by decimals.",
+    "intro": "Place a coin on a number line. Its goal is the mark at 12. You can move it by the same number each turn, or measure its position and choose each move from the remaining distance. What happens if someone nudges it off course?",
+    "sections": [
+      {
+        "title": "Close the loop",
+        "body": "A controller is a rule that chooses an action. Open-loop control follows instructions without checking the result. A closed-loop controller uses feedback, a measurement of what actually happened. A robot might measure position with a sensor. For our paper robot, read the position from the number line.\n\nChoose rightward as positive. Error equals target position minus measured position. The sign tells which way to go. The size of the error tells how far. At the target the error is zero, so a rule based only on current error should request no movement.",
+        "example": "The target is 12 and your coin has slipped to 15. How far and in which direction is the target?",
+        "steps": [
+          "Compute 12 − 15 = −3. The position is three marks too far right.",
+          "The minus sign means left. A move of −3 would take the coin to 15 + (−3) = 12.",
+          "Reading the position again reveals any new slip. A fixed sequence of moves would miss that information."
+        ]
+      },
+      {
+        "title": "Choose a gain for each move",
+        "body": "A proportional controller multiplies the current error by a number called the gain. In this turn-based model, move = gain × error and next position = old position + move. This makes a small error produce a small correction. Recompute the error each turn.\n\nAn ideal coin with a gain of 1 reaches the target in one move. A gain between 0 and 1 leaves some distance for the next turn. Gains above 1 can cross the target, an effect called overshoot. Feedback control is established engineering. This particular number-line model assumes exact measurements, instant motion and no momentum. Real machines can keep moving or respond late.",
+        "example": "Start at 4 with a target of 12. Compare gains of 0.5 and 1.5 for two turns.",
+        "steps": [
+          "The first error is 12 − 4 = 8. With gain 0.5 the move is 4, so the position becomes 8. The new error is 4 and the next move is 2. The coin reaches 10.",
+          "With gain 1.5 the first move is 12. From 4 that puts the coin at 16. The new error is −4.",
+          "The next move is 1.5 × (−4) = −6, ending at 10. Both runs ended at 10, but one crossed the target. A record of intermediate positions reveals the difference."
+        ]
+      }
+    ],
+    "apply": "Use a ruler or drawn line. Start at 4 and target 8. Record four moves with gain 2. You should alternate between 4 and 12. Repeat with gain 0.5 and compare how the distance changes. Explain why one run never gets closer despite measuring every turn.",
+    "mistake": "An error here is a difference. Adding the full target to the current position treats the target as a move. At position 6 with a target of 10, the error is only 4.",
+    "practice": [
+      {
+        "q": "The target is 5 and the measured position is 9. What is the signed error?",
+        "answer": -4,
+        "why": "5 − 9 = −4. Positive 4 would point away from the target.",
+        "hint": "Start at the measured mark and look toward the target. Which way is positive?"
+      },
+      {
+        "q": "The error is −8 and the gain is 0.25. What signed move does the controller request?",
+        "answer": -2,
+        "why": "One quarter of −8 is −2. The negative sign keeps the move leftward.",
+        "hint": "Multiply the error by the gain. A quarter of the distance is enough."
+      },
+      {
+        "q": "Start at 0 with target 16 and gain 0.5. Where is the coin after two moves?",
+        "answer": 12,
+        "why": "First move 8, reaching 8. The new error is 8, so the second move is 4, reaching 12. Repeating the first move ignores feedback.",
+        "hint": "Compute the error again after the first move."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which procedure uses feedback?",
+        "answer": 1,
+        "why": "Only the second procedure uses a measurement of the result to choose the next action.",
+        "options": [
+          "Move right by 3 every turn.",
+          "Measure the position after each turn and adjust the next move.",
+          "Run a stored sequence of left and right moves."
+        ]
+      },
+      {
+        "q": "The measured position is −2 and the target is 6. What is the signed error?",
+        "answer": 8,
+        "why": "6 − (−2) = 8. Moving right eight marks takes the coin from −2 to 6."
+      },
+      {
+        "q": "The coin is at 3. Target 11, gain 0.75. What is the next position?",
+        "answer": 9,
+        "why": "Error = 11 − 3 = 8. The move is 0.75 × 8 = 6. Adding it to position 3 gives 9."
+      },
+      {
+        "q": "A coin starts at 2 with target 6. Which gain makes it cross the target on the first turn?",
+        "answer": 2,
+        "why": "The error is 4. Gain 1.5 requests 6 marks, reaching 8. The other gains reach 4 and 6 respectively.",
+        "options": [
+          "0.5",
+          "1",
+          "1.5"
+        ]
+      },
+      {
+        "q": "Why might gain 1 fail to land a real robot exactly at the target in one move?",
+        "answer": 0,
+        "why": "The coin moves instantly and exactly. A machine can coast or act on an older measurement. A gain of 1 simply multiplies the measured error by 1.",
+        "options": [
+          "A real robot can have delayed measurements and momentum.",
+          "The ideal coin always moves twice the error at gain 1.",
+          "Feedback forbids measuring position twice."
+        ]
+      }
+    ],
+    "summary": "Feedback uses the outcome of the previous move. The gain scales the signed error. Following the path over several turns exposes overshoot and oscillation, a back-and-forth motion.",
+    "review": "Use a fresh starting point and predict a run at gain 1.5 before moving the coin. Underline the turns where the sign of the error changes.",
+    "refs": [
+      [
+        "Pomona College · Mobile Robotics, closed-loop control",
+        "https://www.cs.pomona.edu/classes/cs181r/book/08-ClosedLoopGoToGoal.html"
+      ]
+    ],
+    "stage": 4,
+    "prereqs": [
+      "negative-numbers",
+      "variables"
+    ]
+  },
+  {
+    "id": "water-budget",
+    "subject": "Sustainability",
+    "course": "Resource management",
+    "unit": "Planning for variation",
+    "topic": "Water budgets",
+    "title": "Will the garden tank run dry?",
+    "minutes": 14,
+    "difficulty": "Beginner",
+    "goals": [
+      "Track stored water across several days.",
+      "Account for overflow and unmet demand.",
+      "Explain how a total can hide shortages that occur earlier."
+    ],
+    "requires": "Addition, subtraction and simple multiplication.",
+    "intro": "A garden receives 60 liters of rainwater in three days. Its plants need 20 liters each day. Does that guarantee enough water each morning? Decide what time each event occurs and where the extra water can go.",
+    "sections": [
+      {
+        "title": "Draw a boundary around the tank",
+        "body": "A resource budget keeps track of what enters, what leaves and what remains. The stock is the amount inside the chosen boundary at a moment in time. Here the boundary is the tank wall and the stock is measured in liters (L). Inflow adds to the stock. Outflow reduces it. A flow rate tells how much crosses the boundary per unit of time, for instance 3 L per hour. Multiply a constant rate by the duration to get the amount.\n\nClosing stock = opening stock + inflow − outflow. This follows from accounting for every liter. When extending the budget to another day, yesterday’s closing stock becomes today’s opening stock. For our fictional garden, all rain arrives before watering and losses other than those named are ignored.",
+        "example": "A tank holds 35 L. Rain enters at 4 L per hour for three hours, then 15 L are drawn and 2 L leak away. There is room for all the rain. How much remains?",
+        "steps": [
+          "The inflow is 4 × 3 = 12 L. The tank reaches 35 + 12 = 47 L.",
+          "Total outflow is 15 + 2 = 17 L. Leaks cross the boundary just like deliberate withdrawals.",
+          "The final stock is 47 − 17 = 30 L. Check by adding the outflows back to recover 47 L."
+        ]
+      },
+      {
+        "title": "Put events in order",
+        "body": "Capacity is the largest amount the tank can hold. If the stock after rain would exceed capacity, the excess spills. Count that spill as an outflow. Demand means the amount requested. If the stock is too small, the actual withdrawal equals what is available. The unfilled part is called unmet demand. A real tank cannot store negative water.\n\nWater budgeting is an established method. Estimates of future rain are uncertain. A scenario is one possible sequence of events that lets us test how our plan would cope. It does not predict the weather.",
+        "example": "An empty 30 L tank receives 0, 60 and 0 L on three successive mornings. Demand after rain is 20 L each day. What happens?",
+        "steps": [
+          "Day 1 has no water, so all 20 L of demand go unmet. The tank closes empty.",
+          "On day 2, 30 L spill and 30 L stay in the tank. After watering, 10 L remain.",
+          "Day 3 can deliver only 10 L. Unmet demand is 10 L that day and 30 L across the three days. A total of 60 L of rain hid a real shortage."
+        ]
+      }
+    ],
+    "apply": "Repeat the three-day example with a 60 L tank. List starting water, rain, spill, withdrawal, unmet demand and ending water. The bigger tank prevents the spill but cannot deliver rain from day 2 a day early. Compare that change with starting day 1 with a 20 L reserve in the larger tank.",
+    "mistake": "A reserve carried over from yesterday is already in today’s opening stock. Recording it again as fresh inflow counts the same water twice.",
+    "practice": [
+      {
+        "q": "A tank starts at 18 L, receives 7 L and supplies 9 L with no other losses or spill. How many liters remain?",
+        "answer": 16,
+        "why": "18 + 7 = 25 L available. 25 − 9 = 16 L remain. The 7 L entered the tank, so they increase the stock.",
+        "hint": "Find the water available before the withdrawal."
+      },
+      {
+        "q": "A 40 L tank contains 32 L before 15 L arrive. How many liters spill before any water is taken?",
+        "answer": 7,
+        "why": "The tank has 40 − 32 = 8 L of space. The remaining 15 − 8 = 7 L spill. It ends full.",
+        "hint": "Compare the inflow with the unused space."
+      },
+      {
+        "q": "Only 13 L are available when 21 L are requested. How many liters of demand go unmet?",
+        "answer": 8,
+        "why": "21 − 13 = 8 L of unmet demand. The tank ends at zero after supplying 13 L.",
+        "hint": "Subtract actual delivery from the request."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which quantity is a stock?",
+        "answer": 1,
+        "why": "The amount inside the tank at a moment is the stock. The two other choices are rates of flow.",
+        "options": [
+          "Water entering at 2 L per minute",
+          "Water in the tank at sunrise",
+          "Water leaking at 1 L per hour"
+        ]
+      },
+      {
+        "q": "A large tank starts with 8 L. Water enters at 6 L per hour for 3 hours. There is no spill. After 11 L are used, how many liters remain?",
+        "answer": 15,
+        "why": "The inflow adds 18 L. Opening stock plus inflow is 26 L, and 26 − 11 = 15 L."
+      },
+      {
+        "q": "A 25 L tank holds 20 L when 17 L of rain arrive. Then 8 L are drawn. How many liters remain?",
+        "answer": 17,
+        "why": "Before watering, 20 + 17 = 37 L would exceed capacity. 12 L spill, leaving 25 L. Then 25 − 8 = 17 L."
+      },
+      {
+        "q": "A tank closes day 1 at 9 L. No water moves overnight. Which number opens day 2?",
+        "answer": 2,
+        "why": "Water remains in storage over the boundary between days. Resetting it loses water and doubling it creates water.",
+        "options": [
+          "0 L",
+          "18 L",
+          "9 L"
+        ]
+      },
+      {
+        "q": "An empty tank receives all the week’s rain on Friday. Demand begins on Monday. What change could meet Monday’s demand?",
+        "answer": 0,
+        "why": "Only a reserve is available by Monday. Future rain and empty space cannot supply an earlier need.",
+        "options": [
+          "Keep enough water from the previous week.",
+          "Increase tank capacity without adding water.",
+          "Increase Friday’s rainfall."
+        ]
+      }
+    ],
+    "summary": "Track each event in order. Stored water changes by inflow minus actual outflow. Record spills and unmet demand separately to see whether your plan works.",
+    "review": "Sketch two three-day rain sequences with the same total and different shortages. Explain which shortage can be fixed with capacity and which requires an earlier supply.",
+    "refs": [
+      [
+        "U.S. Geological Survey · Water budgets and resource management",
+        "https://pubs.usgs.gov/publication/cir1308"
+      ]
+    ],
+    "stage": 4,
+    "prereqs": [
+      "add-subtract",
+      "reading-data"
+    ]
+  },
+  {
+    "id": "stretch",
+    "subject": "Materials",
+    "course": "Materials science",
+    "unit": "Mechanical properties",
+    "topic": "Stress and strain",
+    "title": "How to compare materials that stretch",
+    "minutes": 18,
+    "difficulty": "Advanced",
+    "goals": [
+      "Compare pulling tests using force per area and fractional elongation.",
+      "Calculate a material’s Young’s modulus from a linear elastic test.",
+      "Explain why stiffness alone cannot establish breaking strength."
+    ],
+    "requires": "Ratios, decimals, multiplication, division and the idea that force is a push or pull measured in newtons (N).",
+    "intro": "Two strips stretch by exactly one millimeter when pulled. One strip started out twice as long as the other. Would that be enough evidence to conclude they are made from the same material?",
+    "sections": [
+      {
+        "title": "Make fair comparisons across shapes",
+        "body": "Imagine a straight strip pulled evenly along its length. Its cross-sectional area is the area of a slice cut across the strip, perpendicular to the pull. A rectangular strip 5 mm wide and 2 mm thick has an area of 10 square millimeters (mm²). A wider strip spreads the pull over more material. Tensile stress describes that sharing. Divide the pulling force by the original cross-sectional area. One newton per square millimeter equals one megapascal (MPa).\n\nTensile strain measures the increase in length as a fraction of the original length. Divide the increase by the starting length, using the same units for both. The units cancel, so strain has no unit. A longer sample can gain more millimeters than a short sample at the same strain.",
+        "example": "A 200 mm strip with cross-sectional area 4 mm² reaches 201 mm under a pull of 40 N. What are its stress and strain?",
+        "steps": [
+          "Divide 40 N by 4 mm². Stress is 10 N/mm², or 10 MPa.",
+          "Subtract the starting length from the final length. The extension is 201 − 200 = 1 mm.",
+          "Strain = 1 ÷ 200 = 0.005. A 100 mm strip extending by the same millimeter would have strain 0.01, twice as much."
+        ]
+      },
+      {
+        "title": "Read stiffness from a straight line",
+        "body": "Elastic deformation disappears when the force is removed. In a linear elastic region, doubling stress doubles strain and unloading restores the original shape. On a graph with strain across and stress upward, the data in this region lie along a straight line through zero. Its steepness, stress divided by strain, is called Young’s modulus. Its units match stress because strain has no units.\n\nA large modulus means a larger stress is needed for a given strain. Equivalently, at equal stress a higher modulus gives a smaller strain. This established model works only where proportional elastic behavior has been checked. Permanent deformation means the material fails to return to its previous shape. Breaking strength concerns the stress at fracture. A small elastic pull does not measure either threshold.",
+        "example": "In a known linear elastic region, strips A and B both experience 10 MPa. A has strain 0.005 and B has strain 0.002. Which material resists stretching more?",
+        "steps": [
+          "For A, Young’s modulus = 10 ÷ 0.005 = 2,000 MPa.",
+          "For B, Young’s modulus = 10 ÷ 0.002 = 5,000 MPa. B has a larger modulus and strains less under the same stress.",
+          "No fracture data were provided. We cannot use this comparison alone to decide which strip would break first."
+        ]
+      }
+    ],
+    "apply": "Use only the fictional data here. Plot the points (0, 0), (0.002, 4), (0.004, 8) and (0.006, 12) with strain across and stress in MPa upward. Calculate stress divided by strain for each nonzero point. Add (0.008, 13). Compare it with the 16 MPa predicted by extending the line. Explain why an unloading test would be needed to check recovery.",
+    "mistake": "Using the final length as the numerator would give a number close to 1 even for almost no stretch. First subtract the original length. A strip with no extension has zero tensile strain.",
+    "practice": [
+      {
+        "q": "A 60 N pull acts across 12 mm². What is the tensile stress in MPa?",
+        "answer": 5,
+        "why": "60 N ÷ 12 mm² = 5 N/mm² = 5 MPa. Force times area would increase the result for a wider sample.",
+        "hint": "Divide the force among the square millimeters."
+      },
+      {
+        "q": "A strip grows from 150 mm to 153 mm. Enter the strain as a decimal.",
+        "answer": 0.02,
+        "why": "The increase is 3 mm. The ratio 3 ÷ 150 gives 0.02. The full 153 mm includes the original length.",
+        "hint": "Find the extension, then divide by the original length."
+      },
+      {
+        "q": "In the linear elastic region, stress is 15 MPa and strain is 0.003. What is Young’s modulus in MPa?",
+        "answer": 5000,
+        "why": "Divide 15 by 0.003. Multiplying both numbers by 1,000 gives 15,000 ÷ 3 = 5,000 MPa.",
+        "hint": "Use the slope of a graph with stress on the vertical axis."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A rectangular strip has width 3 mm and thickness 2 mm. A force of 48 N pulls along its length. Enter the tensile stress in MPa.",
+        "answer": 8,
+        "why": "The area is 3 × 2 = 6 mm². Stress is 48 ÷ 6 = 8 MPa. Using width alone would ignore the thickness."
+      },
+      {
+        "q": "A 400 mm sample extends by 2 mm. What is its strain as a decimal?",
+        "answer": 0.005,
+        "why": "2 ÷ 400 = 0.005. The original length is the denominator, and matching millimeters cancel."
+      },
+      {
+        "q": "At identical stress in their linear elastic regions, material X has twice the Young’s modulus of material Y. How does the strain of X compare?",
+        "answer": 2,
+        "why": "Strain equals stress divided by modulus. Doubling the divisor halves the strain when the stress stays fixed.",
+        "options": [
+          "It doubles.",
+          "It is the same.",
+          "It is half as large."
+        ]
+      },
+      {
+        "q": "A material shows strain 0.004 at stress 12 MPa within the linear elastic region. Find its modulus in MPa.",
+        "answer": 3000,
+        "why": "12 ÷ 0.004 = 3,000 MPa. Check by multiplying 3,000 × 0.004 to recover 12 MPa."
+      },
+      {
+        "q": "Which observation directly shows permanent deformation?",
+        "answer": 0,
+        "why": "A lasting length change directly shows incomplete recovery. A steep slope or proportional response during loading alone cannot establish that outcome.",
+        "options": [
+          "After unloading and allowing recovery, the sample remains longer.",
+          "The initial stress–strain line is steep.",
+          "The sample doubles its extension when the load doubles."
+        ]
+      }
+    ],
+    "summary": "Stress accounts for area. Strain accounts for initial length. In the linear elastic range their ratio measures resistance to stretching. Fracture requires separate evidence.",
+    "review": "Write the three ratios without notes. Check the units of each. Explain how two strips can have the same extension but different strains.",
+    "refs": [
+      [
+        "OpenStax University Physics · Stress, strain and elastic modulus",
+        "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+      ],
+      [
+        "OpenStax University Physics · Elasticity and plasticity",
+        "https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity"
+      ]
+    ],
+    "stage": 4,
+    "prereqs": [
+      "ratios",
+      "decimals"
+    ]
+  },
+  {
+    "id": "orbital-debris",
+    "subject": "Space",
+    "course": "Space infrastructure",
+    "unit": "Shared orbits",
+    "topic": "Debris and collision risk",
+    "title": "How one breakup changes the risk in orbit",
+    "minutes": 15,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Count unique pairs of objects in a simplified orbital population.",
+      "Explain why a count of pairs cannot predict a collision rate.",
+      "Compare prevention, avoidance and active removal."
+    ],
+    "requires": "Addition, multiplication and division by two.",
+    "intro": "Imagine three satellites sharing a busy region around Earth. One stops working and breaks into six pieces. How many different pairs of objects might now deserve a closer look? Even the two working satellites face a change.",
+    "sections": [
+      {
+        "title": "Count possible pairs",
+        "body": "An orbit is the path an object follows around another body under gravity. Space debris includes human-made objects in space that no longer serve a purpose, from discarded spacecraft to fragments. A fragment can remain in orbit. Objects passing one another at high relative speeds can damage each other in a collision.\n\nTo explore the counting problem, group all objects in one fictional region. For each of n objects, there are n − 1 other objects. Multiplying n by (n − 1) counts the pair A and B twice, once from A’s perspective and once from B’s. Divide by two. The number of distinct pairs is n × (n − 1) ÷ 2. This count includes debris paired with debris.",
+        "example": "Start with three objects named A, B and C. C breaks into six fragments and no intact C remains. How many pairs exist before and after?",
+        "steps": [
+          "Initially the pairs are AB, AC and BC. The formula agrees, since 3 × 2 ÷ 2 = 3.",
+          "Replace C with six fragments. Two intact objects plus six fragments give eight objects.",
+          "There are now 8 × 7 ÷ 2 = 28 pairs. Treating C as still intact would count a ninth object that no longer exists."
+        ]
+      },
+      {
+        "title": "Distinguish possibilities from predictions",
+        "body": "A pair is a combination of objects. For a collision, objects must also meet at the same place and time. Information about their paths, sizes and timing matters. Even two paths that cross might see their objects arrive hours apart. A tracking system estimates future positions and includes uncertainty because measurements have limits.\n\nA collision can create fragments that could later strike other objects and create still more fragments. This is a reinforcing feedback loop, a process whose consequences can amplify the process itself. A self-sustaining chain of collisions is a modeled risk in some orbital regions. Any specific prediction about how quickly it might unfold depends on assumptions.",
+        "example": "Model X and model Y each contain five objects. In X the paths stay far apart. In Y several paths cross. Which model contains more pairs?",
+        "steps": [
+          "Both have 5 × 4 ÷ 2 = 10 pairs. The formula uses only the count of objects.",
+          "In X, separation of the paths rules out collisions while those paths remain unchanged.",
+          "In Y, timing and separation at each crossing matter. Ten pairs alone cannot tell us how many will collide."
+        ]
+      },
+      {
+        "title": "Choose when to intervene",
+        "body": "Prevention reduces the creation of debris. Mission designers plan what happens when a satellite finishes its work. Operators also reduce the chance that leftover stored energy will cause a breakup. Established collision avoidance uses tracking to identify close approaches and sometimes changes an active satellite’s path.\n\nActive debris removal tackles an object that is already present. A separate spacecraft must approach and handle it safely. Techniques for removing large unresponsive objects are developing. Removing one object may also prevent it from breaking into many more fragments.",
+        "example": "A team has tracked an approaching fragment. A working satellite can change its path, while another abandoned satellite cannot respond. What tools apply?",
+        "steps": [
+          "For the immediate close approach, the operator can evaluate whether changing the working satellite’s path reduces risk.",
+          "Avoiding this encounter leaves the fragment in orbit. It may still matter to others.",
+          "For the abandoned satellite, a separate removal mission is one possible future intervention. Planning safe disposal earlier could have reduced the need for outside help."
+        ]
+      }
+    ],
+    "apply": "Use paper circles to represent five objects. Draw one line per possible pair. Replace one circle with four fragments and redraw. Compare 10 pairs with 28. Use a different color to mark pairs whose paths you would need to know more about before advising a change of course.",
+    "mistake": "The number of pairs can grow faster than the number of objects. A doubling of pairs alone does not prove twice as many collisions will occur. Orbital paths and timing are missing from the count.",
+    "practice": [
+      {
+        "q": "How many distinct pairs can be made from four objects?",
+        "answer": 6,
+        "why": "4 × 3 = 12 counts each pair from both ends. Dividing by two gives 6 unique pairs.",
+        "hint": "Start with four choices for the first object and three for the second. Remove the double counting."
+      },
+      {
+        "q": "One of six objects breaks into three pieces. No intact parent remains. How many objects are present now?",
+        "answer": 8,
+        "why": "Start with 6, remove the broken object and add 3 fragments. 6 − 1 + 3 = 8.",
+        "hint": "Track what disappears as well as what appears."
+      },
+      {
+        "q": "A working satellite changes its path to avoid a fragment. What has happened?",
+        "answer": 1,
+        "why": "A maneuver changes where a satellite travels. It leaves the existing objects in space.",
+        "hint": "Think about which object moved and whether any object left the region.",
+        "options": [
+          "The fragment has been removed.",
+          "One encounter has been avoided, while the fragment remains.",
+          "The number of objects has doubled."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A fictional orbital region holds seven objects. How many distinct pairs are there?",
+        "answer": 21,
+        "why": "7 × 6 ÷ 2 = 21. An answer of 42 counts both AB and BA."
+      },
+      {
+        "q": "A group has four objects. One breaks into five fragments with no intact parent left. How many distinct pairs are there afterward?",
+        "answer": 28,
+        "why": "4 − 1 + 5 = 8 objects. The number of pairs is 8 × 7 ÷ 2 = 28. Counting four original objects again would include the destroyed parent."
+      },
+      {
+        "q": "What additional information is essential for judging whether two objects might collide?",
+        "answer": 2,
+        "why": "Collision requires a close meeting in both space and time. A count or a name tells us neither.",
+        "options": [
+          "Whether both have official names",
+          "Only how many other objects exist",
+          "Their positions at the same times and the uncertainty in those positions"
+        ]
+      },
+      {
+        "q": "Which sequence describes a reinforcing loop?",
+        "answer": 0,
+        "why": "The first sequence can create more of the event that started it. The other actions aim to reduce risk.",
+        "options": [
+          "A collision creates debris, which can contribute to further collisions.",
+          "An operator detects a close approach and changes course.",
+          "A satellite completes a planned disposal maneuver."
+        ]
+      },
+      {
+        "q": "Which proposal is an example of active debris removal?",
+        "answer": 1,
+        "why": "A separate mission acts on debris already present. Design choices are prevention and tracking provides information.",
+        "options": [
+          "Plan safe disposal in a new satellite’s design.",
+          "Send another craft to take an abandoned satellite out of orbit.",
+          "Track a fragment and estimate where it will be tomorrow."
+        ]
+      }
+    ],
+    "summary": "Pair counting illustrates how fragmentation can multiply possible encounters. Real risk also depends on movement and timing. Prevention, tracking, avoidance and removal address different parts of the problem.",
+    "review": "List every pair for four objects by hand. Then explain to a friend why the six lines you drew do not imply six collisions.",
+    "refs": [
+      [
+        "European Space Agency · Space debris FAQ",
+        "https://www.esa.int/articles/space-debris-faq-frequently-asked-questions"
+      ],
+      [
+        "European Space Agency · Active debris removal",
+        "https://www.esa.int/articles/active-debris-removal"
+      ]
+    ],
+    "stage": 4,
+    "prereqs": [
+      "operation-order",
+      "variables"
+    ]
+  }
+]

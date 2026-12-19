@@ -1,0 +1,1184 @@
+[
+  {
+    "id": "decomposition",
+    "stage": 2,
+    "subject": "Computer Science",
+    "course": "Computational thinking",
+    "unit": "Designing a solution",
+    "topic": "Decomposition and abstraction",
+    "title": "Which instrument kits are ready?",
+    "minutes": 14,
+    "difficulty": "Beginner",
+    "goals": [
+      "Break a decision into steps with clear inputs and outputs.",
+      "Choose the details a rule needs and test the rule at a boundary."
+    ],
+    "requires": "Count small groups and compare whole numbers.",
+    "intro": "A science club keeps spare lenses and stands in boxes. Can a volunteer use your inventory cards to count the complete kits without opening the boxes again?",
+    "sections": [
+      {
+        "title": "Define the decision",
+        "body": "Computational thinking means describing a problem precisely enough to work out a repeatable solution. An input is information you have. The output is the answer you want. Two questions about the same objects can require different inputs.\n\nAbstraction means keeping the details that matter for this decision. Imagine two cases that differ in just one detail. Could that detail change the answer? If so, keep it or an equivalent piece of information.",
+        "example": "A ready kit must contain at least one lens and at least one stand. Which facts belong on the inventory card?",
+        "steps": [
+          "Compare a box with one lens and no stand to one with both. The answer changes, so keep the stand count. The same reasoning applies to lenses.",
+          "Changing a box from blue to yellow never changes this rule. Omit color.",
+          "Record each kit label and its two counts. The desired output is the number of ready kits."
+        ]
+      },
+      {
+        "title": "Split the work",
+        "body": "Decomposition means separating a task into smaller tasks. One way to find a useful split is to ask what the next step needs. Here, counting ready kits only requires a yes or no for each box. That gives us a clear handoff between two tasks.\n\nAn algorithm is a precise procedure. Apply the same test to each kit, then count the yes answers. Treat zero as an actual count. An unreadable entry needs a new count before we can be sure.",
+        "example": "A contains 2 lenses and 0 stands. B contains 1 and 1. C contains 0 and 3. No parts may move.",
+        "steps": [
+          "Test A. It has a lens but no stand, so mark no.",
+          "Test B and C. Only B satisfies both minimums.",
+          "Count the marks. One kit is ready. Pooling all the parts would lose their locations and answer a different question."
+        ]
+      },
+      {
+        "title": "Try to break the rule",
+        "body": "A boundary is where a small change can switch the decision. Check just below the minimum, exactly at it and just above. To find the cause of a wrong result, test the individual decisions before testing the count.\n\nA counterexample is one case that shows a rule fails. Passing several tests gives evidence, but a single failure is enough to reject a proposed rule.",
+        "example": "Someone suggests a kit is ready whenever it holds at least two parts. Does that work?",
+        "steps": [
+          "Test one lens and one stand. Both rules agree.",
+          "Replace the stand with another lens. Total parts still equal two, yet the kit cannot stand up.",
+          "This counterexample exposes the missing requirement. Test each part type separately."
+        ]
+      }
+    ],
+    "apply": "Make five fictional inventory cards. Give one otherwise complete card an unreadable entry. Have someone follow your procedure and identify which count must be checked before reporting a final total.",
+    "mistake": "An omitted detail can matter when the question changes. Color matters if the task changes to counting yellow kits.",
+    "practice": [
+      {
+        "q": "Which detail can be omitted when counting ready kits under the original rule?",
+        "answer": 1,
+        "why": "Changing paint has no effect. Removing the last stand or lens can change the decision.",
+        "options": [
+          "Stand count",
+          "Paint color",
+          "Lens count"
+        ],
+        "hint": "Change just one detail and compare the answers."
+      },
+      {
+        "q": "A ready box has at least one lens and at least one stand. Box J has 2 lenses and 1 stand. K has 1 lens and 0 stands. L has 1 lens and 2 stands. How many are ready?",
+        "answer": 2,
+        "why": "J and L have both types. K is missing a stand. Extra parts in L stay there.",
+        "hint": "Mark each box yes or no first."
+      },
+      {
+        "q": "What information can the final counting step use after all counts are confirmed?",
+        "answer": 2,
+        "why": "Each ready mark adds one. Separate totals lose which parts share a box.",
+        "options": [
+          "Total number of lenses",
+          "Total number of stands",
+          "One ready or unready mark for each kit"
+        ],
+        "hint": "What does the first step decide?"
+      },
+      {
+        "q": "A kit needs at least two lenses and one stand. Which lens counts best test the cutoff with one stand present?",
+        "answer": 0,
+        "why": "One falls short, two meets the rule exactly and three exceeds it. The other sets miss the cutoff itself.",
+        "options": [
+          "1, 2, 3",
+          "3, 4, 5",
+          "0, 4, 8"
+        ],
+        "hint": "Include the minimum and both neighbors."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A drawing set needs a pencil and an eraser. What is the output if we want to know how many sets are complete?",
+        "answer": 1,
+        "why": "Pencil counts are inputs. The number that passes both tests answers the question.",
+        "options": [
+          "The pencil counts",
+          "A count of complete sets",
+          "Set colors"
+        ]
+      },
+      {
+        "q": "Which action illustrates decomposition?",
+        "answer": 2,
+        "why": "The two tasks can be checked separately. Hiding color data illustrates abstraction.",
+        "options": [
+          "Repainting a box",
+          "Hiding irrelevant color data",
+          "Separating the completeness test from counting"
+        ]
+      },
+      {
+        "q": "Which drawing set disproves the rule that two items always make a complete set of a pencil and an eraser?",
+        "answer": 0,
+        "why": "Two erasers satisfy the proposed rule but lack a pencil. A single pencil fails both rules.",
+        "options": [
+          "Two erasers",
+          "A pencil and an eraser",
+          "One pencil alone"
+        ]
+      },
+      {
+        "q": "A carton needs at least one cap and one bottle. Three cartons contain 0 caps and 2 bottles, 3 caps and 0 bottles, and 1 cap and 1 bottle. How many qualify as packed?",
+        "answer": 1,
+        "why": "Only the last carton has both parts. The first two cannot share their contents under this rule."
+      },
+      {
+        "q": "A box has one lens and an unreadable stand count. What should you do before reporting it ready?",
+        "answer": 1,
+        "why": "An unreadable entry could represent zero or a positive count. Another lens would tell us nothing about stands.",
+        "options": [
+          "Assume the count is zero",
+          "Count the stands again",
+          "Count the lens twice"
+        ]
+      }
+    ],
+    "summary": "Test each box against both requirements before counting. The question determines which details are essential.",
+    "review": "Tomorrow, change the lens minimum to three. Draw a new counterexample to a rule based only on total parts.",
+    "refs": [
+      [
+        "Barefoot Computing · A quick guide to computational thinking",
+        "https://www.barefootcomputing.org/docs/default-source/at-home/quick--guide-to-computational-thinking.pdf"
+      ]
+    ],
+    "prereqs": [
+      "instructions"
+    ]
+  },
+  {
+    "id": "working-memory",
+    "stage": 2,
+    "subject": "Computer Science",
+    "course": "Computer architecture",
+    "unit": "Inside a computer",
+    "topic": "Processor, memory and storage",
+    "title": "Where did the last edit go?",
+    "minutes": 12,
+    "difficulty": "Beginner",
+    "goals": [
+      "Trace a document through opening, editing and saving.",
+      "Predict which changes survive loss of power in a simple model."
+    ],
+    "requires": "Know what it means to open and edit a file.",
+    "intro": "You reopen a poem. The first verse is there, but the last line has vanished. How could a computer show a line on the screen without saving it?",
+    "sections": [
+      {
+        "title": "Identify three jobs",
+        "body": "Computer architecture describes how the parts of a computer work together. A program is a set of instructions. The central processing unit, or CPU, carries out instructions such as comparing two values or adding them. Ordinary random access memory, or RAM, holds instructions and data in use. Its contents need power to stay available.\n\nPersistent storage such as a solid-state drive keeps saved data when power is off. Think of a desk for active work and a file cabinet for stored work. The person following directions at the desk represents the CPU.",
+        "example": "A simple writing program counts 5 words in line one and 3 words in line two. Where does the addition happen?",
+        "steps": [
+          "The active document and program can be held in RAM.",
+          "The CPU executes instructions to add the counts, producing 8.",
+          "The program can show 8 immediately. Saving a report to persistent storage would be a separate step."
+        ]
+      },
+      {
+        "title": "Track the two versions",
+        "body": "In our simplified editor, opening a file reads a copy into RAM. Typing changes the working copy. Save writes the current version to storage. Assume each save finishes successfully and there is no automatic saving, network copy or recovery system.\n\nTrack two values on paper, one for the working copy and one for the saved file. An edit changes the first. A completed save brings the second up to date.",
+        "example": "The stored poem has six lines. You open it, add two lines, save and delete one line from the working copy. Which counts remain?",
+        "steps": [
+          "Opening gives six working lines and six saved lines.",
+          "Adding two gives eight working lines. Saving brings the stored count to eight.",
+          "Deleting one leaves seven working lines. The saved count stays eight until another save."
+        ]
+      },
+      {
+        "title": "Reason about interruptions",
+        "body": "Volatile means the data can disappear when power is removed. Ordinary RAM is volatile. After a complete loss of power, a restarted editor in our model must open the stored version again.\n\nReal editors may save automatically or write temporary recovery files. A prediction depends on which writes actually finished. A visible change alone gives no evidence that a write finished.",
+        "example": "You open a file reading Moon. You change it to Mars and save successfully. You then type Mars base before power fails. What appears on reopening?",
+        "steps": [
+          "Moon is the starting version. The completed save replaces it with Mars.",
+          "Mars base appears in the working copy only.",
+          "The working copy disappears when power fails. Reopening reads Mars from storage."
+        ]
+      }
+    ],
+    "apply": "Use two paper cards for RAM and storage. Rehearse three edits and two saves. Cover the RAM card to simulate an interruption and explain what you can reconstruct. Leave your device powered on.",
+    "mistake": "Extra RAM gives more space for active work. It cannot guarantee that a particular edit has been saved.",
+    "practice": [
+      {
+        "q": "In the simple editor, which action updates the stored version after a change?",
+        "answer": 1,
+        "why": "Typing updates working data. A completed save writes the change to persistent storage.",
+        "options": [
+          "Typing a word",
+          "Completing a save",
+          "Reading the screen"
+        ],
+        "hint": "Which step moves work into the file cabinet?"
+      },
+      {
+        "q": "The stored document has 12 lines. You add 4 lines, save, then add 2. How many lines are saved?",
+        "answer": 16,
+        "why": "The save occurred at 12 + 4 = 16. The last two lines are still only in the working copy.",
+        "hint": "Stop at the most recent completed save."
+      },
+      {
+        "q": "Which component executes instructions to compare two numbers?",
+        "answer": 2,
+        "why": "The CPU performs the comparison. The drive and RAM have storage roles.",
+        "options": [
+          "RAM",
+          "Drive",
+          "CPU"
+        ],
+        "hint": "Which part follows program instructions?"
+      },
+      {
+        "q": "A real app recovered a line you never saved manually. Which explanation fits?",
+        "answer": 0,
+        "why": "A recovery write could preserve the line. Ordinary RAM needs power, and processing instructions does not automatically store a file.",
+        "options": [
+          "The app may have written a recovery file",
+          "Ordinary RAM always survives power loss",
+          "The CPU stores every file permanently"
+        ],
+        "hint": "Which simplified assumption could be different in a real editor?"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What term describes ordinary RAM losing its contents when power is removed?",
+        "answer": 1,
+        "why": "Volatile memory requires power. Persistent storage can retain data without it.",
+        "options": [
+          "Persistent",
+          "Volatile",
+          "Automatic"
+        ]
+      },
+      {
+        "q": "A seven-line file is opened and three lines are deleted. With no save or recovery system, how many lines are in the working copy before power loss?",
+        "answer": 4,
+        "why": "Subtract 3 from 7 to get 4. The stored copy still has 7 lines."
+      },
+      {
+        "q": "A drawing is saved with 5 circles. You remove 2, save successfully and add 4 without saving. How many circles return on reopening after power loss in this model?",
+        "answer": 3,
+        "why": "The second save records 5 − 2 = 3. The extra four circles were never written to storage."
+      },
+      {
+        "q": "Which part can retain a saved file while the laptop is completely powered off?",
+        "answer": 2,
+        "why": "A solid-state drive provides persistent storage. Active processing and ordinary RAM depend on power.",
+        "options": [
+          "CPU performing arithmetic",
+          "Ordinary RAM",
+          "Solid-state drive"
+        ]
+      },
+      {
+        "q": "A changed title appears on screen. What can you conclude from that alone?",
+        "answer": 0,
+        "why": "Both a saved title and an unsaved working copy can look identical on screen. Check the save status to tell them apart.",
+        "options": [
+          "The change is visible, but its saved status is unknown",
+          "A save must have finished",
+          "The title must be permanently lost"
+        ]
+      }
+    ],
+    "summary": "The CPU runs instructions, ordinary RAM supports current work and storage retains completed writes. Trace the last completed save to predict what can be reopened.",
+    "review": "Sketch the two copies for an edit, a save and a second edit. Explain how automatic saving could change the result.",
+    "refs": [
+      [
+        "Stanford CS101 · Computer hardware",
+        "https://web.stanford.edu/class/cs101/hardware-1.html"
+      ],
+      [
+        "Stanford · How a hard drive works",
+        "https://cs.stanford.edu/people/nick/how-hard-drive-works/"
+      ]
+    ],
+    "prereqs": [
+      "binary"
+    ]
+  },
+  {
+    "id": "loop-counter",
+    "stage": 2,
+    "subject": "Computer Science",
+    "course": "Programming fundamentals",
+    "unit": "Following instructions",
+    "topic": "Assignment and control flow",
+    "title": "Trace a counter through a loop",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "goals": [
+      "Explain why assignment uses the old value on the right.",
+      "Track a conditional counter through an ordered list, including ties and empty lists."
+    ],
+    "requires": "Add whole numbers and compare values using greater than and equal to.",
+    "intro": "A garden sensor reports five readings. A display should show how many reach the target. What steps make it count each qualifying reading exactly once?",
+    "sections": [
+      {
+        "title": "Update a named value",
+        "body": "A program gives a computer instructions. We will use pseudocode, a way to describe instructions without the exact spelling required by a particular programming language. A variable is a name associated with a value. Assignment gives that name a value.\n\nRead the arrow in count ← 0 as “set count to zero.” In count ← count + 1, first use the current value on the right, then store the result under the name on the left. This order lets a value change.",
+        "example": "Start with count ← 2. Carry out count ← count + 1 twice.",
+        "steps": [
+          "Read 2 on the right. Adding one gives 3, so store 3.",
+          "Read the updated 3 on the next instruction. Add one and store 4.",
+          "The two instructions use different starting values. The final count is 4."
+        ]
+      },
+      {
+        "title": "Decide whether to count",
+        "body": "A condition is a question with a true or false answer. An if instruction performs a step when its condition is true. Here, a false result leaves the count unchanged.\n\nThe symbol ≥ means greater than or equal to. The symbol > means strictly greater than. At the exact target, these tests give different answers. A counter increases by one for each success, regardless of how far the reading exceeds the threshold.",
+        "example": "Set count to 0. If the reading is at least 6, increase count by one. Try a reading of 6, then one of 4.",
+        "steps": [
+          "The first test is 6 ≥ 6. Equality qualifies, so count becomes 1.",
+          "The second test is 4 ≥ 6. It fails, so leave count at 1.",
+          "We counted one qualifying reading. Adding the reading itself would have given a different quantity."
+        ]
+      },
+      {
+        "title": "Visit each item once",
+        "body": "A list holds items in order. A loop repeats an instruction. A for-each loop visits every item in a list once, including repeated values. Initialize the counter by setting it to zero before the loop. Inside the loop, test each item and update the counter only if it passes. Read the result after the loop.\n\nA trace records what happens step by step. After each visit, count should equal the number of qualifying items seen so far. With an empty list there are no visits, so the initial zero survives.",
+        "example": "Count readings of at least 6 in [8, 5, 6, 6, 2].",
+        "steps": [
+          "Start at 0. The 8 passes and the 5 fails, giving successive counts of 1 and 1.",
+          "Both copies of 6 pass. Record 2, then 3.",
+          "The 2 fails. Record 3 again. The full trace after each visit is [1, 1, 2, 3, 3]."
+        ]
+      }
+    ],
+    "apply": "Draw three columns for reading, test result and updated count. Trace [2, 3, 3, 7] for the rules “at least 3” and “greater than 3.” Circle the rows that explain why the two answers differ.",
+    "mistake": "Resetting count inside the loop erases earlier successes. Initialize it once before the first visit so it can accumulate results.",
+    "practice": [
+      {
+        "q": "A counter starts at 7. What value does count ← count + 1 store?",
+        "answer": 8,
+        "why": "Read the old 7, add one and replace it with 8. The arrow describes an update.",
+        "hint": "Calculate the right side first."
+      },
+      {
+        "q": "Which test includes the cutoff of 10?",
+        "answer": 1,
+        "why": "The equality part of ≥ includes 10. Both strict tests reject 10.",
+        "options": [
+          "reading > 10",
+          "reading ≥ 10",
+          "reading > 11"
+        ],
+        "hint": "Try a reading of exactly 10."
+      },
+      {
+        "q": "Start at zero and count readings of at least 4 in [4, 3, 8, 4]. What is the final count?",
+        "answer": 3,
+        "why": "Both 4s and the 8 count separately. Only 3 fails. The successive counts are 1, 1, 2, 3.",
+        "hint": "Visit both copies of 4."
+      },
+      {
+        "q": "Why can a counter set to zero at the start of every visit finish at 0 even after earlier successes?",
+        "answer": 2,
+        "why": "Every reset replaces the accumulated value. If the last reading fails, the last reset leaves zero.",
+        "options": [
+          "The list has changed",
+          "A failed test deletes the list",
+          "Each reset erases previous counts"
+        ],
+        "hint": "Look for the instruction that writes zero."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Begin with n ← 1. Then run n ← n + 2 and n ← n + 2. What is n?",
+        "answer": 5,
+        "why": "The first update stores 3 and the next uses 3 + 2 = 5. Each instruction reads the current value."
+      },
+      {
+        "q": "Starting at 0, count readings strictly greater than 5 in [5, 7, 5, 8, 3]. What is the result?",
+        "answer": 2,
+        "why": "The two 5s tie and fail the strict test. Only 7 and 8 increase the count."
+      },
+      {
+        "q": "What does a for-each loop over an empty list leave in a counter initialized to 0 if only loop visits can change it?",
+        "answer": 0,
+        "why": "There are no visits, so no updates. The original zero remains."
+      },
+      {
+        "q": "Which trace follows each visit when counting readings ≥ 2 in [1, 2, 2] from zero?",
+        "answer": 0,
+        "why": "The 1 fails and both 2s pass. Repeated values represent separate visits.",
+        "options": [
+          "0, 1, 2",
+          "0, 1, 1",
+          "1, 2, 2"
+        ]
+      },
+      {
+        "q": "Where should a single initialization go if all successful visits must contribute to one total?",
+        "answer": 1,
+        "why": "Setting zero once before the loop provides a starting point. A later reset would erase work.",
+        "options": [
+          "After every update",
+          "Before the loop starts",
+          "After the final visit"
+        ]
+      }
+    ],
+    "summary": "Initialize once, visit each item, test the condition and update only when it passes. Trace the new count after each visit.",
+    "review": "Write a three-item list on which > 4 and ≥ 4 give different totals. Explain why at least one item must equal 4.",
+    "refs": [
+      [
+        "Python tutorial · Control flow",
+        "https://docs.python.org/3/tutorial/controlflow.html"
+      ],
+      [
+        "Python tutorial · Using numbers and assignments",
+        "https://docs.python.org/3/tutorial/introduction.html"
+      ]
+    ],
+    "prereqs": [
+      "variables",
+      "decomposition"
+    ]
+  },
+  {
+    "id": "search-by-halves",
+    "stage": 2,
+    "subject": "Computer Science",
+    "course": "Algorithms",
+    "unit": "Searching ordered data",
+    "topic": "Binary search",
+    "title": "Find a card by ruling out half",
+    "minutes": 16,
+    "difficulty": "Beginner",
+    "goals": [
+      "Trace a binary search through a sorted list.",
+      "Explain why the method can fail on an unsorted list and how to detect absence."
+    ],
+    "requires": "Compare whole numbers and put them in increasing order.",
+    "intro": "You need card 24 from a row of numbered cards. You may turn over just one at a time. If the cards have been put in order, each wrong guess can tell you much more than the value of one card.",
+    "sections": [
+      {
+        "title": "Establish a fair comparison",
+        "body": "An algorithm is a clear procedure for solving a problem. A linear search inspects items in order until it finds a match or runs out. It works even when the list is mixed up. Count one inspection each time we compare the desired value, called the target, with a card.\n\nBinary search makes a stronger assumption. In our version, the cards must already be sorted from smallest to largest. We also assume we can reach any position directly. These conditions let us skip groups of cards safely.",
+        "example": "How many cards does a left-to-right linear search inspect before finding 24 in [4, 9, 12, 16, 20, 24, 32]?",
+        "steps": [
+          "Check 4, 9, 12, 16 and 20 in order. Five comparisons have failed.",
+          "Inspect 24 next. That makes six inspections.",
+          "Stop immediately. The last card needs no inspection."
+        ]
+      },
+      {
+        "title": "Narrow the candidates",
+        "body": "A candidate is a card that might still be the target. Inspect the middle candidate. If there are two middle cards, choose the left one throughout this lesson. Stop if it matches. If the target is larger, discard the middle card and everything to its left. If smaller, discard the middle card and everything to its right.\n\nWhy is that safe? Every card to the left is at most as large as the middle card. A target larger than the middle cannot be among them. The opposite argument handles a smaller target.",
+        "example": "Use binary search for 24 in [4, 9, 12, 16, 20, 24, 32].",
+        "steps": [
+          "The middle card is 16. Since 24 is larger, keep only [20, 24, 32].",
+          "The middle of this shorter row is 24. Stop after two inspections.",
+          "This search saved four inspections for this target. For a target in the first position, linear search would finish sooner."
+        ]
+      },
+      {
+        "title": "Stop when no cards remain",
+        "body": "An empty candidate list proves absence if the original order was correct and each discard was justified. Removing the inspected middle card after a mismatch guarantees that every failed step shortens the list. Eventually we must find the target or run out.\n\nOn mixed cards the reasoning breaks. Searching for 2 in [8, 10, 2] would discard the right side after seeing 10, losing the target.",
+        "example": "Look for 7 in [2, 5, 8, 11].",
+        "steps": [
+          "Choose the left middle, 5. Since 7 is larger, [8, 11] remain.",
+          "Choose 8. The target is smaller, but there is no candidate left of 8 in this pair.",
+          "The search ends after two inspections. The target is absent."
+        ]
+      }
+    ],
+    "apply": "Write 15 distinct numbers on cards, sort them and turn them face down in place. Try the first, last and one missing value. Record the inspections for each method and keep the cost of sorting separate.",
+    "mistake": "After a mismatch, exclude the middle card along with the impossible side. Keeping it as the only remaining card can make a search repeat forever.",
+    "practice": [
+      {
+        "q": "Search for 13 in [3, 6, 9, 12, 13, 15, 20]. Which card comes first in binary search?",
+        "answer": 12,
+        "why": "There are three cards on each side of the fourth card. Its value is 12, even though 13 is the target.",
+        "hint": "Count positions from each end."
+      },
+      {
+        "q": "After inspecting 6 while searching for 8 in [2, 4, 6, 8, 10], which candidates remain?",
+        "answer": 2,
+        "why": "Everything through 6 is too small. Remove 6 as well as the smaller cards.",
+        "options": [
+          "2 and 4",
+          "6, 8 and 10",
+          "8 and 10"
+        ],
+        "hint": "Compare the target with 6."
+      },
+      {
+        "q": "Use the left middle rule to search for 1 in [1, 4, 6, 8]. How many inspections?",
+        "answer": 2,
+        "why": "Inspect 4 first. Only 1 remains on its left, so the second inspection succeeds.",
+        "hint": "The middle pair is 4 and 6."
+      },
+      {
+        "q": "Why could searching for 9 in [9, 3, 7] by halves fail?",
+        "answer": 0,
+        "why": "Comparing 9 with 3 sends the search right. The unsorted left card actually holds 9.",
+        "options": [
+          "The first discard loses 9",
+          "9 is too large to search for",
+          "Three cards have no middle"
+        ],
+        "hint": "What order does binary search require?"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which method can search a mixed row directly without rearranging it?",
+        "answer": 1,
+        "why": "Linear search checks individual values. Either binary rule relies on the row being ordered.",
+        "options": [
+          "Binary search with the left middle",
+          "Linear search",
+          "Binary search with the right middle"
+        ]
+      },
+      {
+        "q": "Binary search checks 15 first when looking for 8 in [3, 8, 15, 19, 21]. What remains?",
+        "answer": 0,
+        "why": "The target is smaller than 15. Every card from 15 onward is too large.",
+        "options": [
+          "3 and 8",
+          "15, 19 and 21",
+          "8 and 15"
+        ]
+      },
+      {
+        "q": "How many cards does left-to-right linear search inspect for a missing target in a row of six if it checks until match or exhaustion?",
+        "answer": 6,
+        "why": "No match stops the procedure early. Each of the six cards must be tested under this rule."
+      },
+      {
+        "q": "Use binary search with the left middle for 18 in [4, 8, 12, 16, 20, 24, 28]. How many inspections before concluding absence?",
+        "answer": 3,
+        "why": "Inspect 16, then 24 in [20, 24, 28], then 20. The last candidate is too large. No cards remain."
+      },
+      {
+        "q": "Why must a mismatched middle card be removed?",
+        "answer": 2,
+        "why": "A mismatch rules out that card. Even a one-card row shrinks to empty, which allows the procedure to stop.",
+        "options": [
+          "The cards would otherwise be unsorted",
+          "Removing it makes all targets present",
+          "It cannot match and removing it ensures progress"
+        ]
+      }
+    ],
+    "summary": "Binary search uses order to discard impossible regions. Every failed comparison shortens the candidate list while preserving any possible match.",
+    "review": "Trace a missing target between the final two values of an eight-card row. Explain why every discarded card was impossible.",
+    "refs": [
+      [
+        "NIST · Binary search",
+        "https://xlinux.nist.gov/dads/HTML/binarySearch.html"
+      ],
+      [
+        "NIST · Linear search",
+        "https://xlinux.nist.gov/dads/HTML/linearSearch.html"
+      ]
+    ],
+    "prereqs": [
+      "loop-counter"
+    ]
+  },
+  {
+    "id": "stack-queue",
+    "stage": 2,
+    "subject": "Computer Science",
+    "course": "Data structures",
+    "unit": "Ordering collections",
+    "topic": "Stacks and queues",
+    "title": "Which item comes out next?",
+    "minutes": 13,
+    "difficulty": "Beginner",
+    "goals": [
+      "Select a stack or a queue to match a removal rule.",
+      "Trace additions and removals, including an empty collection."
+    ],
+    "requires": "Read an ordered list from left to right.",
+    "intro": "A drawing app should undo your latest stroke. A printer should handle the earliest waiting request first. Both receive items in order. Why would they remove different ones?",
+    "sections": [
+      {
+        "title": "Use a stack for undo",
+        "body": "A data structure organizes items and defines how you can work with them. A stack acts like a pile of trays. Push adds to the top and pop removes and returns the top item. The latest item still present comes out first. This rule is called last in, first out, or LIFO.\n\nWrite the bottom on the left and the top on the right. In a simple drawing editor, store one action for each stroke. Popping the most recent action tells the editor which stroke to undo.",
+        "example": "Push circle, push star, push line. Undo twice. What remains?",
+        "steps": [
+          "After the pushes the stack reads [circle, star, line], with line at the top.",
+          "The first pop removes line. The second removes star.",
+          "Only circle remains. The next undo would remove circle."
+        ]
+      },
+      {
+        "title": "Use a queue for arrivals",
+        "body": "A queue models a waiting line. Enqueue places a new item at the back. Dequeue removes and returns the item at the front. The earliest entry still waiting leaves first. This is first in, first out, or FIFO.\n\nWrite the front on the left and back on the right. Imagine one printer with no priority jobs. A new request goes behind all requests still waiting.",
+        "example": "Jobs A and B arrive. The printer takes one job. C arrives. Which job leaves next?",
+        "steps": [
+          "The first two arrivals give [A, B]. Dequeue A from the left, leaving [B].",
+          "Add C at the back to get [B, C].",
+          "B has been waiting longer, so B leaves next. C stays in the queue."
+        ]
+      },
+      {
+        "title": "Check the empty case",
+        "body": "After a removal the chosen item is gone. Count one extra item per addition and one fewer per successful removal. The item count alone cannot tell you the order.\n\nAn empty collection contains no item to return. A program needs a rule for this case. In our model, check first and return the message “empty” without changing the collection. That message is a status, never a stored item.",
+        "example": "Start empty. Add 2, add 8, remove, add 4, remove. Compare a stack and a queue.",
+        "steps": [
+          "Stack [2, 8] loses 8. Push 4 to get [2, 4]. Pop 4. The remaining item is 2.",
+          "Queue [2, 8] loses 2. Enqueue 4 to get [8, 4]. Dequeue 8. The remaining item is 4.",
+          "Each has one item. Remove once more to empty both. Another removal attempt returns the empty status in this model."
+        ]
+      }
+    ],
+    "apply": "Label four scraps A through D. Play out two requests to undo a drawing and two requests to print. Keep the arrival order identical and record how the departures differ.",
+    "mistake": "The oldest item ever added might already be gone. A queue selects the oldest item still waiting. A stack selects the newest item still present.",
+    "practice": [
+      {
+        "q": "Push red, blue and green in that order. Which color does pop return?",
+        "answer": 2,
+        "why": "Green is on top. Red would leave first in a queue.",
+        "options": [
+          "Red",
+          "Blue",
+          "Green"
+        ],
+        "hint": "The right end is the stack top."
+      },
+      {
+        "q": "Queue [A, B, C] has its front on the left. Remove once and add D. Which queue remains?",
+        "answer": 0,
+        "why": "A leaves the front. D joins the back after B and C.",
+        "options": [
+          "B, C, D",
+          "A, B, D",
+          "D, B, C"
+        ],
+        "hint": "Cross out the front, then append the new item."
+      },
+      {
+        "q": "A stack starts empty. Push 6, push 9, pop once, push 3. What number does the next pop return?",
+        "answer": 3,
+        "why": "The first pop removed 9. The stack is now [6, 3], with 3 on top.",
+        "hint": "Write down the remaining items after each operation."
+      },
+      {
+        "q": "What happens in our model if a queue has no items and removal is requested?",
+        "answer": 1,
+        "why": "There is no front item. The model defines an explicit status for that case.",
+        "options": [
+          "A new item is added",
+          "It reports empty and stays empty",
+          "The last removed item returns"
+        ],
+        "hint": "A removed item is gone."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which structure fits an editor that must undo the latest remaining change?",
+        "answer": 1,
+        "why": "Undo targets the most recent action still present. A queue offers the oldest, while a count gives no identity.",
+        "options": [
+          "FIFO queue",
+          "LIFO stack",
+          "A count of changes alone"
+        ]
+      },
+      {
+        "q": "Add 4, 1 and 7 to an empty FIFO queue. Remove twice. Which number remains?",
+        "answer": 7,
+        "why": "The first two arrivals, 4 and 1, leave in sequence. Numerical size has no role."
+      },
+      {
+        "q": "A stack contains [A, B] with B on top. Pop, push C and pop again. What is left?",
+        "answer": 2,
+        "why": "B leaves first. C becomes the new top and immediately leaves. A never moves.",
+        "options": [
+          "B",
+          "C",
+          "A"
+        ]
+      },
+      {
+        "q": "An empty queue receives three jobs, sends out two and receives two more. How many are waiting?",
+        "answer": 3,
+        "why": "The count goes from 0 to 3 to 1 to 3. Jobs that left no longer count."
+      },
+      {
+        "q": "Which practice preserves arrival order for a line with no priority rules?",
+        "answer": 0,
+        "why": "Opposite ends preserve FIFO order. Using the same end gives stack behavior. Labels do not encode arrival time here.",
+        "options": [
+          "Add at the back and remove at the front",
+          "Add and remove at the back",
+          "Always remove the largest label"
+        ]
+      }
+    ],
+    "summary": "A stack reverses the order of a batch of additions when emptied. A queue preserves that order. Choose the rule that matches the task and check for an empty collection.",
+    "review": "Trace add A, add B, remove, add C and remove with each structure. Identify the first moment the outputs differ.",
+    "refs": [
+      [
+        "Python tutorial · Using lists as stacks and queues",
+        "https://docs.python.org/3/tutorial/datastructures.html"
+      ]
+    ],
+    "prereqs": [
+      "decomposition"
+    ]
+  },
+  {
+    "id": "table-keys",
+    "stage": 2,
+    "subject": "Computer Science",
+    "course": "Databases",
+    "unit": "Related tables",
+    "topic": "Primary keys, foreign keys and joins",
+    "title": "Connect a telescope to its observations",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "goals": [
+      "Select an identifier that distinguishes rows.",
+      "Match rows across two tables and explain missing or repeated matches."
+    ],
+    "requires": "Read labels and count matching pairs.",
+    "intro": "Two telescopes both have the nickname Comet. A night log says Comet recorded a photograph. How could a database tell us which instrument made it?",
+    "sections": [
+      {
+        "title": "Give each row an identity",
+        "body": "A database is an organized collection of information. A relational database stores information in tables. A row describes one record, such as a particular telescope. A column gives the same kind of information for each record, such as its nickname.\n\nA primary key is a column or group of columns chosen to identify each row. Its value must be present and unique in the table. We will use one column of identification codes, or IDs, per table. A useful ID stays stable when details change.",
+        "example": "Our Telescope table contains T1, Comet, East roof and T2, Comet, West roof. Which column distinguishes the instruments even if they are moved?",
+        "steps": [
+          "The nickname Comet repeats. It cannot identify a unique instrument.",
+          "The location distinguishes these rows today but could change.",
+          "Choose the telescope ID and require a distinct code for every new instrument. T1 and T2 remain useful after a move."
+        ]
+      },
+      {
+        "title": "Record a relationship",
+        "body": "A foreign key is a reference from one table to an allowed key in another table or the same table. In our Observation table, every row must include a telescope ID that exists in Telescope. This is a required foreign key. The database can enforce the rule and reject a nonexistent reference.\n\nObservation has its own primary key, the observation ID. The same telescope can make several observations, so its ID can legitimately repeat in this second table.",
+        "example": "The observation rows are O1, T2, Moon and O2, T2, Mars. Can we add O3, T4, Saturn while Telescope contains only T1 and T2?",
+        "steps": [
+          "O1 and O2 differ. Both references to T2 point to a real instrument.",
+          "O3 is a fresh observation ID, but T4 has no matching telescope.",
+          "Reject this entry under the required rule. Check the instrument record before entering a corrected reference."
+        ]
+      },
+      {
+        "title": "Pair matching records",
+        "body": "A query asks a question about stored information. A join combines rows using a matching rule. Our inner join returns one result for each pair with equal telescope IDs. If an instrument has no matching observation, it contributes no pair. Joining this way leaves the original tables unchanged.\n\nWork one observation at a time and look up its instrument. Matching on the unique ID means one observation finds at most one instrument. Matching by nickname could mix records.",
+        "example": "Add O3, T1, Venus to O1, T2, Moon and O2, T2, Mars. What targets came from the West roof, assuming locations did not change?",
+        "steps": [
+          "Pair O1 and O2 with T2. Both acquire the West roof location.",
+          "O3 pairs with T1, the East roof.",
+          "Keep only West roof results. The targets are Moon and Mars. There are two results even though only one instrument was on that roof."
+        ]
+      }
+    ],
+    "apply": "Make a paper table of three cameras and another of four pictures with camera IDs. Give two cameras the same color. Pair the rows by ID and count pictures for each camera, including any that took none.",
+    "mistake": "An ID unique in a parent table may appear many times in a referring table. Repeating a telescope ID in Observation means one telescope made several records.",
+    "practice": [
+      {
+        "q": "Two cameras share a model name. Which column makes the strongest single primary key?",
+        "answer": 1,
+        "why": "A required unique ID identifies one camera. Model and color already repeat.",
+        "options": [
+          "Model name",
+          "A unique required camera ID",
+          "A color shared by both"
+        ],
+        "hint": "Try looking up exactly one row."
+      },
+      {
+        "q": "Camera IDs are C1 and C2. Every image must reference one of them. Which image reference fails?",
+        "answer": 2,
+        "why": "There is no C7 in the camera table. A required reference must have a matching row.",
+        "options": [
+          "C1",
+          "C2",
+          "C7"
+        ],
+        "hint": "Compare each code with the known IDs."
+      },
+      {
+        "q": "Three images refer to C1, C1 and C2. Each camera ID is unique in Camera. How many matching image and camera pairs refer to C1?",
+        "answer": 2,
+        "why": "Each of the two images referring to C1 forms its own pair. The C2 image belongs elsewhere.",
+        "hint": "Draw a line for each matching image."
+      },
+      {
+        "q": "Why may two images refer to C2?",
+        "answer": 0,
+        "why": "C2 identifies the camera. The image IDs still need to be distinct.",
+        "options": [
+          "One camera can make many images",
+          "Image primary keys may always repeat",
+          "Foreign keys must be unique"
+        ],
+        "hint": "Which table owns the camera identity?"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "In a table with one row per telescope, what does the location column provide?",
+        "answer": 1,
+        "why": "A column carries the same kind of attribute across rows. One row contains the details of one record.",
+        "options": [
+          "A separate table per roof",
+          "One kind of information about each telescope",
+          "All details of a single telescope"
+        ]
+      },
+      {
+        "q": "Which pair of primary key values violates the uniqueness requirement?",
+        "answer": 2,
+        "why": "Both rows would be identified by the same code. Sharing a letter or digit alone is fine.",
+        "options": [
+          "A1 and A2",
+          "A1 and B1",
+          "A2 and A2"
+        ]
+      },
+      {
+        "q": "Which rule is enforced by a required foreign key from a photo to a camera ID?",
+        "answer": 0,
+        "why": "The reference must exist. Different photos may point to different cameras or reuse one camera.",
+        "options": [
+          "Each photo refers to an existing camera",
+          "Each camera has exactly one photo",
+          "Every photo has the same camera"
+        ]
+      },
+      {
+        "q": "Cameras C1, C2 and C3 have 2, 0 and 3 pictures respectively. How many rows does an inner join pairing each picture with its camera produce?",
+        "answer": 5,
+        "why": "The matching pairs total 2 + 0 + 3 = 5. C2 contributes no pair because it has no pictures."
+      },
+      {
+        "q": "A log stores R1, T2 and R2, T1. Telescope T1 is upstairs and T2 is downstairs. Which location joins to R1?",
+        "answer": 1,
+        "why": "R1 refers to T2. Its matching telescope record says downstairs. The row positions in the two tables do not determine the match.",
+        "options": [
+          "Upstairs",
+          "Downstairs",
+          "Both"
+        ]
+      }
+    ],
+    "summary": "A primary key identifies one record. A foreign key points to an allowed key. An inner join produces a result for each matching pair.",
+    "review": "Draw a two-table diagram with one instrument used twice and one unused. Predict the joined row count, then verify it by drawing the matches.",
+    "refs": [
+      [
+        "PostgreSQL · Primary and foreign key constraints",
+        "https://www.postgresql.org/docs/17/ddl-constraints.html"
+      ],
+      [
+        "PostgreSQL · Joins between tables",
+        "https://www.postgresql.org/docs/17/tutorial-join.html"
+      ]
+    ],
+    "prereqs": [
+      "reading-data"
+    ]
+  },
+  {
+    "id": "transfer-time",
+    "stage": 2,
+    "subject": "Computer Science",
+    "course": "Networking",
+    "unit": "Measuring a connection",
+    "topic": "Latency and throughput",
+    "title": "Why does a tiny file still take time?",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "goals": [
+      "Distinguish a delay from a rate.",
+      "Estimate download time by matching bits and bytes and accounting for a starting delay."
+    ],
+    "requires": "Multiply and divide whole numbers. Add simple decimals.",
+    "intro": "A small map tile and a large astronomy image both take a moment to start loading. After that pause, one arrives almost immediately. Can two measurements explain the difference?",
+    "sections": [
+      {
+        "title": "Separate waiting from moving data",
+        "body": "A network connects devices so they can exchange information. Latency measures delay, such as how long a small message takes to travel to another device. A round trip includes a journey out and a response back. Delays can also arise while a computer prepares a reply.\n\nBandwidth describes a connection’s data-carrying capacity per unit of time. Throughput is the rate actually achieved. Sharing a busy connection can leave less capacity for one download. When estimating from measurements, use the achieved rate for the part of the transfer you are modeling.",
+        "example": "A connection has a capacity of 20 megabits per second. A request waits 0.4 seconds before data starts arriving, then receives 12 megabits each second. Which numbers describe which parts?",
+        "steps": [
+          "The 0.4 seconds measures a wait. It can include network travel and work by the responding computer.",
+          "The 20 megabits per second describes capacity. The 12 megabits per second describes the measured transfer rate.",
+          "Our estimate uses 0.4 seconds and 12 megabits per second. Capacity alone would give an overly optimistic result."
+        ]
+      },
+      {
+        "title": "Make the units agree",
+        "body": "A bit is a single binary digit, 0 or 1. A byte contains 8 bits. Here mega means one million. A megabyte, written MB, contains 8 megabits, written Mb. The uppercase B matters. Mbps means megabits per second.\n\nWhen the speed is in Mbps, convert the file size from MB to Mb by multiplying by 8. Then divide the amount by the rate. This works because each second contributes another group of that many megabits.",
+        "example": "How long does the transfer portion of a 6 MB file take at a steady 12 Mbps?",
+        "steps": [
+          "Convert 6 MB into 6 × 8 = 48 Mb.",
+          "Each second delivers 12 Mb. Four groups of 12 make 48.",
+          "Transfer time is 48 ÷ 12 = 4 seconds. Dividing 6 by 12 directly would mix bytes with bits."
+        ]
+      },
+      {
+        "title": "Model one download",
+        "body": "Assume one initial wait, followed by a steady rate for the useful file data. Estimated total time equals initial wait plus file size in megabits divided by achieved megabits per second. Keep the wait and transfer intervals separate. A rate averaged over the entire wait and transfer already includes that delay.\n\nReal rates vary, and a page may request many files. This model helps compare simple scenarios. It cannot promise an exact finish time.",
+        "example": "A file is 2 MB. Compare a 0.5-second wait followed by 8 Mbps with the same wait followed by 16 Mbps.",
+        "steps": [
+          "The file contains 16 Mb. The first transfer takes 16 ÷ 8 = 2 seconds. Add the wait for 2.5 seconds total.",
+          "The second transfer takes 16 ÷ 16 = 1 second. Add the wait for 1.5 seconds total.",
+          "Doubling the rate halves the transfer portion. The fixed wait remains 0.5 seconds in both cases."
+        ]
+      }
+    ],
+    "apply": "Compare a 1 MB text collection and a 20 MB image collection at 8 Mbps with a 0.5-second starting delay each. Repeat with a 0.1-second delay. Which file gains more as a fraction of its original total time?",
+    "mistake": "A high capacity does not guarantee a short initial wait. Treat delay and rate as separate measurements and check whether a reported rate already includes waiting.",
+    "practice": [
+      {
+        "q": "How many megabits are in a 3 MB file?",
+        "answer": 24,
+        "why": "Each megabyte contains 8 megabits. Multiply 3 by 8 to get 24 Mb.",
+        "hint": "The uppercase B means bytes."
+      },
+      {
+        "q": "A 40 Mb file arrives at 10 Mbps. How many seconds does the transfer portion take?",
+        "answer": 4,
+        "why": "These units already match. Divide 40 by 10 to get 4 seconds. There is no conversion from bytes here.",
+        "hint": "Read the lowercase b."
+      },
+      {
+        "q": "A file takes 0.25 seconds to start, then 2 seconds to transfer. How many seconds in total?",
+        "answer": 2.25,
+        "why": "The intervals follow one another. Add 0.25 + 2 = 2.25 seconds.",
+        "hint": "Include both intervals once."
+      },
+      {
+        "q": "A link can carry 50 Mbps. Your file actually arrives at 15 Mbps during transfer. Which rate best estimates that transfer interval?",
+        "answer": 1,
+        "why": "The measured rate describes your data. The larger figure is capacity and adding them double counts the same connection.",
+        "options": [
+          "50 Mbps",
+          "15 Mbps",
+          "65 Mbps"
+        ],
+        "hint": "Which number describes the observed transfer?"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which quantity measures delay?",
+        "answer": 2,
+        "why": "Latency is a time. Throughput and bandwidth describe amounts of data per unit time.",
+        "options": [
+          "Throughput",
+          "Bandwidth",
+          "Latency"
+        ]
+      },
+      {
+        "q": "Convert 5 MB to megabits.",
+        "answer": 40,
+        "why": "Each byte contains 8 bits. At the same mega scale, 5 × 8 gives 40 megabits."
+      },
+      {
+        "q": "A 9 MB file transfers at 24 Mbps with no initial wait. How many seconds does it take?",
+        "answer": 3,
+        "why": "Convert 9 MB to 72 Mb. Divide 72 by 24 to obtain 3 seconds."
+      },
+      {
+        "q": "After a 0.5-second initial wait, a 4 MB download arrives at 8 Mbps. How many seconds does the full request take?",
+        "answer": 4.5,
+        "why": "Convert 4 MB to 32 Mb. Data takes 32 ÷ 8 = 4 seconds. Include the 0.5-second wait for a total of 4.5."
+      },
+      {
+        "q": "A fixed starting delay stays the same when the transfer rate doubles. What happens to the transfer portion for the same file?",
+        "answer": 0,
+        "why": "Each second now delivers twice as much, so transferring the same amount takes half the time. The initial delay stays separate.",
+        "options": [
+          "It halves",
+          "It doubles",
+          "It stays constant"
+        ]
+      }
+    ],
+    "summary": "Measure delay in time and data rate in amount per time. Match the file units to the rate, divide and add a separate starting delay only once.",
+    "review": "Explain to a friend why 8 Mbps can deliver 1 MB per second in the steady-rate model. Then add a starting wait to your example.",
+    "refs": [
+      [
+        "NIST · Binary prefixes, bits and bytes",
+        "https://pml.nist.gov/cuu/Units/binary.html"
+      ],
+      [
+        "Cloudflare · Latency, bandwidth and throughput",
+        "https://www.cloudflare.com/learning/performance/glossary/what-is-latency/"
+      ]
+    ],
+    "prereqs": [
+      "packets",
+      "ratios"
+    ]
+  },
+  {
+    "id": "message-check",
+    "stage": 2,
+    "subject": "Computer Science",
+    "course": "Defensive digital security",
+    "unit": "Protecting accounts",
+    "topic": "Phishing and independent verification",
+    "title": "Can you trust that account alert?",
+    "minutes": 12,
+    "difficulty": "Beginner",
+    "goals": [
+      "Separate a claim from evidence about who sent it.",
+      "Choose a trusted way to check an unexpected request and describe an extra layer of account protection."
+    ],
+    "requires": "Know what an email, a link and an account are. No real message or login is needed.",
+    "intro": "A message looks like it came from your library. It says you will lose access today. You really do have a library card, and your project is due tomorrow. How can you check the claim without risking the account?",
+    "sections": [
+      {
+        "title": "Separate the claim from the request",
+        "body": "Phishing is an attempt to trick someone into giving away sensitive information or taking an unsafe action by pretending to be trustworthy. A link opens a destination. An attachment is a file sent with a message. Unexpected links and attachments can lead to harm.\n\nSeparate what the message says from what it asks you to do. Pressure can make a request feel urgent. A familiar logo and polished writing can appear in a misleading message. Treat these as clues, then seek independent evidence.",
+        "example": "A notice claims a library account is expiring and asks the reader to open an unexpected attachment. What is known?",
+        "steps": [
+          "The claim concerns account expiration. The requested action is opening a file.",
+          "A familiar logo does not establish who sent the notice. A deadline adds pressure but gives no independent evidence.",
+          "Pause. Leave the attachment closed while you check through a trusted route."
+        ]
+      },
+      {
+        "title": "Choose a separate route",
+        "body": "Independent verification means checking through a route whose trust comes from somewhere outside the message. An official app you already use, a previously verified website or a number printed on your library card can help. A second contact method supplied in the same suspicious message still depends on the same source.\n\nIf you recognize the organization, check directly for the claimed issue. If you have no relationship with it and suspect phishing, use your mail provider’s report option and delete the message. For school accounts, follow the school’s reporting process and ask a trusted adult or staff member if unsure.",
+        "example": "The library notice includes a help number. Your physical library card lists the desk number. Which route is independent?",
+        "steps": [
+          "The number inside the message comes from the source under question.",
+          "Use the desk number from the card or speak to library staff in person. Ask whether the account needs attention.",
+          "If staff confirm the notice is fraudulent, report it through the appropriate channel. There is no need to open the file."
+        ]
+      },
+      {
+        "title": "Protect access in layers",
+        "body": "Authentication is how a service checks that you are allowed to sign in. Multi-factor authentication uses different kinds of evidence. A password is something you know. A physical security key is something you have. With both required, a password alone is insufficient.\n\nAn extra sign-in check protects access but cannot tell you who wrote an email. Keep verification codes private. If you already shared sensitive information, seek help promptly through a trusted adult and the real provider or school support team. Use their official recovery guidance.",
+        "example": "Your account requires a password and a physical security key. Does that make a new attachment trustworthy?",
+        "steps": [
+          "The two factors help the service check who signs in.",
+          "Those checks do not examine the source of the attachment.",
+          "Keep the attachment closed and verify the claim independently, even with extra sign-in protection."
+        ]
+      }
+    ],
+    "apply": "On paper, list two ways to contact a fictional school library using information you already trust. Explain which would still work if email were unavailable. Keep all names, accounts and contact details fictional.",
+    "mistake": "An urgent notice can describe a real issue and still require a separate check. Acting promptly can mean contacting the real organization directly.",
+    "practice": [
+      {
+        "q": "A message says a file will disappear and asks you to open a link. What is the requested action?",
+        "answer": 1,
+        "why": "Opening the link is what the message wants you to do. The disappearing file is the claim.",
+        "options": [
+          "The file will disappear",
+          "Open a link",
+          "The sender is familiar"
+        ],
+        "hint": "Find the instruction directed at the reader."
+      },
+      {
+        "q": "Which source is independent of a suspicious school notice?",
+        "answer": 2,
+        "why": "The office is known through a separate route. The footer and attachment both came from the notice.",
+        "options": [
+          "A phone number in its footer",
+          "Its attached contact sheet",
+          "The school office you already know"
+        ],
+        "hint": "Which route existed before this message arrived?"
+      },
+      {
+        "q": "A familiar organization sends an unexpected file. What is the safest first move?",
+        "answer": 0,
+        "why": "A logo can be copied. Keeping the file closed and using a known contact lets you check the request without disclosing information.",
+        "options": [
+          "Leave it closed and verify with a known contact",
+          "Open it because the logo matches",
+          "Reply with personal details"
+        ],
+        "hint": "Separate recognizing a logo from verifying the sender."
+      },
+      {
+        "q": "Which pair uses two different kinds of sign-in evidence?",
+        "answer": 1,
+        "why": "A key is something you possess and a password is something you know. Two remembered secrets both use knowledge.",
+        "options": [
+          "Two memorized words",
+          "A password and a physical security key",
+          "A password and a memorized PIN"
+        ],
+        "hint": "Sort the evidence into something known and something held."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which description best matches phishing?",
+        "answer": 1,
+        "why": "Phishing uses deception to prompt disclosure or an unsafe action. Connection speed and ordinary backups have different purposes.",
+        "options": [
+          "A slow connection",
+          "A deceptive request posing as a trusted source",
+          "A scheduled data backup"
+        ]
+      },
+      {
+        "q": "What does an urgent deadline establish on its own?",
+        "answer": 2,
+        "why": "A deadline creates pressure. It cannot by itself prove who sent the message or whether the claim is true.",
+        "options": [
+          "That the notice is genuine",
+          "That the notice is certainly false",
+          "That the reader is being pressed to act"
+        ]
+      },
+      {
+        "q": "You receive an account warning from a service you use. Which route avoids relying on contact details from the warning?",
+        "answer": 0,
+        "why": "The existing app is a separate route. The link and number are both controlled by whoever prepared the warning.",
+        "options": [
+          "Open the official app you already use directly",
+          "Use its embedded help link",
+          "Call the number in the warning"
+        ]
+      },
+      {
+        "q": "What does requiring a password and security key help a service check?",
+        "answer": 1,
+        "why": "Authentication checks access. It does not verify email content or inspect attached files.",
+        "options": [
+          "Whether each email is accurate",
+          "Whether a person can provide both sign-in factors",
+          "Whether every attachment is safe"
+        ]
+      },
+      {
+        "q": "Someone shared sensitive school account details with a suspicious contact. Which next step is appropriate?",
+        "answer": 2,
+        "why": "Known support staff can guide recovery. Waiting delays help, and posting details exposes them further.",
+        "options": [
+          "Wait for another request",
+          "Post the details publicly for advice",
+          "Get prompt help from a trusted adult and official school support"
+        ]
+      }
+    ],
+    "summary": "Identify the claim and requested action. Leave unexpected links and attachments alone while checking through a route you trust independently. Use extra sign-in protection where available.",
+    "review": "Explain why calling a number from the suspicious message still relies on that message. Name another route that stays independent.",
+    "refs": [
+      [
+        "Federal Trade Commission · How to recognize and avoid phishing scams",
+        "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+      ],
+      [
+        "Federal Trade Commission · How to avoid a scam",
+        "https://consumer.ftc.gov/articles/how-avoid-scam"
+      ]
+    ],
+    "prereqs": [
+      "credibility",
+      "share-with-care"
+    ]
+  }
+]

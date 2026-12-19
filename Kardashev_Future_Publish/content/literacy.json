@@ -1,0 +1,1427 @@
+[
+  {
+    "id": "curiosity",
+    "stage": 1,
+    "subject": "Learning How to Learn",
+    "course": "Independent study",
+    "unit": "Asking better questions",
+    "topic": "Curiosity",
+    "title": "Turn curiosity into a question",
+    "minutes": 10,
+    "difficulty": "Beginner",
+    "goals": [
+      "Separate an observation from a possible explanation.",
+      "Ask a question you could answer with a specific piece of evidence."
+    ],
+    "requires": "None. Start with something you can describe.",
+    "intro": "Two people read the same poem. One laughs at the last line. The other goes quiet. What could you ask that would help you understand the difference?",
+    "sections": [
+      {
+        "title": "Start with what you noticed",
+        "body": "Curiosity is the desire to find out more. A useful starting point is a gap between something you expect and something you notice. An observation reports what you can point to, hear, count or read. An interpretation suggests what it means.\n\nTry describing the moment as if a recording had to back you up. A recording could capture a long pause. It might take a conversation to discover whether the speaker felt nervous, thoughtful or tired. Keeping several possibilities alive helps you avoid putting your preferred answer inside your question.",
+        "example": "In the recording, a poet waits four seconds before the final word. Was the poet afraid?",
+        "steps": [
+          "The four-second pause is an observation. Someone else could time it.",
+          "Fear is one interpretation. The poet might also be creating suspense.",
+          "Ask what the poet hoped the audience would feel during that pause. A rehearsal note or an interview might help."
+        ]
+      },
+      {
+        "title": "Make room for an answer",
+        "body": "A broad question can open a subject. A focused question names one part of it and suggests what to look for. Evidence is information that helps you decide whether an answer fits. Match it to your question. A comment from a reader can tell you how that person understood a line. A count of comments can tell you how common an interpretation was in that group.\n\nOnce you know what happened, ask how or why. Give a possible explanation and ask what would make you change it. You can learn from an unexpected answer because you know exactly what it challenges.",
+        "example": "You wonder why one reading gets more laughs. How could you narrow that down?",
+        "steps": [
+          "Choose one feature, the pause before the punch line.",
+          "Ask “In two readings of the same line, how many listeners laughed after the short pause and how many after the long one?”",
+          "Count the responses in each equally sized group. A difference would give you a lead. Other differences between the groups could still matter.",
+          "Ask a listener from each group which words or sounds shaped their reaction."
+        ]
+      }
+    ],
+    "apply": "Keep a question log today. Record one surprising detail, two possible explanations and a question. Finish with one thing you could inspect or one person you could ask. Revisit your first guess when you have an answer.",
+    "mistake": "“Why was everyone bored?” assumes two things, that everyone felt the same way and that the feeling was boredom. “What did listeners think during the pause?” gives them room to surprise you.",
+    "practice": [
+      {
+        "q": "You see six empty chairs in the front row. Which statement records only the observation?",
+        "options": [
+          "Six people left early.",
+          "Six front-row chairs are empty.",
+          "The audience dislikes the front row."
+        ],
+        "answer": 1,
+        "why": "The empty seats can be counted. You would need more information to tell who left or what anyone preferred.",
+        "hint": "Which claim could a photo settle?"
+      },
+      {
+        "q": "You want to know what a writer meant by “home.” Which evidence would help most?",
+        "options": [
+          "The poem’s word count",
+          "A list of nearby houses",
+          "An interview where the writer discusses that word in the poem"
+        ],
+        "answer": 2,
+        "why": "The interview addresses the writer’s intention directly. Counts and nearby buildings do little to explain this choice of words.",
+        "hint": "Match the source to whose thoughts you want to understand."
+      },
+      {
+        "q": "A library has a long line today. Which question lets you examine a possible change without assuming its cause?",
+        "options": [
+          "How does the line length at noon compare with last week at noon?",
+          "Why did the staff get slower?",
+          "Why is the library always busy?"
+        ],
+        "answer": 0,
+        "why": "Comparing the same time on two days gives a measurable starting point. The other questions assume slower staff or a permanent pattern.",
+        "hint": "Look for two times you could compare."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A player checks the scoreboard three times. Which statement adds an interpretation?",
+        "options": [
+          "The player looks at the board.",
+          "There are three glances.",
+          "The player is worried about losing."
+        ],
+        "answer": 2,
+        "why": "Worry describes an inner state. The count and the direction of the glances could both be recorded."
+      },
+      {
+        "q": "Which question can a record of bus arrival times answer directly?",
+        "options": [
+          "On how many mornings did the bus arrive before eight?",
+          "Which route did the drivers enjoy most?",
+          "Why did a passenger miss the bus?"
+        ],
+        "answer": 0,
+        "why": "Times let you count early arrivals. Drivers’ preferences and passengers’ reasons require other information."
+      },
+      {
+        "q": "The question “Why did the new cover ruin the book?” assumes what?",
+        "options": [
+          "The writer designed the cover.",
+          "The cover made the book worse.",
+          "The new cover cost more money."
+        ],
+        "answer": 1,
+        "why": "“Ruin” has already judged the effect. The question says nothing about the designer or the price."
+      },
+      {
+        "q": "Which follow-up asks for an explanation after you count the votes?",
+        "options": [
+          "How many votes were there?",
+          "What reasons did voters give for choosing the design?",
+          "Which option came second?"
+        ],
+        "answer": 1,
+        "why": "Reasons may explain the pattern. Totals and rankings describe it."
+      },
+      {
+        "q": "You thought a café was closed because the lights were off. A customer walks out with a fresh order. What is the most useful next step?",
+        "options": [
+          "Check the hours and consider another reason for the dark room.",
+          "Ignore the order because the lights were off.",
+          "Conclude all cafés work in darkness."
+        ],
+        "answer": 0,
+        "why": "New evidence challenges the first guess. Checking the hours can help resolve this one case, which tells you little about every café."
+      }
+    ],
+    "summary": "Separate what you noticed from what you think it means. Narrow the gap into a question and name evidence that could change your answer.",
+    "review": "Tomorrow, reread the question in your log. Underline any words that assume the answer and replace them with neutral wording.",
+    "refs": [
+      [
+        "Harvard Graduate School of Education, Project Zero · See, Think, Wonder",
+        "https://pz.harvard.edu/resources/see-think-wonder"
+      ],
+      [
+        "Institute of Education Sciences · Organizing Instruction and Study to Improve Student Learning",
+        "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf"
+      ]
+    ],
+    "prereqs": []
+  },
+  {
+    "id": "recall",
+    "stage": 1,
+    "subject": "Learning How to Learn",
+    "course": "Independent study",
+    "unit": "Building memory",
+    "topic": "Memory, active recall and spaced repetition",
+    "title": "Remember more between study sessions",
+    "minutes": 12,
+    "difficulty": "Beginner",
+    "goals": [
+      "Use a question to retrieve a fact or explain an idea from memory.",
+      "Spread practice across several days and adjust it after checking your answers."
+    ],
+    "requires": "Be able to read a short sentence or listen to one.",
+    "intro": "You know every line when your favorite song is playing. Then someone asks for the first line of verse two, and you draw a blank. How could you practice starting on your own?",
+    "sections": [
+      {
+        "title": "Try before you look",
+        "body": "Memory lets you use information after the original experience is over. Recognition means identifying something you have seen before. Retrieval means bringing information back to mind. A word can look familiar on the page while its meaning is still hard to explain.\n\nActive recall is a deliberate attempt to retrieve something. Read a short explanation. Hide it, answer a question from memory, then compare your answer with the original. Correct anything missing and try again with the answer covered. The effort gives you practice producing the idea, and the comparison catches mistakes.",
+        "example": "You read “A duet is a piece for two performers.” How can you check whether you remember the number?",
+        "steps": [
+          "Write “How many performers are in a duet?” on one side of a card. Put the answer on the other side.",
+          "Hide the answer. Suppose you say “three.” Check the card and notice that the number is two.",
+          "Turn it back over and answer in a sentence. Later, try naming the type of piece when given the number."
+        ]
+      },
+      {
+        "title": "Leave time between attempts",
+        "body": "Spaced repetition means returning to the same material after gaps. When an answer is still in front of you or very fresh, an instant repeat can make remembering feel easier than it will feel later. Spreading attempts over time gives you several chances to reconstruct the idea.\n\nChoose gaps you can actually keep. Start with a short delay. If you recall accurately and explain why, try a longer gap. If you struggle, study the missing part, check that it makes sense and try a shorter gap. The best timing depends on the material and how long you want to remember it.",
+        "example": "On Monday you learn two terms. You want to use them in a presentation next week.",
+        "steps": [
+          "On Tuesday, try both without notes. You explain “duet” correctly but forget that a solo is for one performer.",
+          "Review “solo,” then test it again after a break. Plan another attempt on Wednesday.",
+          "On Friday, shuffle both cards. Before the presentation, explain both words in a new example."
+        ]
+      }
+    ],
+    "apply": "Make three cards from a lesson. Include one question that asks why. Keep a short record of which answers you produced before looking and schedule the next attempt for each card.",
+    "mistake": "Flipping the card as soon as it looks familiar hides the difference between recognizing the words and producing the answer. Say or write an answer first.",
+    "practice": [
+      {
+        "q": "Which action practices retrieval?",
+        "options": [
+          "Close the text and describe the process.",
+          "Highlight the process.",
+          "Copy the process while looking."
+        ],
+        "answer": 0,
+        "why": "Describing it with the text closed requires bringing it to mind. Highlighting and copying keep the answer visible.",
+        "hint": "Where is the answer while you try?"
+      },
+      {
+        "q": "A card asks for two reasons. You remembered one. What should you do next?",
+        "options": [
+          "Count the whole card as learned.",
+          "Keep repeating the one you remember.",
+          "Compare both reasons with the source, then hide it and try both again."
+        ],
+        "answer": 2,
+        "why": "Comparison identifies the missing reason. A new attempt practices both, including the part that needs attention.",
+        "hint": "Find the exact gap in your answer."
+      },
+      {
+        "q": "You remember a term easily after a day. Which change tests whether it lasts longer?",
+        "options": [
+          "Read it four times now.",
+          "Try it after several more days.",
+          "Display the answer during the next check."
+        ],
+        "answer": 1,
+        "why": "A longer delay tests whether you can still retrieve it. Immediate reading and visible answers provide extra support.",
+        "hint": "Change the gap between attempts."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "An answer looks familiar once the teacher shows it. Which ability have you just demonstrated?",
+        "options": [
+          "Independent explanation",
+          "Recognition",
+          "Recall after a week"
+        ],
+        "answer": 1,
+        "why": "The visible answer helped you identify it. To show independent recall after a week, you would need to produce it after that delay."
+      },
+      {
+        "q": "Which plan spaces three attempts across a week?",
+        "options": [
+          "Answer three times during Monday breakfast.",
+          "Read once on Saturday.",
+          "Answer on Monday, Wednesday and Saturday."
+        ],
+        "answer": 2,
+        "why": "The three days create gaps between retrieval attempts. Breakfast clusters the attempts, while one reading offers no repeat."
+      },
+      {
+        "q": "You recalled a definition incorrectly. What role does checking the source play?",
+        "options": [
+          "It shows exactly what to correct before another attempt.",
+          "It guarantees permanent memory.",
+          "It tells you the perfect review date."
+        ],
+        "answer": 0,
+        "why": "Feedback identifies a mismatch. You still need practice and later checks to decide how long to wait."
+      },
+      {
+        "q": "You keep forgetting a term after a week. What adjustment makes sense?",
+        "options": [
+          "Wait a month without reviewing.",
+          "Clarify the meaning and try again after a shorter delay.",
+          "Keep the definition visible for every test."
+        ],
+        "answer": 1,
+        "why": "Understanding the term and reducing the gap make another attempt more manageable. A visible answer prevents an independent check."
+      },
+      {
+        "q": "Which question best practices explaining a reason?",
+        "options": [
+          "What are the steps in the process?",
+          "How many cards did you make?",
+          "Why can an immediate repeat feel easy?"
+        ],
+        "answer": 2,
+        "why": "A why question invites a reason, such as the answer still being fresh. The other questions ask for a sequence and a count."
+      }
+    ],
+    "summary": "Try to retrieve an idea, check it and correct it. Return after a delay, using your last attempt to decide what needs another look.",
+    "review": "After a day away, explain recognition and retrieval without notes. Create a new example of each and compare it with this lesson.",
+    "refs": [
+      [
+        "Institute of Education Sciences · Organizing Instruction and Study to Improve Student Learning",
+        "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf"
+      ]
+    ],
+    "prereqs": [
+      "curiosity"
+    ]
+  },
+  {
+    "id": "useful-notes",
+    "stage": 1,
+    "subject": "Learning How to Learn",
+    "course": "Independent study",
+    "unit": "Building memory",
+    "topic": "Effective note-taking",
+    "title": "Write notes you can study from",
+    "minutes": 11,
+    "difficulty": "Beginner",
+    "goals": [
+      "Reduce a paragraph to accurate notes that preserve important connections.",
+      "Create a question and a summary you can use to check understanding."
+    ],
+    "requires": "Read a short paragraph and put a sentence into your own words.",
+    "intro": "Your notebook has three full pages on a local election. Could you find out who was eligible to vote and why the date changed in under a minute?",
+    "sections": [
+      {
+        "title": "Choose what needs to survive",
+        "body": "Notes are a short record you make for a future purpose. Write the source and the date first so you can check details later. Decide what you want the notes to help you do. If you need to explain a decision, keep the decision, the reason and any limits on who it affects.\n\nA paraphrase expresses the same meaning in your own words. Read a small chunk, look away and say what it means. Compare your version with the original. Words like “some,” “only,” “might” and “until” can change the meaning even when everything else is right. Use quotation marks and record the source when keeping someone’s exact words.",
+        "example": "An announcement says “Because the gym is being painted, only the junior team will practice outside on Friday.” What belongs in a note about practice?",
+        "steps": [
+          "Keep the source, the team, the place, the day and the reason.",
+          "Try “Team notice — Friday outdoor practice for juniors only because of gym painting.”",
+          "Check it against the original. “All teams outside” would change who is affected."
+        ]
+      },
+      {
+        "title": "Create a side you can cover",
+        "body": "One way to organize a page comes from the Cornell system. Keep a large area for short notes and a narrower strip for cues. A cue is a prompt that helps you bring an idea to mind. Leave room at the bottom for a brief summary, a statement of the most important idea. A folded sheet works as well as two columns on a screen.\n\nWrite cues after considering the notes. A good question has a clear target and leaves out the answer. Cover the notes, answer from the cue and compare. Mark any uncertainty so you know where to go back.",
+        "example": "Your notes say a town delayed a vote for two days to allow translated ballots to arrive. Make a study page.",
+        "steps": [
+          "In the large area, record the two-day delay, the translated ballots and the original source.",
+          "In the cue strip, ask “How long was the delay, and why was it needed?”",
+          "At the bottom, sum up the link. The town changed the schedule to make translated voting materials available.",
+          "Hide both the notes and the summary. If you remember the length alone, revisit the reason."
+        ]
+      }
+    ],
+    "apply": "Choose a notice, recipe or paragraph. Make a two-column page with three short notes and two questions. Ask someone to read your notes and point out anything they cannot trace back to the original.",
+    "mistake": "The shortest note can lose a condition. “Closed” is misleading when the source says “closed on Sundays in winter.” Save enough context to act correctly.",
+    "practice": [
+      {
+        "q": "A notice reads “The pool may reopen on Tuesday if repairs finish.” Which note keeps the meaning?",
+        "options": [
+          "Pool definitely open Tuesday",
+          "Repairs finished Tuesday",
+          "Possible Tuesday reopening if repairs end"
+        ],
+        "answer": 2,
+        "why": "The reopening depends on repairs. The other versions invent certainty or a completed repair.",
+        "hint": "Circle the words that describe uncertainty."
+      },
+      {
+        "q": "You need to remember why a bridge closed. Which cue best tests that?",
+        "options": [
+          "Was the bridge closed because of the flood?",
+          "What caused the bridge closure?",
+          "What color was the bridge?"
+        ],
+        "answer": 1,
+        "why": "Asking what caused the closure makes you supply the reason. Mentioning a flood suggests an answer, and color addresses a different goal.",
+        "hint": "Make yourself produce the reason."
+      },
+      {
+        "q": "You keep a speaker’s exact sentence. How should it appear in your notes?",
+        "options": [
+          "Inside quotation marks with the speaker and source recorded",
+          "As an idea you invented",
+          "With its source removed to save space"
+        ],
+        "answer": 0,
+        "why": "Quotation marks flag exact language. Recording the source lets you verify it and credit the speaker.",
+        "hint": "How would a future reader know who said it?"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Why write down a source alongside a note?",
+        "options": [
+          "To locate and verify the original later",
+          "To make every statement from it true",
+          "To replace the need for a cue"
+        ],
+        "answer": 0,
+        "why": "A source provides a route back to the material. It can still contain mistakes, and a cue has a separate job."
+      },
+      {
+        "q": "A speaker says “Some trees lost branches.” Which paraphrase is faithful?",
+        "options": [
+          "Every tree lost branches.",
+          "Some trees fell over.",
+          "A number of trees lost branches."
+        ],
+        "answer": 2,
+        "why": "The speaker describes branch loss in some trees. “Every” changes the number and falling over changes the event."
+      },
+      {
+        "q": "Where would a recall question go on the two-column page?",
+        "options": [
+          "Under the hidden answer",
+          "In the narrow cue strip",
+          "Only in the source title"
+        ],
+        "answer": 1,
+        "why": "The strip remains visible while you cover the answer. A hidden cue cannot guide the attempt, and a title simply identifies the source."
+      },
+      {
+        "q": "Your goal is to explain a new bus schedule. Which pair matters most?",
+        "options": [
+          "The driver’s name and favorite meal",
+          "The paper size and font",
+          "What changed and what prompted the change"
+        ],
+        "answer": 2,
+        "why": "The change and its reason support an explanation. The other details leave the schedule unexplained."
+      },
+      {
+        "q": "After giving an answer from your cue, what should you do?",
+        "options": [
+          "Compare with the covered notes and mark missing ideas.",
+          "Score based on how quickly you spoke.",
+          "Assume a confident answer is accurate."
+        ],
+        "answer": 0,
+        "why": "Checking against the source of the cue exposes missing ideas. Speed and confidence alone do little to establish accuracy."
+      }
+    ],
+    "summary": "Keep sources, conditions and important relationships. Add questions you can answer with the notes covered, then check the details.",
+    "review": "Tomorrow, try your two questions. Edit one note that failed to give you enough information to check an answer.",
+    "refs": [
+      [
+        "Cornell Learning Strategies Center · The Cornell Note-taking System",
+        "https://lsc.cornell.edu/notes.html"
+      ],
+      [
+        "Institute of Education Sciences · Organizing Instruction and Study to Improve Student Learning",
+        "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf"
+      ]
+    ],
+    "prereqs": [
+      "recall"
+    ]
+  },
+  {
+    "id": "study-plan",
+    "stage": 1,
+    "subject": "Learning How to Learn",
+    "course": "Independent study",
+    "unit": "Directing your study",
+    "topic": "Study planning and concentration",
+    "title": "Plan a focused study session",
+    "minutes": 10,
+    "difficulty": "Beginner",
+    "goals": [
+      "Turn a broad goal into a task with a clear finish.",
+      "Choose a way to protect attention and return to the task after an interruption."
+    ],
+    "requires": "Add and subtract small whole numbers to plan time in minutes.",
+    "intro": "You have a short gap before dinner. “Study history” could fill ten minutes or ten hours. How will you know what to do first and when to stop?",
+    "sections": [
+      {
+        "title": "Plan backward from a small result",
+        "body": "A study goal describes something you want to be able to do. A task is an action you can take toward it. A check is the evidence you will use to see whether the action worked. Work backward from the check to find the materials and time you need.\n\nPick a start you will recognize, such as the end of lunch. Reserve time for interruptions, breaks and checking. If the result is too large for the time, split it. A smaller finished step gives you a place to begin next time.",
+        "example": "You have 20 minutes to prepare for a discussion about two letters.",
+        "steps": [
+          "Choose the result. Explain one difference between the two writers using a phrase from each.",
+          "Set aside 10 minutes to read and mark the phrases, 5 to explain the difference aloud and 3 to check the wording.",
+          "Keep the remaining 2 minutes for a pause or a delay. If one letter takes longer, mark where to restart."
+        ]
+      },
+      {
+        "title": "Give your attention one job",
+        "body": "Concentration means keeping your attention on the activity you chose. A distraction is anything that pulls it away. Some distractions come from your space, like an unrelated tab. Others come from thoughts, like remembering a task for tomorrow.\n\nChange one thing you control. Put unrelated work aside, keep a scrap of paper for reminders or find a quieter spot when possible. Decide when to pause. Before leaving, write the next small action. This makes the return easier because you have already made the first decision.",
+        "example": "Halfway through reading, you remember you need to find a book for tomorrow.",
+        "steps": [
+          "Write “Find book after reading” on a spare line. Now the reminder has a place.",
+          "Return to the last sentence you understood. If you need a pause, mark that sentence and take one.",
+          "Use a specific restart note such as “Compare the greetings in both letters.”"
+        ]
+      }
+    ],
+    "apply": "Plan one short session around your actual day. Write a start, a task, a check, a break and a restart note. Afterwards, compare the time needed with your estimate and adjust the next plan.",
+    "mistake": "A timer measures elapsed time. To find out what you learned during that time, try a question, an explanation or a new example.",
+    "practice": [
+      {
+        "q": "Which goal has a clear finish?",
+        "options": [
+          "Study more.",
+          "Explain two causes of the strike from memory.",
+          "Get better at history."
+        ],
+        "answer": 1,
+        "why": "Two causes and a memory check give a visible finish. The other goals leave both the task and the check open.",
+        "hint": "Imagine someone watching you finish."
+      },
+      {
+        "q": "Your session is 15 minutes. Reading needs 9 minutes and checking needs 4. How much time remains?",
+        "options": [
+          "2 minutes",
+          "6 minutes",
+          "4 minutes"
+        ],
+        "answer": 0,
+        "why": "The first two tasks use 13 minutes together. Subtract that from 15. Six minutes would ignore the check.",
+        "hint": "Add the planned tasks before subtracting."
+      },
+      {
+        "q": "You keep thinking about another assignment due next week. Which action protects the current task?",
+        "options": [
+          "Open both assignments and switch after each sentence.",
+          "Try to keep both deadlines in mind as you read.",
+          "Write a reminder and return to the current paragraph."
+        ],
+        "answer": 2,
+        "why": "A reminder preserves the future task and makes room to focus on the present one. Switching repeatedly splits your attention.",
+        "hint": "Give the thought a place to wait."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which item is a check on learning?",
+        "options": [
+          "Set a timer.",
+          "Find a pencil.",
+          "Draw the parts from memory and compare with a diagram."
+        ],
+        "answer": 2,
+        "why": "A drawing gives you evidence of understanding when compared with the diagram. The other actions prepare the session."
+      },
+      {
+        "q": "You have ten minutes for a task that normally takes forty. What is a useful first move?",
+        "options": [
+          "Skip the check and assume you know it.",
+          "Choose one small part you can finish and check.",
+          "Promise to complete the entire task in the same way."
+        ],
+        "answer": 1,
+        "why": "A smaller scope preserves time for checking. The original task still needs more time than you have."
+      },
+      {
+        "q": "Which restart note gives the clearest next action?",
+        "options": [
+          "Read paragraph three and circle the reason for the move.",
+          "Keep going.",
+          "Study."
+        ],
+        "answer": 0,
+        "why": "The paragraph and target tell you where to look and what to do. The shorter reminders leave those decisions open."
+      },
+      {
+        "q": "Unrelated videos in another tab keep pulling your attention away. What change addresses that distraction most directly?",
+        "options": [
+          "Make a longer reading list.",
+          "Change your pen color.",
+          "Close the video tab while you read."
+        ],
+        "answer": 2,
+        "why": "Closing the tab removes the competing activity. A longer list and a different pen leave the distraction in place."
+      },
+      {
+        "q": "Reading took twice as long as expected today. What can that information improve?",
+        "options": [
+          "How clearly the letter makes its point",
+          "The amount of reading planned for the next session",
+          "Whether your interpretation is accurate"
+        ],
+        "answer": 1,
+        "why": "Actual reading time helps estimate future work. You would need to check meaning and evidence separately to judge clarity and accuracy."
+      }
+    ],
+    "summary": "Give the session a start, a small result and a check. Plan a pause and leave a clear instruction for getting back into the work.",
+    "review": "At the end of your next session, write what you can now do. Use that result to set the following session’s first task.",
+    "refs": [
+      [
+        "Cornell Learning Strategies Center · Guidelines for Creating a Study Schedule",
+        "https://lsc.cornell.edu/how-to-study/studying-for-and-taking-exams/guidelines-for-creating-a-study-schedule/"
+      ],
+      [
+        "Education Endowment Foundation · Metacognition and self-regulation",
+        "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation/"
+      ]
+    ],
+    "prereqs": [
+      "useful-notes"
+    ]
+  },
+  {
+    "id": "reflection",
+    "stage": 1,
+    "subject": "Learning How to Learn",
+    "course": "Independent study",
+    "unit": "Directing your study",
+    "topic": "Reflection and independent learning",
+    "title": "Use mistakes to choose your next step",
+    "minutes": 11,
+    "difficulty": "Beginner",
+    "goals": [
+      "Identify exactly where an attempt went off track.",
+      "Choose a change and test it on a fresh example."
+    ],
+    "requires": "Have a short piece of work you can check against an example, a text or feedback.",
+    "intro": "You missed two questions. One asked for a date you forgot. The other asked for a cause, and you supplied a date. Should you study both mistakes in the same way?",
+    "sections": [
+      {
+        "title": "Locate the gap",
+        "body": "Reflection means looking back at what you did to guide a future choice. Keep three pieces together, the question, your attempt and a reliable way to check it. Find the first place where the work stops meeting the goal.\n\nA missing fact, a misunderstood instruction and a missed step can lead to the same score. They call for different kinds of practice. If the fact is missing, retrieve it after a delay. If the instruction is unclear, say what it asks in simpler words. If a step went missing, walk through a model and mark that step.",
+        "example": "The question asks “Why did the market move?” You answer “In May.” The text says the old square flooded in May.",
+        "steps": [
+          "The word “why” asks for a cause. “In May” answers when.",
+          "You remembered the date accurately. The mismatch began when you chose which detail to give.",
+          "Restate the task as “Give the reason.” The market moved because the old square flooded."
+        ]
+      },
+      {
+        "title": "Try a change and test it",
+        "body": "Independent learning means making decisions about your learning and knowing when to seek help. Plan an approach, notice how it is working and judge it against the goal afterward. Change one thing you can describe so the result is easier to interpret.\n\nA fresh task that calls for the same skill helps you check whether you can use the idea in a new setting. If you remain stuck, show someone your attempt and the exact point of confusion. Their explanation is something you can try out on the next example.",
+        "example": "How could you check whether restating a question helps you find the right detail?",
+        "steps": [
+          "Find a new sentence. “The match began late because a wheel broke on the team bus.”",
+          "Before answering “Why was the match delayed?” write “I need a cause.”",
+          "Answer with the broken wheel. Check it against the sentence, then try a question about time to see whether you can switch tasks.",
+          "Record what worked and what still takes effort. A single success is a reason to try again on a second passage."
+        ]
+      }
+    ],
+    "apply": "Take one corrected exercise. Write four lines covering the goal, the first mismatch, one change and the result on a different example. If you still need help, use the first two lines to frame your question.",
+    "mistake": "“I am bad at this” gives you no step to test. “I gave a date when the question asked for a cause” points directly to something you can practice.",
+    "practice": [
+      {
+        "q": "A question asks where the train stopped. You answer “at noon.” What was the mismatch?",
+        "options": [
+          "You supplied time when asked for place.",
+          "You gave the wrong reason.",
+          "You needed a longer time phrase."
+        ],
+        "answer": 0,
+        "why": "“Where” requests a place. Noon describes time, so adding more time details would leave the gap.",
+        "hint": "Restate the question in one word."
+      },
+      {
+        "q": "You skip the same step in each example. Which change targets the problem?",
+        "options": [
+          "Memorize only the final answers.",
+          "Choose an unrelated topic.",
+          "Mark the missing step in a worked solution and try a similar task."
+        ],
+        "answer": 2,
+        "why": "A model shows where the step belongs. A fresh attempt checks whether you can include it yourself.",
+        "hint": "Choose a change tied to the first mismatch."
+      },
+      {
+        "q": "Which request gives a helper useful evidence?",
+        "options": [
+          "“Do it for me.”",
+          "“I found the two dates. How can I tell which one marks the start?”",
+          "“Which chapter should I study again?”"
+        ],
+        "answer": 1,
+        "why": "Naming the work already done and the remaining choice lets the helper focus the explanation.",
+        "hint": "Include your attempt and the decision you face."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Two exercises have the same score. What information helps choose the next practice?",
+        "options": [
+          "The average number of words on each page",
+          "The order of names on the class score sheet",
+          "The first mismatch in each attempt"
+        ],
+        "answer": 2,
+        "why": "The location and kind of error suggest specific changes. Neither page length nor a class list identifies the cause of the errors."
+      },
+      {
+        "q": "You copied a corrected answer successfully. How could you check independent use of the skill?",
+        "options": [
+          "Copy the same answer again.",
+          "Try a new example on your own and verify it.",
+          "Read only the score."
+        ],
+        "answer": 1,
+        "why": "A new situation requires applying the idea. The copy and the score leave that ability untested."
+      },
+      {
+        "q": "A missing fact caused your error. Which action directly practices remembering it?",
+        "options": [
+          "Study it, then try to recall it later and check.",
+          "Underline the command word only.",
+          "Rewrite the question in larger letters."
+        ],
+        "answer": 0,
+        "why": "Delayed recall targets a missing fact. The other actions address the wording or appearance of the question."
+      },
+      {
+        "q": "Why try changing one part of your approach at a time?",
+        "options": [
+          "It is easier to tell which change may have helped.",
+          "It guarantees success.",
+          "It removes the need to compare results."
+        ],
+        "answer": 0,
+        "why": "Fewer simultaneous changes make interpretation easier. You still need evidence from the new attempt."
+      },
+      {
+        "q": "Which behavior shows independent learning?",
+        "options": [
+          "Avoid every source of feedback.",
+          "Let someone else complete each attempt.",
+          "Ask about the exact sticking point and apply the advice to a fresh task."
+        ],
+        "answer": 2,
+        "why": "Choosing help and checking its usefulness are active decisions. Avoiding feedback or outsourcing the task removes chances to learn."
+      }
+    ],
+    "summary": "Find the first gap between the goal and the attempt. Choose a change that fits it, then check the result on fresh work.",
+    "review": "In two days, revisit your four lines. Try the same skill in a different subject and record what carries over.",
+    "refs": [
+      [
+        "Education Endowment Foundation · Metacognition and self-regulation",
+        "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation/"
+      ],
+      [
+        "Institute of Education Sciences · Organizing Instruction and Study to Improve Student Learning",
+        "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf"
+      ]
+    ],
+    "prereqs": [
+      "study-plan"
+    ]
+  },
+  {
+    "id": "context-clues",
+    "stage": 1,
+    "subject": "Reading Comprehension",
+    "course": "Reading closely",
+    "unit": "Words and ideas",
+    "topic": "Vocabulary and context clues",
+    "title": "Find a word’s meaning in context",
+    "minutes": 11,
+    "difficulty": "Beginner",
+    "goals": [
+      "Use a definition, contrast or example to suggest a meaning.",
+      "Check a possible meaning against the whole passage."
+    ],
+    "requires": "Read a short sentence and recognize familiar everyday words.",
+    "intro": "“A bat flew out of the shed.” You probably pictured an animal. Which word kept you from picturing a piece of sports equipment?",
+    "sections": [
+      {
+        "title": "Look on both sides of the word",
+        "body": "Vocabulary is the collection of words you understand or use. Context means the words and situation around a word. A context clue is a detail that helps you choose a meaning that fits this particular use. “Flew” and “out of the shed” make an animal a likely reading of “bat.”\n\nStart by reading one sentence on each side. An author may give a definition, a direct explanation of a word. Two commas sometimes surround the explanation. An example gives a member of a group. A contrast puts unlike things side by side, often using “but” or “unlike.” See which kind of help the writer offers.",
+        "example": "“The audience fell silent for the finale, the last part of the concert. When it ended, everyone stood.” What does “finale” mean?",
+        "steps": [
+          "Look just after the comma. “The last part of the concert” explains the unfamiliar word.",
+          "Replace “finale” with “last part.” The audience grew quiet for the last part and stood when it ended.",
+          "The next sentence fits that order. The clue gives a direct definition."
+        ]
+      },
+      {
+        "title": "Test how much the clues tell you",
+        "body": "A useful guess is often approximate. Replace the word with a simple phrase and reread. The new wording should make sense in the sentence and fit later details. Check the level of detail too. A clue may tell you what group something belongs to without naming its exact features.\n\nIf several meanings still fit, keep the question open. Look in a glossary, a list of words and meanings supplied with a text, or a dictionary. When several meanings are listed, compare their examples with the situation you are reading about.",
+        "example": "“Unlike the noisy lobby, the gallery was hushed. I could hear the tick of my watch.” Could “hushed” mean “crowded”?",
+        "steps": [
+          "“Unlike” signals a contrast. The writer describes the lobby by its sound.",
+          "Try “quiet.” A quiet room explains why the ticking was easy to hear.",
+          "A crowd could be quiet too, but the sentence gives no head count. Sound has stronger support than crowd size."
+        ]
+      }
+    ],
+    "apply": "Find a word you have seen in two settings, such as “pitch” or “match.” Write a sentence for each meaning. Trade sentences with someone and ask them to underline the clue they used.",
+    "mistake": "The first meaning in a dictionary can be wrong for the sentence. Substitute it and check the details before deciding.",
+    "practice": [
+      {
+        "q": "“The path was narrow, but the square was spacious enough for a whole parade.” Which meaning fits “spacious”?",
+        "options": [
+          "Empty",
+          "Steep",
+          "Roomy"
+        ],
+        "answer": 2,
+        "why": "The contrast with a narrow path and room for a parade point to lots of space. No clue says the square was empty or on a slope.",
+        "hint": "Find the size clue after “but.”"
+      },
+      {
+        "q": "“The editor wrote a brief, or short, note.” Which words explain “brief”?",
+        "options": [
+          "or short",
+          "the editor",
+          "a note"
+        ],
+        "answer": 0,
+        "why": "“Or short” restates the adjective directly. The editor and the note identify the writer and the object.",
+        "hint": "Look between the commas."
+      },
+      {
+        "q": "“They packed tools such as a wrench and a mallet.” You know only the word “tools.” What can you safely conclude about a mallet?",
+        "options": [
+          "It is exactly ten inches long.",
+          "It is a tool.",
+          "It has a metal head."
+        ],
+        "answer": 1,
+        "why": "“Such as” introduces examples of tools. The sentence gives no measurements or material.",
+        "hint": "What category comes before the examples?"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "“We asked for the bill after eating lunch.” Which meaning of “bill” fits best?",
+        "options": [
+          "A bird’s beak",
+          "A request for payment",
+          "A proposed law"
+        ],
+        "answer": 1,
+        "why": "Asking for a bill after a meal suggests payment. Birds and lawmaking have no supporting details here."
+      },
+      {
+        "q": "“A duet, a piece for two performers, ended the show.” Which clue type explains “duet”?",
+        "options": [
+          "A direct definition",
+          "A contrast",
+          "A list of unrelated events"
+        ],
+        "answer": 0,
+        "why": "The phrase between commas tells you the meaning directly. Nothing is being contrasted."
+      },
+      {
+        "q": "“Unlike my restless brother, I was content to sit still.” What does “restless” suggest?",
+        "options": [
+          "Being older",
+          "Feeling sleepy",
+          "Finding it hard to keep still"
+        ],
+        "answer": 2,
+        "why": "“Unlike” sets the brother against someone happy to sit still. Age and sleep have no direct link to that contrast."
+      },
+      {
+        "q": "“Jo picked up the dax.” No other details appear. What should a careful reader do?",
+        "options": [
+          "Look for a definition or more context.",
+          "Decide it is a blue pen.",
+          "Assume it is a meal."
+        ],
+        "answer": 0,
+        "why": "Picking something up leaves many possibilities open. A definition or more evidence is needed for a specific meaning."
+      },
+      {
+        "q": "“The team will present its design to a judge.” Which replacement for “present” keeps the meaning in this sentence?",
+        "options": [
+          "Gift",
+          "Current",
+          "Show"
+        ],
+        "answer": 2,
+        "why": "The team will do something with its design in front of a judge. “Show” describes that action. The other meanings of “present” do different jobs."
+      }
+    ],
+    "summary": "Use nearby definitions, examples and contrasts to suggest a meaning. Test it in the passage and keep uncertainty when the clues run out.",
+    "review": "Tomorrow, cover a familiar word in a paragraph. Predict a replacement and identify the exact words that helped you choose.",
+    "refs": [
+      [
+        "Reading Rockets · Teaching Vocabulary",
+        "https://www.readingrockets.org/topics/vocabulary/articles/teaching-vocabulary"
+      ],
+      [
+        "Reading Rockets · Building Background Knowledge",
+        "https://www.readingrockets.org/topics/background-knowledge/articles/building-background-knowledge"
+      ]
+    ],
+    "prereqs": []
+  },
+  {
+    "id": "main-idea",
+    "stage": 1,
+    "subject": "Reading Comprehension",
+    "course": "Reading closely",
+    "unit": "Words and ideas",
+    "topic": "Main ideas and supporting details",
+    "title": "Find the point of a paragraph",
+    "minutes": 12,
+    "difficulty": "Beginner",
+    "goals": [
+      "Distinguish a topic from the main idea.",
+      "Identify the details that best support a proposed main idea."
+    ],
+    "requires": "Read several related sentences and explain what one sentence says.",
+    "intro": "“The library moved the return box outside. It added a morning pickup before the doors open. Readers can now drop off books on the way to work.” If you could keep just one sentence about this paragraph, what would it say?",
+    "sections": [
+      {
+        "title": "Name the subject, then say what changed",
+        "body": "The topic is who or what a passage is about. It often fits in a few words. A main idea is the most important point the writer makes about that topic. State it as a sentence. It should account for the important parts of the passage without adding claims the passage cannot support.\n\nLook for repeated people, places or objects, even when the writer uses different names for them. Ask what connects the actions. Sometimes the writer states the point near the end. Sometimes you need to put it together yourself.",
+        "example": "What main idea connects the library changes in the opening paragraph?",
+        "steps": [
+          "The box, pickup and drop-off all concern returning library books. That is the topic.",
+          "The outdoor location and early collection make a return possible before opening time.",
+          "Try “The library made it easier to return books early.” It connects both changes and explains the benefit to readers."
+        ]
+      },
+      {
+        "title": "Give each detail a job",
+        "body": "A supporting detail is a fact, reason or example that helps explain the main idea. Test a proposed main idea by asking how each important detail supports it. If your sentence leaves out a major change, it may be too narrow. If it makes a claim about every place or time, it may be too broad.\n\nA memorable detail can be less important than a quiet one. Try removing a detail. If the central explanation still works, you may be able to leave that detail out of a short account.",
+        "example": "“The theater added captions for the songs and printed programs in large type. Its entrance has a blue door. Ushers now offer audio descriptions of the stage.” What point fits most details?",
+        "steps": [
+          "Captions display words. Large type makes print easier to see. Audio descriptions put visual action into words.",
+          "A shared point is that the theater offers more ways to follow a performance.",
+          "The door color is accurate but adds little to that explanation. “The theater prints bigger programs” misses the other changes."
+        ]
+      }
+    ],
+    "apply": "Take a school or community announcement. Write the topic in three words or fewer and the main idea in one sentence. Underline two details and explain what each adds.",
+    "mistake": "The first sentence may be an example, a question or a scene. Test it against the whole paragraph before treating it as the central point.",
+    "practice": [
+      {
+        "q": "“Volunteers cleared the path, repaired the steps and replaced a missing sign.” Which choice names only the topic?",
+        "options": [
+          "Volunteers improved a trail.",
+          "Trail repairs",
+          "A sign was replaced."
+        ],
+        "answer": 1,
+        "why": "“Trail repairs” names the subject. The other choices state a point or a detail about it.",
+        "hint": "Find a name for the subject without a statement."
+      },
+      {
+        "q": "“The bus now stops at the clinic and the market. Both places used to require a long walk.” Which main idea fits?",
+        "options": [
+          "The market has the lowest prices.",
+          "All travel is easy now.",
+          "New stops give riders easier access to two destinations."
+        ],
+        "answer": 2,
+        "why": "Both stops shorten the walk. Prices never appear, and two destinations tell us little about all travel.",
+        "hint": "Cover both stops without going beyond the passage."
+      },
+      {
+        "q": "Which detail best supports “The park gives visitors more places to rest”?",
+        "options": [
+          "Workers added benches along the path.",
+          "The fence is green.",
+          "The park opened in April."
+        ],
+        "answer": 0,
+        "why": "A bench is somewhere to rest. Color and opening month do not explain the change in resting places.",
+        "hint": "Ask what visitors can now do."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which choice states a main idea?",
+        "options": [
+          "The team shared equipment to lower costs.",
+          "Team equipment",
+          "Costs"
+        ],
+        "answer": 0,
+        "why": "The sentence links an action to its purpose. The shorter phrases name subjects only."
+      },
+      {
+        "q": "“The café marked dairy ingredients on menus. It also listed nuts in each dish.” Which point covers both details?",
+        "options": [
+          "The café stopped using nuts.",
+          "The café marked dairy only.",
+          "The café gives diners more information about ingredients."
+        ],
+        "answer": 2,
+        "why": "Both details describe ingredient information. Listing nuts does not say they were removed, and dairy alone misses one change."
+      },
+      {
+        "q": "A paragraph explains how a class reduced paper use. Which detail contributes least?",
+        "options": [
+          "Students wrote on both sides.",
+          "The classroom has three windows.",
+          "Teachers shared digital handouts."
+        ],
+        "answer": 1,
+        "why": "Window count has no stated connection to paper. Reusing sides and sharing digital copies both explain lower paper use."
+      },
+      {
+        "q": "“One school tested longer lunches on Fridays.” Which claim stretches beyond that evidence?",
+        "options": [
+          "One school tried a change.",
+          "Every school now has longer lunches every day.",
+          "The test involved Fridays."
+        ],
+        "answer": 1,
+        "why": "“Every school” and “every day” extend the claim beyond a single school and the specified day."
+      },
+      {
+        "q": "Your main idea covers a new ticket booth. Most of the paragraph also describes online and phone booking. What revision includes all three?",
+        "options": [
+          "The booth sells tickets.",
+          "Phones have screens.",
+          "The venue expanded ways to buy tickets."
+        ],
+        "answer": 2,
+        "why": "Ticket buying connects the booth, website and phone line. A booth alone leaves out two methods, and a screen says little about booking."
+      }
+    ],
+    "summary": "Name the topic. State the writer’s main point about it. Check that the most important details fit and that your sentence stays within the evidence.",
+    "review": "Read a new paragraph. Write a main idea that is too narrow on purpose, then add just enough to include a second important detail.",
+    "refs": [
+      [
+        "Institute of Education Sciences · Providing Reading Interventions for Students in Grades 4–9, recommendation 3",
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC-practice-guide-reading-intervention-full-text.pdf#page=54"
+      ],
+      [
+        "Reading Rockets · Key Comprehension Strategies to Teach",
+        "https://www.readingrockets.org/topics/comprehension/articles/key-comprehension-strategies-teach"
+      ]
+    ],
+    "prereqs": [
+      "context-clues"
+    ]
+  },
+  {
+    "id": "summaries",
+    "stage": 1,
+    "subject": "Reading Comprehension",
+    "course": "Reading closely",
+    "unit": "Words and ideas",
+    "topic": "Summarization",
+    "title": "Write a short, faithful summary",
+    "minutes": 13,
+    "difficulty": "Beginner",
+    "goals": [
+      "Combine the main points of two short paragraphs.",
+      "Check a summary for missing limits, changed meaning and added opinions."
+    ],
+    "requires": "Identify a main idea and supporting details in a short paragraph.",
+    "intro": "Your friend missed a meeting and has time for two sentences. You have a page of notes. Which details would change what your friend understands or does next?",
+    "sections": [
+      {
+        "title": "Keep the structure of the idea",
+        "body": "A summary is a shorter account of the central ideas in your own words. Begin with a small section. Identify who or what it concerns and what matters about that subject. Repeat for the next section. Then look for a link, such as a problem followed by a response or a proposal followed by a decision.\n\nYou can often group similar examples under a single description. Keep a detail when it explains a cause, changes the outcome or limits the scope. A list of tiny details can take up the space you need for the main connection.",
+        "example": "“On Monday, the music club found eight broken stands. Some leaned to one side, and others could barely hold a sheet.\n\nOn Tuesday, volunteers repaired six. The club borrowed two stands so rehearsal could go ahead.” Summarize both paragraphs.",
+        "steps": [
+          "The first paragraph gives the problem. Eight music stands were broken. The kinds of damage are examples.",
+          "The second gives a solution. Repairs covered six stands and borrowing covered the remaining two.",
+          "Connect them. “The club could rehearse despite eight broken stands because volunteers fixed six and the club borrowed two.”"
+        ]
+      },
+      {
+        "title": "Check what changed in the retelling",
+        "body": "Set the original aside while you draft. Use your own phrasing to connect the big ideas. Then bring the source back. Check every statement in your version against it. Did a possibility become a fact? Did “after” turn into “because”? Did you add praise, blame or a prediction?\n\nThe word “after” tells you about timing. “Because” names a cause and needs evidence. Keep the author’s degree of certainty. When sharing a summary of someone else’s work, identify the source so readers know where the ideas came from.",
+        "example": "Text from a council notice reads “After a trial at one stop, the council may add more shelters.” A student writes “The brilliant trial convinced the council to build shelters everywhere.” What needs repair?",
+        "steps": [
+          "Remove “brilliant.” That is the student’s opinion.",
+          "Restore “may.” The decision is still open. “Everywhere” also goes beyond “more.”",
+          "“Convinced” gives the trial a causal role the notice does not establish. Try “A council notice says more shelters are possible following a one-stop trial.”"
+        ]
+      }
+    ],
+    "apply": "Write a two-sentence account of a public announcement. Give it to someone along with the original. Ask which words in your version they can verify and whether they missed any condition that affects them.",
+    "mistake": "Changing a few words in every sentence can leave an account almost as long as the source. First select the ideas worth keeping, then write the shorter account.",
+    "practice": [
+      {
+        "q": "“Sam packed a wrench, a saw and a drill for the repair.” Which phrase condenses the list accurately?",
+        "options": [
+          "food for the trip",
+          "all the tools in the shop",
+          "tools for the repair"
+        ],
+        "answer": 2,
+        "why": "The objects are repair tools. The passage says nothing about food or the shop’s entire supply.",
+        "hint": "Find a category that covers each item."
+      },
+      {
+        "q": "“Some classes may move outdoors.” Which version preserves both limits?",
+        "options": [
+          "Outdoor lessons are possible for a portion of the classes.",
+          "Every lesson will be outside.",
+          "The classes moved outside yesterday."
+        ],
+        "answer": 0,
+        "why": "“A portion” keeps the limit on classes and “possible” keeps the uncertainty. The other versions turn a possibility into a settled event.",
+        "hint": "Protect “some” and “may.”"
+      },
+      {
+        "q": "“The library opened a second desk. Waits became shorter afterward.” Which version stays closest to the evidence?",
+        "options": [
+          "The desk was the only reason waits fell.",
+          "Waits fell after another desk opened.",
+          "The desk never opened."
+        ],
+        "answer": 1,
+        "why": "The two events occur in that order. The passage gives no proof of a sole cause, and it says the desk opened.",
+        "hint": "Distinguish time from cause."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What helps most when combining two related paragraphs into a short summary?",
+        "options": [
+          "Copy the longest sentence from each.",
+          "Identify each main point and ask how they connect.",
+          "Choose the most surprising detail from each."
+        ],
+        "answer": 1,
+        "why": "Joining the main points preserves the relation between the paragraphs. A long sentence or a surprising detail can miss that link."
+      },
+      {
+        "q": "“The garden lacked water. Neighbors brought barrels of rainwater so the plants could be watered.” Which summary keeps the problem and response?",
+        "options": [
+          "There was a garden.",
+          "The garden won a prize for its barrels.",
+          "Neighbors supplied rainwater to address a shortage in the garden."
+        ],
+        "answer": 2,
+        "why": "The shortage and the supply both matter. The shortest answer loses the problem, and the prize is invented."
+      },
+      {
+        "q": "“The club voted to delay the trip.” Which word adds a judgment in “The club wisely voted to postpone the trip”?",
+        "options": [
+          "wisely",
+          "club",
+          "postpone"
+        ],
+        "answer": 0,
+        "why": "“Wisely” praises the decision. The club is in the source and “postpone” restates “delay.”"
+      },
+      {
+        "q": "A report says the trial involved one class. Your summary says it involved the whole school. What changed?",
+        "options": [
+          "The time when the trial began",
+          "The order in which the trial took place",
+          "The scope of the trial"
+        ],
+        "answer": 2,
+        "why": "The group has expanded from one class to a school. The timing stays the same. This changes the meaning even if all other details remain the same."
+      },
+      {
+        "q": "What final check best protects accuracy?",
+        "options": [
+          "Compare each claim with the source and look for missing conditions.",
+          "Make every sentence exactly ten words.",
+          "Add a dramatic ending."
+        ],
+        "answer": 0,
+        "why": "Checking claims and conditions protects meaning. A fixed length or invented ending can distort the source."
+      }
+    ],
+    "summary": "Find the central points, preserve their relationship and use your own words. Check the result against the original for certainty, scope and added judgment.",
+    "review": "Tomorrow, shorten your two-sentence account to one. Name one detail you removed and explain whether losing it changed the meaning.",
+    "refs": [
+      [
+        "Reading Rockets · Key Comprehension Strategies to Teach",
+        "https://www.readingrockets.org/topics/comprehension/articles/key-comprehension-strategies-teach"
+      ],
+      [
+        "Institute of Education Sciences · Providing Reading Interventions for Students in Grades 4–9, recommendation 3",
+        "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC-practice-guide-reading-intervention-full-text.pdf#page=54"
+      ]
+    ],
+    "prereqs": [
+      "main-idea"
+    ]
+  },
+  {
+    "id": "inference",
+    "stage": 1,
+    "subject": "Reading Comprehension",
+    "course": "Reading closely",
+    "unit": "Checking interpretations",
+    "topic": "Inference and evidence",
+    "title": "Read between the lines with evidence",
+    "minutes": 12,
+    "difficulty": "Beginner",
+    "goals": [
+      "Distinguish a stated fact from an inference.",
+      "Connect clues to a conclusion and adjust your confidence when new details appear."
+    ],
+    "requires": "Identify a detail in a short passage and restate it.",
+    "intro": "“Nia checks the clock again. Her suitcase stands beside the front door. A car horn sounds and she grabs the handle.” Do we know where Nia is going? What do we have good reason to think?",
+    "sections": [
+      {
+        "title": "Connect a clue to something you know",
+        "body": "An explicit detail appears directly in the text. An inference is a conclusion you draw by combining details with background knowledge, things you already know about how the world often works. The detail becomes evidence for your inference when you explain the connection.\n\nTry writing a sentence with “because.” After that word, give a specific clue and explain why it matters. A reader should be able to look back, find the clue and understand the link even if they suggest another explanation.",
+        "example": "What does the opening passage suggest about Nia’s plans?",
+        "steps": [
+          "She grabs a suitcase handle when a horn sounds. The suitcase is already beside the door.",
+          "People often put bags by an exit when preparing to leave. A horn can signal an arriving ride.",
+          "Nia is probably getting ready to leave. We have evidence for that general conclusion. No line names an airport or a destination."
+        ]
+      },
+      {
+        "title": "Test another explanation",
+        "body": "One clue can fit several stories. A strong inference accounts for multiple details with few extra assumptions. An assumption is something you accept for the moment even though the passage has yet to establish it. Ask whether a different explanation would fit as well.\n\nUse words such as “may” or “probably” when the evidence leaves room. If the writer later adds a conflicting detail, revise your conclusion. That is part of following a story carefully.",
+        "example": "“Ari tucked a medal in a drawer and turned away from the team photo.” A friend thinks Ari is disappointed. Later we read “The surprise party guests were nearly at the door. Ari hid the last clue.”",
+        "steps": [
+          "Turning away and hiding a medal might suggest disappointment, but they could have other causes.",
+          "The party and the hidden clue give a new reason for putting things away.",
+          "Concealing evidence of a surprise now fits better. Ari’s exact feelings remain open."
+        ]
+      }
+    ],
+    "apply": "Choose two lines from a story. Write one thing they state, one conclusion they suggest and one detail you would need before making a stronger claim.",
+    "mistake": "Your own experience can suggest a possibility. If a character folds their arms, they could be cold, comfortable or annoyed. Look for details in that particular scene before choosing.",
+    "practice": [
+      {
+        "q": "“Rain taps the glass. Sal sets a bucket under a wet patch on the ceiling.” Which detail is stated directly?",
+        "options": [
+          "Sal places a bucket under a wet patch.",
+          "The roof needs replacement.",
+          "The upstairs neighbor has a broken pipe."
+        ],
+        "answer": 0,
+        "why": "The bucket appears in the sentence. The cause and cost of the wet patch remain open.",
+        "hint": "Which idea could you underline in the passage?"
+      },
+      {
+        "q": "“Each time the coach looked up, Leo hid his new shoes behind his bag.” Which inference fits most closely?",
+        "options": [
+          "Leo stole the shoes yesterday.",
+          "Leo probably wants the coach to miss seeing the shoes.",
+          "The coach bought the shoes."
+        ],
+        "answer": 1,
+        "why": "Hiding them whenever the coach looks suggests concealment. No details establish how Leo got the shoes or when.",
+        "hint": "Watch the repeated action and who is looking."
+      },
+      {
+        "q": "“Rin put away the umbrella.” Which extra line best supports the inference that the rain stopped?",
+        "options": [
+          "Rin had a red backpack.",
+          "The umbrella was a gift.",
+          "The last drops fell and the sky cleared."
+        ],
+        "answer": 2,
+        "why": "The weather change explains why cover might be unnecessary. A gift or bag color cannot tell you whether rain continued.",
+        "hint": "Find a second clue about weather."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "“Eli whispered and pointed to a sleeping baby.” Which conclusion requires the fewest extra assumptions?",
+        "options": [
+          "Eli is afraid of all babies.",
+          "Eli works in a hospital.",
+          "Eli likely wanted to avoid waking the baby."
+        ],
+        "answer": 2,
+        "why": "Whispering makes less sound, and the sleeping baby gives a likely reason. A job and a general fear are extra details."
+      },
+      {
+        "q": "Which sentence explains the link between evidence and an inference?",
+        "options": [
+          "The tracks are fresh, so someone probably passed recently.",
+          "There are tracks.",
+          "Someone definitely lives here."
+        ],
+        "answer": 0,
+        "why": "The statement about the tracks connects freshness with recent passage. A clue alone leaves the link unstated, and living there is a much stronger claim."
+      },
+      {
+        "q": "“The counter was covered in flour.” Which statement adds an unsupported detail?",
+        "options": [
+          "Flour was on the counter.",
+          "A baker made exactly twelve rolls.",
+          "The text mentions a counter."
+        ],
+        "answer": 1,
+        "why": "No quantity of bread, person or finished product appears. The flour and the counter are explicit."
+      },
+      {
+        "q": "A story later supplies a detail that conflicts with your first interpretation. What should you do?",
+        "options": [
+          "Discard the new sentence.",
+          "Keep the first idea because you had it earlier.",
+          "Compare both explanations with all the clues and revise if needed."
+        ],
+        "answer": 2,
+        "why": "A conclusion depends on the available evidence. Later details can change which account fits best."
+      },
+      {
+        "q": "“Tara stood by the window in her coat.” You think she might be about to leave. Why use “might”?",
+        "options": [
+          "The coat fits that possibility, but she could also feel cold inside.",
+          "The text explicitly says she left.",
+          "Coats always mean departure."
+        ],
+        "answer": 0,
+        "why": "A coat has several uses. Only her position and clothing have been established, so a cautious inference fits."
+      }
+    ],
+    "summary": "State the clue, explain its connection to what you already know and draw the smallest conclusion that fits. Leave room for new evidence.",
+    "review": "Return to Nia’s story. Add one sentence that supports a trip and a different sentence that supports another interpretation. Explain how each changes your reading.",
+    "refs": [
+      [
+        "Reading Rockets · Building Background Knowledge",
+        "https://www.readingrockets.org/topics/background-knowledge/articles/building-background-knowledge"
+      ],
+      [
+        "Reading Rockets · Key Comprehension Strategies to Teach",
+        "https://www.readingrockets.org/topics/comprehension/articles/key-comprehension-strategies-teach"
+      ]
+    ],
+    "prereqs": [
+      "main-idea"
+    ]
+  },
+  {
+    "id": "critical-reading",
+    "stage": 1,
+    "subject": "Reading Comprehension",
+    "course": "Reading closely",
+    "unit": "Checking interpretations",
+    "topic": "Author’s purpose and critical reading",
+    "title": "Ask what a writer wants you to believe",
+    "minutes": 13,
+    "difficulty": "Beginner",
+    "goals": [
+      "Identify a writer’s likely purpose and intended audience using textual clues.",
+      "Judge how far a claim is supported and ask for missing evidence."
+    ],
+    "requires": "Locate details in a passage and explain an inference.",
+    "intro": "“Everyone wants the old station turned into a stage. Join our campaign tonight!” A poster can tell you what its writers want. Can it tell you what everyone else wants?",
+    "sections": [
+      {
+        "title": "Identify the audience and the goal",
+        "body": "The author is the person or group responsible for a text. The audience is the group the writer appears to address. Purpose is the effect the writer is trying to achieve. Writers can inform by explaining, persuade by inviting belief or action, entertain with a story, or combine several aims.\n\nLook for direct requests, the details the writer selects and the words used to describe them. Ask what the reader is supposed to understand, feel or do by the end. Ground your answer in the text. A writer’s private motives may be hard to know.",
+        "example": "Two messages describe a park. “The park closes at six.” “Neighbors, help us keep our park open later. Come to the meeting at six!” How do their purposes differ?",
+        "steps": [
+          "The first gives a closing time that visitors can use. Its main purpose appears to be informing.",
+          "The second addresses neighbors and asks them to attend. “Help us” invites readers to join a cause.",
+          "The meeting time also provides information, but that detail supports the request to act."
+        ]
+      },
+      {
+        "title": "Check the reach of a claim",
+        "body": "Critical reading means understanding a text and then questioning how well its claims are supported. A claim is an idea the writer asks you to accept. Evidence is what the writer offers to support it. Start by restating the claim fairly. Decide whether the evidence addresses that exact claim and whether it covers enough people, places or time.\n\nLook for whose voices are missing. People already involved in a campaign may have different views from people who never joined. A writer’s interest in the outcome gives you a reason to check the evidence. You still need to evaluate each claim on its merits.",
+        "example": "The station poster adds “All 12 members of our theater club voted for the stage. That proves everyone in town wants it.” What does the vote establish?",
+        "steps": [
+          "Separate the groups. The vote covers 12 club members. The conclusion covers the entire town.",
+          "The vote supports agreement among those 12 people. We have no responses from other residents.",
+          "Ask how people outside the club were invited to share their views. A wider set of responses could help estimate support. A claim about every resident would require much stronger evidence."
+        ]
+      }
+    ],
+    "apply": "Choose a poster or an announcement. Record who produced it, who it addresses, one action it requests and one claim it makes. Write the strongest statement its evidence actually supports and a question for the author.",
+    "mistake": "A persuasive message can contain accurate information. A precise time, a personal opinion and a sweeping claim can appear side by side. Check each separately.",
+    "practice": [
+      {
+        "q": "“Cyclists, sign up to help map our bike lanes.” Who is addressed directly?",
+        "options": [
+          "People who cycle",
+          "Only map publishers",
+          "Only bus drivers"
+        ],
+        "answer": 0,
+        "why": "The opening word names cyclists. The request concerns mapping, but the text never limits it to publishers or drivers.",
+        "hint": "Read the word before the comma."
+      },
+      {
+        "q": "“Our play is unforgettable. Reserve a seat today.” Which phrase most clearly requests an action?",
+        "options": [
+          "Our play",
+          "unforgettable",
+          "Reserve a seat today."
+        ],
+        "answer": 2,
+        "why": "“Reserve” asks the reader to act. “Unforgettable” praises the play, and “our play” names the subject.",
+        "hint": "Find the instruction directed at the reader."
+      },
+      {
+        "q": "Ten members of a running club prefer a longer path. What can their answers support directly?",
+        "options": [
+          "Every resident prefers the longer path.",
+          "These ten members prefer a longer path.",
+          "All runners in the world agree."
+        ],
+        "answer": 1,
+        "why": "The evidence covers the ten respondents. A claim about residents or runners elsewhere extends past that group.",
+        "hint": "Match the people in the claim to the people asked."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "“The train departs at noon from platform four.” Which purpose is best supported?",
+        "options": [
+          "Persuade readers to buy a car",
+          "Entertain with a fictional conflict",
+          "Inform travelers of departure details"
+        ],
+        "answer": 2,
+        "why": "Time and place are useful travel information. There is no sales request or story conflict."
+      },
+      {
+        "q": "“Students, vote for our proposed lunch menu on Friday.” Which pair fits the wording?",
+        "options": [
+          "Students and a request to vote",
+          "Teachers and a weather forecast",
+          "Cooks and a recipe"
+        ],
+        "answer": 0,
+        "why": "The address names students and “vote” gives the requested action. Friday tells them when to act."
+      },
+      {
+        "q": "A shop reports “Six shoppers praised our design, so the entire city loves it.” Which evidence is missing?",
+        "options": [
+          "More quotes from the same six shoppers",
+          "Views from people beyond those six shoppers",
+          "A second copy of the shop’s claim"
+        ],
+        "answer": 1,
+        "why": "The claim reaches the whole city. Repeating the same group’s views or the claim itself cannot supply missing opinions."
+      },
+      {
+        "q": "A poster gives a meeting time and urges readers to join a campaign. Which reading accounts for both?",
+        "options": [
+          "Information and persuasion cannot appear together.",
+          "It informs readers about the time to help persuade them to attend.",
+          "It gives no useful detail."
+        ],
+        "answer": 1,
+        "why": "The time is useful information and also helps readers act on the request. Texts can serve more than one purpose."
+      },
+      {
+        "q": "A writer would benefit if readers agreed with a proposal. How should that affect your reading?",
+        "options": [
+          "Reject every sentence automatically.",
+          "Accept every claim automatically.",
+          "Check the evidence and look for relevant views that may be missing."
+        ],
+        "answer": 2,
+        "why": "A stake in the outcome makes checking useful. It cannot settle the truth of each statement by itself."
+      }
+    ],
+    "summary": "Use the wording to infer audience and purpose. Restate the claim fairly, inspect its evidence and keep your conclusion within the limits of that evidence.",
+    "review": "Return to the station poster. Rewrite “everyone wants” as a claim the club vote supports. Then write one question for a resident outside the club.",
+    "refs": [
+      [
+        "Monash University · Read critically",
+        "https://www.monash.edu/student-academic-success/improve-your-academic-english/strategies-for-listening-and-reading/read-critically"
+      ],
+      [
+        "Reading Rockets · Building Background Knowledge",
+        "https://www.readingrockets.org/topics/background-knowledge/articles/building-background-knowledge"
+      ]
+    ],
+    "prereqs": [
+      "inference"
+    ]
+  }
+]

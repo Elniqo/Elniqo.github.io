@@ -1,0 +1,462 @@
+[
+  {
+    "id": "variables",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Algebra I",
+    "unit": "Algebraic Foundations",
+    "topic": "Variables",
+    "title": "Variables",
+    "minutes": 50,
+    "difficulty": "Beginner",
+    "goals": [
+      "Tell a variable from a constant and identify a signed coefficient.",
+      "Evaluate expressions with negative numbers, fractions and more than one variable.",
+      "Combine like terms and translate verbal rules into algebra."
+    ],
+    "requires": "Whole-number operations, negative numbers, simple fractions and order of operations. You can review these in Basic Mathematics.",
+    "intro": "You have $19. A shop charges $3 per notebook and $7 for shipping. Can you afford four notebooks? What if the shipping fee changes? Learn to write one rule that works for every order, then read the rule backward to find what you can afford.",
+    "sections": [
+      {
+        "title": "What Is a Variable?",
+        "body": "A variable is a symbol representing a number or quantity. Its value may be unknown or may change. In x + 5 = 12, x represents the unknown number 7. In C = 3n, n can vary as the number of notebooks changes.\n\nThink of a letter as a labeled space for a number. In one calculation every copy of the same letter represents the same value. Different letters may hold equal values, but they do not have to. Writing 3n is shorthand for 3 × n.",
+        "example": "What belongs in x + 5 = 12?",
+        "steps": [
+          "Read the equals sign as “has the same value as.” Subtract 5 from each side to keep the quantities equal.",
+          "That leaves x = 7. Check by replacing x with 7. The left side becomes 7 + 5 = 12."
+        ],
+        "more": [
+          {
+            "example": "A class orders two pencils per learner. What does 2s mean?",
+            "steps": [
+              "Let s count learners. Each contributes two pencils to the order, so multiply the learner count by 2.",
+              "For s = 8, 2s = 16. For s = 12, 2s = 24. The same letter can take a different value in a different order."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Why Variables Are Used",
+        "body": "Variables allow one mathematical relationship to describe many situations. If each notebook costs $3, the total cost C is 3n dollars for n notebooks.\n\nChoose a unit and decide which inputs make sense. An input is a value you put into the rule. The output is its result. A count of notebooks can be zero or a whole number. A measurement like distance can include part of a unit.",
+        "example": "What will three or four notebooks cost with $7 shipping?",
+        "steps": [
+          "Let n be the number ordered. The total in dollars is 3n + 7. Shipping appears only once.",
+          "At n = 3 the cost is 9 + 7 = 16. At n = 4 it is 12 + 7 = 19, exactly the budget."
+        ],
+        "more": [
+          {
+            "example": "A walker covers 4 kilometers each hour. Can the time be 1½ hours?",
+            "steps": [
+              "Let t be time in hours. At constant speed, distance in kilometers is 4t.",
+              "Half an hour covers half as much as a whole hour, so 4 × 1½ = 4 + 2 = 6 kilometers."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Constants",
+        "body": "A constant is a fixed value within the relationship being considered. In 3x + 7, 7 is the constant term.\n\nA term is one chunk of an addition or subtraction. A constant term has no variable factor. Keep the sign in front of a term with it. A charge can change next month and still be constant within today’s rule.",
+        "example": "Read 20 − 2d as a balance after d days.",
+        "steps": [
+          "The initial $20 does not depend on d. It is the constant term.",
+          "The daily decrease is $2. After 3 days the balance is 20 − 2 × 3 = 14."
+        ],
+        "more": [
+          {
+            "example": "Locate the constant terms in 6a − 4 and 6a.",
+            "steps": [
+              "Rewrite the first as 6a + (−4). The number added is −4.",
+              "The second has no written constant term. It is equivalent to 6a + 0. Checking a = 0 gives −4 and 0 respectively."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Coefficients",
+        "body": "A coefficient multiplies a variable. In 5x, 5 is the coefficient. In x, the coefficient is 1; in −x, it is −1.\n\nThe coefficient tells you how much of a quantity you have. A fractional coefficient can describe a share. A negative coefficient can describe a decrease. A factor is a quantity being multiplied by another quantity.",
+        "example": "Read the coefficients in −x + y + 3z.",
+        "steps": [
+          "Write the hidden factors explicitly. A single x is 1 × x, so its opposite is −1 × x.",
+          "The coefficients are −1, 1 and 3. If all three letters equal 2, the sum is −2 + 2 + 6 = 6."
+        ],
+        "more": [
+          {
+            "example": "What is (3/4)t when t = 12?",
+            "steps": [
+              "Three quarters means 3 copies of one fourth. Divide 12 into four equal shares of 3.",
+              "Take 3 shares. The result is 3 × 3 = 9. The multiplier 3/4 is the coefficient."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Algebraic Expressions",
+        "body": "An expression combines numbers, variables and operations without asserting equality. 3x + 7 is an expression. 3x + 7 = 19 is an equation. Terms are separated by addition or subtraction at the outermost level.\n\nAn exponent tells how many equal factors to multiply. For example, x² means x × x. In a product like 2xy, the variable part is xy. Parentheses can keep a sum together as one factor.",
+        "example": "Separate 2xy − y² + 6 into terms.",
+        "steps": [
+          "Scan outside products and keep each sign. The terms are 2xy, −y² and 6.",
+          "Here 2xy means 2 × x × y. The exponent on y in the second term applies only to y. Its coefficient is −1."
+        ],
+        "more": [
+          {
+            "example": "Is 3(x + 4) = 21 an expression?",
+            "steps": [
+              "The part on the left is one expression. The parentheses group x + 4 as a factor.",
+              "The full statement is an equation. It claims both sides agree. For x = 3, the left becomes 3 × 7 = 21, so 3 is a solution."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Evaluating Expressions",
+        "body": "Replace variables with their given values, then apply order of operations. If x = 4, 3x + 2 = 3(4) + 2 = 14. If x = −2, x² = (−2)² = 4.\n\nSubstitution means putting a given value in every place its symbol appears. Parentheses mark the boundaries of the inserted value. Work inside parentheses first. Evaluate powers, then multiply and divide from left to right. Finally, add and subtract from left to right.",
+        "example": "Evaluate 3x + 2 when x = −4.",
+        "steps": [
+          "Write 3(−4) + 2. Adding three copies of −4 gives −12.",
+          "Add 2 to move two places toward zero. The result is −10."
+        ],
+        "more": [
+          {
+            "example": "Evaluate (1/2)a² − 2b when a = −4 and b = 3.",
+            "steps": [
+              "Replace both letters to get (1/2)(−4)² − 2(3). The squared factor is (−4)(−4) = 16.",
+              "Take half of 16 to get 8. Subtract 6 to get 2. Squaring the entire negative value made the square positive."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Combining Variables and Numbers",
+        "body": "Like terms have identical variable parts, including exponents. Add their coefficients: 3x + 5x = 8x. Constants combine with constants. 4x + 2x + 7 = 6x + 7. Unlike terms such as x and x² cannot be combined by addition.\n\nThis follows from the distributive property. Multiplying a sum by a common factor gives the same result as multiplying each addend by that factor and adding the products. Read this rule backward to collect matching terms.",
+        "example": "Simplify 3x − 5x + 2y + y − 4 + 1.",
+        "steps": [
+          "Group matching variable parts. Write (3 − 5)x + (2 + 1)y + (−4 + 1).",
+          "You get −2x + 3y − 3. The x and y groups stay separate because their values may differ."
+        ],
+        "more": [
+          {
+            "example": "Simplify (1/2)x + (3/2)x + x².",
+            "steps": [
+              "Each half-x is the same size. Together the first two terms give (4/2)x = 2x.",
+              "The result is 2x + x². Doubling and squaring give different values in general. At x = 3 they give 6 and 9."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Translating Words Into Algebra",
+        "body": "Identify the quantity and the operation. Twice a number plus seven is 2x + 7. Five less than a number is x − 5. Three times the sum of a number and four is 3(x + 4). Parentheses preserve the intended grouping.\n\nName the unknown, locate the main operation and then decide what each part acts on. Test your translation with a number that makes the difference clear.",
+        "example": "Translate “three times the sum of a number and four.”",
+        "steps": [
+          "Let the number be n. Make the sum n + 4 first and multiply the entire group by 3.",
+          "This gives 3(n + 4). With n = 2, three groups of 6 give 18. The different rule 3n + 4 gives 10."
+        ],
+        "more": [
+          {
+            "example": "How much remains after spending five dollars from a balance of b dollars?",
+            "steps": [
+              "The words “five less than b” describe starting with b and taking away 5.",
+              "Use b − 5. A balance of 12 gives 7. Reversing the order would give −7."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Common Mistakes",
+        "body": "Do not turn 3x + 5 into 8x. Do not reverse subtraction in “five less than a number.” When substituting negative values, use parentheses to preserve the order of operations.\n\nA useful way to disprove a proposed shortcut is to find a counterexample, a single input where the two sides disagree. A single match does not establish a rule for every input.",
+        "example": "Does x + x always equal x²?",
+        "steps": [
+          "At x = 2, both give 4. That match is misleading.",
+          "Try x = 3. Addition gives 6, while multiplication gives 9. The sum simplifies to 2x."
+        ],
+        "more": [
+          {
+            "example": "Compare −x² and (−x)² at x = 3.",
+            "steps": [
+              "In −x², square the 3 first. Apply the leading minus to get −9.",
+              "In (−x)², the entire −3 is the base. The product (−3)(−3) is 9."
+            ]
+          }
+        ]
+      }
+    ],
+    "apply": "Write a budget rule for your own event. Choose one fixed cost, one cost per guest and a letter for the guest count. Evaluate your rule for zero, five and ten guests. The cost at zero should equal the fixed cost. Each new guest adds the same amount.",
+    "mistake": "An expression can have exactly the same value as another at one input and still follow a different rule. At x = 1, both 3x + 5 and 8x give 8. Try zero or two before you trust a shortcut.",
+    "practice": [
+      {
+        "q": "What value makes x + 6 = 15 true?",
+        "why": "Subtract 6 from both sides to isolate x. The check is 9 + 6 = 15. Adding 6 would make the total too high.",
+        "answer": 9,
+        "hint": "Undo the addition by subtracting 6."
+      },
+      {
+        "q": "What letter varies in 3n + 7?",
+        "why": "The numbers 3 and 7 are fixed. The count n can change.",
+        "answer": [
+          "n"
+        ],
+        "hint": "Find the symbol that stands for a count."
+      },
+      {
+        "q": "Identify the constant term in 12t − 8.",
+        "why": "Rewrite as 12t + (−8). A bare 8 would lose the subtraction sign.",
+        "answer": -8,
+        "hint": "Include the sign."
+      },
+      {
+        "q": "What is the coefficient of −z?",
+        "why": "A single z has a multiplier of 1. Negating it gives (−1)z. Zero would remove the term.",
+        "answer": -1,
+        "hint": "Write the hidden one."
+      },
+      {
+        "q": "What multiplies y in (3/5)y?",
+        "why": "The factor is 3/5, which equals 0.6. The 5 divides the 3, so neither integer alone works.",
+        "answer": 0.6,
+        "hint": "Use the complete fraction."
+      },
+      {
+        "q": "Choose the equation.",
+        "why": "Only the middle choice asserts equality. The others give expressions with no stated relationship.",
+        "options": [
+          "2x − 1",
+          "2x − 1 = 7",
+          "7x"
+        ],
+        "answer": 1,
+        "hint": "Find a claim about two sides."
+      },
+      {
+        "q": "How many terms are in 2(x + 4) − y + 5?",
+        "why": "Count 2(x + 4), −y and 5. The inner plus stays inside the factor.",
+        "answer": 3,
+        "hint": "Scan outside the parentheses."
+      },
+      {
+        "q": "Evaluate 4x + 3 when x = 2.",
+        "why": "Replace x with 2. Multiply 4 × 2 to get 8 before adding 3. Multiplying 4 by the sum would give 20.",
+        "answer": 11,
+        "hint": "Do multiplication first."
+      },
+      {
+        "q": "Evaluate −2n + 5 for n = −3.",
+        "why": "Two negatives multiply to a positive. (−2)(−3) + 5 = 6 + 5 = 11.",
+        "answer": 11,
+        "hint": "Keep both negative signs."
+      },
+      {
+        "q": "Find x² − 4 for x = −5.",
+        "why": "Square the parenthesized number. (−5)(−5) − 4 = 25 − 4 = 21. A negative square here would lose a sign.",
+        "answer": 21,
+        "hint": "Use two identical factors."
+      },
+      {
+        "q": "Evaluate (1/2)t + 3 for t = 9.",
+        "why": "Half of 9 is 4.5. Add 3 to get 7.5 or 15/2. The 3 is outside the product.",
+        "answer": 7.5,
+        "hint": "A fractional answer is allowed."
+      },
+      {
+        "q": "Find 3a − 2b for a = 4 and b = −1.",
+        "why": "Substitute to get 3(4) − 2(−1) = 12 − (−2). Subtracting a negative gives 14.",
+        "answer": 14,
+        "hint": "Subtract the entire product."
+      },
+      {
+        "q": "Find xy + y for x = −2 and y = 4.",
+        "why": "Use 4 for both copies of y. (−2)(4) + 4 = −8 + 4 = −4. The adjacent letters multiply.",
+        "answer": -4,
+        "hint": "Use the same y twice."
+      },
+      {
+        "q": "Simplify 7x − 2x + 4.",
+        "why": "Seven copies minus two leaves five copies of x. Addition keeps the power. The constant is separate.",
+        "options": [
+          "9x",
+          "5x² + 4",
+          "5x + 4"
+        ],
+        "answer": 2,
+        "hint": "Count copies of x."
+      },
+      {
+        "q": "Which term can you combine with 6a² by adding coefficients?",
+        "why": "Only −a² has both the same letter and exponent. A matching coefficient alone is irrelevant.",
+        "options": [
+          "−a²",
+          "6a",
+          "6b²"
+        ],
+        "answer": 0,
+        "hint": "Compare variable parts."
+      },
+      {
+        "q": "Find the coefficient of x in (1/4)x + (1/2)x.",
+        "why": "Rename the half as 2/4. One fourth plus two fourths gives 3/4, or 0.75. Keep the common denominator.",
+        "answer": 0.75,
+        "hint": "Express both shares in fourths."
+      },
+      {
+        "q": "Simplify 2x + y − x + 4y − 6.",
+        "why": "Two x minus one x leaves x. The hidden 1 on y adds to 4 to give 5. The letters describe separate groups.",
+        "options": [
+          "6xy − 6",
+          "x + 5y − 6",
+          "x + 4y − 6"
+        ],
+        "answer": 1,
+        "hint": "Supply the hidden coefficients."
+      },
+      {
+        "q": "Translate six more than twice a number.",
+        "why": "Double first to get 2n. Then add 6. Grouping n + 6 would double the extra six too.",
+        "options": [
+          "2(n + 6)",
+          "6n + 2",
+          "2n + 6"
+        ],
+        "answer": 2,
+        "hint": "Start with twice a number."
+      },
+      {
+        "q": "Choose the rule for nine less than b.",
+        "why": "Start with b and remove 9. The reversed order changes the sign, and 9b means multiplication.",
+        "options": [
+          "b − 9",
+          "9 − b",
+          "9b"
+        ],
+        "answer": 0,
+        "hint": "Try a balance of 20."
+      },
+      {
+        "q": "Three identical kits contain x pencils and 2 pens each. Which expression counts every item?",
+        "why": "One kit has x + 2 items. Three kits triple both counts. The other choices triple just one kind.",
+        "options": [
+          "3x + 2",
+          "3(x + 2)",
+          "x + 6"
+        ],
+        "answer": 1,
+        "hint": "Count one complete kit first."
+      },
+      {
+        "q": "A trip costs $5 plus $2 per kilometer. Find the cost in dollars for 7.5 kilometers.",
+        "why": "Use 5 + 2d. Multiply 2 by 7.5 to get 15 and add 5 once. Charging the fee per kilometer would overcount it.",
+        "answer": 20,
+        "hint": "Identify the fixed cost."
+      },
+      {
+        "q": "For x = −2 and y = 3, evaluate (3/2)x² − xy + 1.",
+        "why": "The square is 4 and the product xy is −6. The result is (3/2) × 4 − (−6) + 1 = 6 + 6 + 1 = 13.",
+        "answer": 13,
+        "hint": "Compute the square and product separately."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is the coefficient of x in 8x + 2?",
+        "why": "The 8 multiplies x. The 2 is added once and is the constant term.",
+        "answer": 8
+      },
+      {
+        "q": "Evaluate 3x + 2 when x = 5.",
+        "why": "Substitute 5 for x. The product 3 × 5 is 15, then add 2. Getting 21 means you added before multiplying.",
+        "answer": 17
+      },
+      {
+        "q": "Simplify 4x + 3x − 2.",
+        "why": "Add four and three copies of x to get 7x. The −2 has no x. Squaring would require multiplication of the letters.",
+        "options": [
+          "5x",
+          "7x − 2",
+          "7x² − 2"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Five less than a number is written as which rule?",
+        "why": "Start with x and subtract five. The first choice reverses the subtraction. The second means five times the number.",
+        "options": [
+          "5 − x",
+          "5x",
+          "x − 5"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Enter the constant term in −4a − 11.",
+        "why": "The last term is added as negative eleven. The −4 is attached to a, and using positive 11 would change the operation.",
+        "answer": -11
+      },
+      {
+        "q": "What is the coefficient of y in x − y + 8?",
+        "why": "The part −y is (−1)y. Positive 1 misses the sign and 8 has no y attached.",
+        "answer": -1
+      },
+      {
+        "q": "Which value of n makes n + 4 = 1 true?",
+        "why": "Subtract 4 on both sides. This gives 1 − 4 = −3. Reversing the subtraction produces 3, which makes the left side 7.",
+        "answer": -3
+      },
+      {
+        "q": "Evaluate (3/4)x − 1 when x = 6.",
+        "why": "Multiply 6 by 3 and divide by 4 to get 4.5. Only then subtract 1. The result is 3.5, or 7/2.",
+        "answer": 3.5
+      },
+      {
+        "q": "Evaluate a² + 3b when a = −3 and b = −2.",
+        "why": "The square (−3)(−3) is 9. The second term is −6. Add to get 3. Losing either negative sign changes the result.",
+        "answer": 3
+      },
+      {
+        "q": "Which sum cannot be collected into a single term by adding coefficients?",
+        "why": "The powers in x² and x differ. The other pairs share their entire variable part and give 4y and 7xy.",
+        "options": [
+          "x² + x",
+          "3y + y",
+          "2xy + 5xy"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which expression means twice the difference between n and 3, in that order?",
+        "why": "First take n − 3 and then double everything. The first expression doubles only n. The last reverses the difference.",
+        "options": [
+          "2n − 3",
+          "2(n − 3)",
+          "2(3 − n)"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Two groups each order x books and y pens. A donation adds three extra pens in total. Which expression counts the items?",
+        "why": "Double each group count to get 2x + 2y. Add three only once. Multiplying the counts or doubling the donation miscounts the items.",
+        "options": [
+          "2xy + 3",
+          "2(x + y + 3)",
+          "2x + 2y + 3"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "If u = −2 and v = 5, find −u² + uv − v.",
+        "why": "The first term is −(−2)² = −4. The product is −10. Subtract another 5 to reach −19. Squaring the leading minus would give the wrong sign.",
+        "answer": -19
+      }
+    ],
+    "summary": "A variable names a quantity. A coefficient multiplies a variable part and a constant term stands alone. To evaluate, replace every occurrence with a parenthesized value. To simplify a sum, count matching variable parts together. Use grouping to keep a verbal instruction intact.",
+    "review": "Tomorrow, write the notebook cost rule from memory and explain what each number means. In three days, retry the problems you marked for review. If signs were tricky, revisit Evaluating Expressions. If the word order was tricky, revisit Translating Words Into Algebra.",
+    "refs": [
+      [
+        "OpenStax · Prealgebra 2.2",
+        "https://openstax.org/books/prealgebra/pages/2-2-evaluate-simplify-and-translate-expressions"
+      ]
+    ],
+    "prereqs": [
+      "operation-order",
+      "negative-numbers",
+      "fractions"
+    ]
+  }
+]

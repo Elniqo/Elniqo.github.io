@@ -1,0 +1,1170 @@
+[
+  {
+    "id": "place-value",
+    "stage": 1,
+    "subject": "Basic Mathematics",
+    "course": "Everyday arithmetic",
+    "unit": "Whole numbers",
+    "topic": "Numbers and place value",
+    "title": "How much is a digit worth?",
+    "minutes": 10,
+    "difficulty": "Beginner",
+    "goals": [
+      "Build a whole number from groups of ten.",
+      "Compare counts using the first place where they differ."
+    ],
+    "requires": "None.",
+    "intro": "Two trays have sample counts of 205 and 250. Do they hold the same number of samples? The digits match, but moving the 5 changes the count.",
+    "sections": [
+      {
+        "title": "Count in bundles",
+        "body": "A number can describe how many things you have. To count, touch each item once and say one number per item in order, starting at 1. The last number gives the total. An empty collection has 0. Zero and the counting numbers 1, 2, 3 and so on are the whole numbers.\n\nWe write them with ten symbols called digits, from 0 through 9. After 9, bundle ten ones as one ten. Bundle ten tens as one hundred, then ten hundreds as one thousand. A digit’s place value tells you the size of the bundles it counts. Read places from the right as ones, tens, hundreds, thousands.",
+        "example": "What does 205 mean if samples come in boxes of a hundred and packs of ten?",
+        "steps": [
+          "The rightmost digit is 5. There are five loose samples.",
+          "The middle digit is 0, so there are no packs of ten. Keep that place open.",
+          "The left digit counts two boxes of a hundred. Together that makes two hundred five."
+        ]
+      },
+      {
+        "title": "Compare the biggest bundles first",
+        "body": "The sign = means the amounts on its two sides are equal. In 250 = 200 + 50, the plus sign joins two counts. Writing the value of each nonzero digit separately like this is called expanded form.\n\nTo compare counts, line up their ones. Begin with the largest place. At the first difference, the larger digit wins. Even nine tens and nine ones together make only 99, so they cannot catch up to an extra hundred.",
+        "example": "Which count is larger, 1,094 or 1,103? A comma groups digits in threes from the right.",
+        "steps": [
+          "Both counts contain one thousand.",
+          "The hundreds digits are 0 and 1. The second count contains one extra hundred.",
+          "The 94 left in the first count cannot cover that difference. The larger count is 1,103."
+        ]
+      }
+    ],
+    "apply": "Sketch a store of 143 parts. Draw one large crate, four small packs and three loose parts. Show how the same stock could be kept using only packs of ten and loose parts.",
+    "mistake": "A digit and its value can differ. The digit 5 in 250 counts five tens, worth 50. Removing the zero would turn those five tens into five ones.",
+    "practice": [
+      {
+        "q": "What value does the 6 contribute to 362?",
+        "answer": 60,
+        "why": "The 2 is in the ones place. The 6 counts six tens, worth 60. Writing 6 would count loose ones.",
+        "hint": "Start at the rightmost digit and name each place aloud."
+      },
+      {
+        "q": "Write three hundreds, zero tens and nine ones as a number.",
+        "answer": 309,
+        "why": "Use the digits 3, 0 and 9 in that order. Writing 39 would describe just three tens and nine ones.",
+        "hint": "Write one digit for every place, even an empty one."
+      },
+      {
+        "q": "Which number is greatest?",
+        "answer": 2,
+        "why": "All three have four hundreds. The tens are 1, 0 and 9. Nine tens give 490 the lead before comparing ones.",
+        "hint": "Compare hundreds, then tens, then ones.",
+        "options": [
+          "419",
+          "409",
+          "490"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How many loose items would fill a single ten-pack?",
+        "answer": 10,
+        "why": "A ten is a group of ten ones. A hundred would fill ten of these packs."
+      },
+      {
+        "q": "Which number means 700 + 8?",
+        "answer": 1,
+        "why": "The 7 counts hundreds and the 8 counts ones. A zero holds the empty tens place.",
+        "options": [
+          "78",
+          "708",
+          "780"
+        ]
+      },
+      {
+        "q": "What value does the leftmost 4 contribute to 4,042?",
+        "answer": 4000,
+        "why": "Starting on the right gives ones, tens, hundreds, thousands. The leftmost 4 means four thousands. The other 4 means forty."
+      },
+      {
+        "q": "Which is the smaller count, 592 or 601?",
+        "answer": 592,
+        "why": "Five hundreds is fewer than six hundreds. The remaining 92 cannot supply a whole extra hundred."
+      },
+      {
+        "q": "What number describes an empty tray?",
+        "answer": 0,
+        "why": "Counting no samples gives zero. One would mean the tray contains an item."
+      }
+    ],
+    "summary": "A digit counts groups of a size set by its position. Each step left bundles ten of the previous group. Compare the largest places first.",
+    "review": "Tomorrow, write 407 and 470 in expanded form. Tell someone how many packs of ten each would need after filling boxes of a hundred.",
+    "refs": [
+      [
+        "OpenStax Prealgebra · Whole numbers",
+        "https://openstax.org/books/prealgebra/pages/1-key-concepts"
+      ]
+    ],
+    "prereqs": []
+  },
+  {
+    "id": "add-subtract",
+    "stage": 1,
+    "subject": "Basic Mathematics",
+    "course": "Everyday arithmetic",
+    "unit": "Whole numbers",
+    "topic": "Addition and subtraction",
+    "title": "Trading tens to add and subtract",
+    "minutes": 12,
+    "difficulty": "Beginner",
+    "goals": [
+      "Regroup ones and tens when joining or separating amounts.",
+      "Use addition to check a difference."
+    ],
+    "requires": "Read two-digit whole numbers as tens and ones.",
+    "intro": "A sound crew has 46 cables in one case and 28 in another. After the show, 37 go into storage. How many stay out?",
+    "sections": [
+      {
+        "title": "Join two counts",
+        "body": "Addition combines amounts into a sum. With small counts you can start at one of the numbers and count up by the other. For 6 + 3, start at 6 and say 7, 8, 9. With larger counts, combine ones with ones and tens with tens.\n\nWhen the ones reach ten, regroup by trading ten loose ones for a ten. You still have exactly as many objects. You changed their packaging.",
+        "example": "How many cables are in the two cases together?",
+        "steps": [
+          "Write 46 as four tens and six ones, and 28 as two tens and eight ones.",
+          "Combine 6 + 8 = 14 ones. Ten of those ones become one new ten, leaving four ones.",
+          "Count all the tens, including the new one. There are 4 + 2 + 1 = 7 tens. The sum is 74 cables."
+        ]
+      },
+      {
+        "title": "Separate a count and check it",
+        "body": "Subtraction finds a difference. It can tell you what remains after removal or how far apart two amounts are. The sign − marks what to take away. Start at 9 and count back three times to get 9 − 3 = 6.\n\nIf a bundle has too few loose ones to take away what you need, open a ten. After subtraction, put the removed amount back using addition. Rebuilding the starting count checks your answer.",
+        "example": "How many of the 74 cables stay out after 37 go into storage?",
+        "steps": [
+          "Seven tens and four ones become six tens and fourteen ones when you open a ten.",
+          "Remove seven ones from fourteen, leaving seven ones. Remove three tens from six, leaving three tens.",
+          "The difference is 37. Check by joining 37 + 37 to get 74."
+        ]
+      }
+    ],
+    "apply": "Make a two-column equipment list. Record what came in and what went out. Check that the amount still present plus the amount removed equals the original total.",
+    "mistake": "Opening a ten uses it up. Rewriting 74 as seven tens and fourteen ones would create ten extra cables.",
+    "practice": [
+      {
+        "q": "Find 38 + 27.",
+        "answer": 65,
+        "why": "Eight plus seven makes fifteen. Keep five ones and regroup the ten with three tens and two tens. That yields six tens and five ones.",
+        "hint": "Join the ones first. Can you make a new ten?"
+      },
+      {
+        "q": "Which regrouping of 52 lets you subtract 8 loose ones?",
+        "answer": 0,
+        "why": "Four tens and twelve ones equal 52. Five tens and twelve ones total 62. Five tens with two ones still need regrouping.",
+        "hint": "Trade one ten for ten ones.",
+        "options": [
+          "4 tens and 12 ones",
+          "5 tens and 12 ones",
+          "5 tens and 2 ones"
+        ]
+      },
+      {
+        "q": "How far apart are 81 and 45?",
+        "answer": 36,
+        "why": "Open one ten in 81. Eleven minus five leaves six ones. Seven tens minus four tens leaves three tens. Check that 45 + 36 = 81.",
+        "hint": "Subtract the smaller count from the larger one."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Find 29 + 34.",
+        "answer": 63,
+        "why": "Nine plus four makes thirteen. The regrouped ten joins two and three tens for a total of six tens, with three ones left."
+      },
+      {
+        "q": "What remains if you take 26 from 60?",
+        "answer": 34,
+        "why": "Write 60 as five tens and ten ones. Remove two tens and six ones to leave three tens and four ones."
+      },
+      {
+        "q": "Which check supports 73 − 18 = 55?",
+        "answer": 2,
+        "why": "Rejoin what remains and what you removed. Together, 55 and 18 restore 73.",
+        "options": [
+          "73 + 18 = 91",
+          "55 − 18 = 37",
+          "55 + 18 = 73"
+        ]
+      },
+      {
+        "q": "You have 47 seats and 69 guests. How many extra seats do you need?",
+        "answer": 22,
+        "why": "Find the gap by subtracting 47 from 69. The two extra tens and two extra ones make 22. Adding the two totals would count guests and seats together."
+      },
+      {
+        "q": "A box starts with 32 cards. You put 19 in and take 8 out. How many are in the box now?",
+        "answer": 43,
+        "why": "Join the counts first. The box reaches 51. Open a ten to take away 8 from 11 ones, leaving 43."
+      }
+    ],
+    "summary": "When adding, ten ones can become a ten. Subtracting may require the reverse trade. Both moves keep the amount unchanged.",
+    "review": "Hide the worked examples and explain how to turn 72 into six tens and twelve ones. Use that trade to find 72 − 35, then check with addition.",
+    "refs": [
+      [
+        "OpenStax Prealgebra · Whole numbers",
+        "https://openstax.org/books/prealgebra/pages/1-key-concepts"
+      ]
+    ],
+    "prereqs": [
+      "place-value"
+    ]
+  },
+  {
+    "id": "multiply-divide",
+    "stage": 1,
+    "subject": "Basic Mathematics",
+    "course": "Everyday arithmetic",
+    "unit": "Whole numbers",
+    "topic": "Multiplication and division",
+    "title": "Counting and sharing equal groups",
+    "minutes": 13,
+    "difficulty": "Beginner",
+    "goals": [
+      "Build a product from equal groups.",
+      "Interpret division as sharing or grouping and check a remainder."
+    ],
+    "requires": "Add and subtract whole numbers.",
+    "intro": "You need to lay out six rows of eight seats. Can you count all the chairs without touching every one?",
+    "sections": [
+      {
+        "title": "Read a rectangle as a product",
+        "body": "The sign × means multiply. Six groups of eight give 6 × 8, a shorter way to write 8 + 8 + 8 + 8 + 8 + 8. The numbers multiplied are factors. Their result is the product. This shortcut works because each group is the same size.\n\nImagine giving the seating plan a quarter turn. You see eight rows of six instead. Every chair is still there, so 6 × 8 and 8 × 6 give the same count. You can also split a large group into easier pieces if every chair is counted once.",
+        "example": "How many chairs fit in six rows with eight chairs in each?",
+        "steps": [
+          "Count three rows first. Eight plus eight plus eight gives 24.",
+          "Three more identical rows give another 24 chairs.",
+          "Join both parts to get 24 + 24 = 48 chairs. Thus 6 × 8 = 48."
+        ]
+      },
+      {
+        "title": "Share a total or fill a group",
+        "body": "Division asks for a missing factor. The sign ÷ separates the total from the divisor, the number you divide by. The answer is the quotient. Sharing 48 seats across six rows asks how many per row. Grouping them eight at a time asks how many rows. In both cases you can multiply to check.\n\nIf only whole groups count, the leftover is a remainder. It must be smaller than a full group. Division by zero is undefined. No number of empty groups can give you 48, and any number of empty groups gives zero, so even 0 ÷ 0 has no unique answer.",
+        "example": "You now have 53 chairs. How many full rows of eight can you build, and what remains?",
+        "steps": [
+          "Six groups of eight use 48. A seventh would need 56, more than you have.",
+          "Subtract the 48 used chairs from 53 to find the remaining five.",
+          "Check that 48 + 5 = 53 and that five chairs cannot make another row. The result is six full rows with five left over."
+        ]
+      }
+    ],
+    "apply": "Draw a seating plan for 24 people in equal rows. Rotate the paper, then describe the same seating plan with a different multiplication. Try arranging 25 people in the original row size.",
+    "mistake": "The numbers in division have different jobs. Sharing 24 objects among six groups gives four per group. Sharing six among 24 groups cannot give four to each.",
+    "practice": [
+      {
+        "q": "How many dots are in four rows of seven?",
+        "answer": 28,
+        "why": "Two rows hold 7 + 7 = 14 dots. Double that to include all four rows and get 28. Adding 4 and 7 counts neither rows of dots nor columns correctly.",
+        "hint": "Count two rows, then count the same amount again."
+      },
+      {
+        "q": "Share 35 cards equally among five people. How many does each person get?",
+        "answer": 7,
+        "why": "Five people each holding seven cards account for all 35. The quotient describes cards per person.",
+        "hint": "Which number added to itself five times makes 35?"
+      },
+      {
+        "q": "With 26 markers and four markers per pack, how many individual markers remain after filling as many packs as possible?",
+        "answer": 2,
+        "why": "Six packs use 24 markers. Subtract 24 from 26 to find the two remaining markers. Six counts packs.",
+        "hint": "Try groups of four until another would exceed 26."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is 7 × 9?",
+        "answer": 63,
+        "why": "Five nines make 45 and two more nines make 18. Together they give 63."
+      },
+      {
+        "q": "Find 42 ÷ 6.",
+        "answer": 7,
+        "why": "Six equal groups of seven hold 42 objects, so the missing factor is seven."
+      },
+      {
+        "q": "Pack 31 objects into as many full groups of five as possible. How many full groups and leftover objects do you have?",
+        "answer": 1,
+        "why": "Six groups use 30. One remains. Five groups with six left would still allow one more full group.",
+        "options": [
+          "5 full groups and 6 left",
+          "6 full groups and 1 left",
+          "7 full groups and 1 left"
+        ]
+      },
+      {
+        "q": "Why is 9 ÷ 0 undefined?",
+        "answer": 0,
+        "why": "A division answer multiplied by the divisor would have to give 9. Multiplying any number by zero yields zero.",
+        "options": [
+          "No number times zero gives nine.",
+          "Nine groups of zero make nine.",
+          "Nine divided by any number is zero."
+        ]
+      },
+      {
+        "q": "A team has 18 passes. Each visitor needs three. How many visitors can enter?",
+        "answer": 6,
+        "why": "Each visitor uses one group of three passes. Six such groups use all 18. Multiplying 18 by three would assume 18 visitors."
+      }
+    ],
+    "summary": "Multiplication totals equal groups. Division finds a missing number of groups or a missing group size. Rebuild the total to check your work.",
+    "review": "Use 27 dots tomorrow. Arrange them in rows of four, five and nine. For each arrangement, record full rows and leftovers and rebuild 27.",
+    "refs": [
+      [
+        "OpenStax Prealgebra · Whole numbers",
+        "https://openstax.org/books/prealgebra/pages/1-key-concepts"
+      ]
+    ],
+    "prereqs": [
+      "add-subtract"
+    ]
+  },
+  {
+    "id": "fractions",
+    "stage": 1,
+    "subject": "Basic Mathematics",
+    "course": "Everyday arithmetic",
+    "unit": "Parts of a whole",
+    "topic": "Fractions",
+    "title": "Fractions on a number line",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "goals": [
+      "Locate fractions by counting equal intervals.",
+      "Rename fractions without changing their value.",
+      "Add fractions by matching the size of the parts."
+    ],
+    "requires": "Count, multiply and divide whole numbers.",
+    "intro": "One lap around a track takes you back to its starting point. A teammate runs half a lap and then a quarter lap. Where should you stand to meet them?",
+    "sections": [
+      {
+        "title": "Choose the whole and divide it equally",
+        "body": "A fraction describes a number using a unit split into equal parts. In 3/4, the denominator 4 tells how many equal parts make one whole. The numerator 3 tells how many of these parts to count. The fraction bar also means division, so 3/4 means 3 ÷ 4. A denominator cannot be zero.\n\nA number line shows numbers as positions, with larger values farther right. Mark 0 and 1 so their distance represents one lap. Dividing it into four equal intervals gives five marks including both ends. Each jump between neighboring marks is a quarter lap.",
+        "example": "Where would you mark 5/4 laps?",
+        "steps": [
+          "Make four equal jumps from 0 to 1. Each jump covers 1/4.",
+          "Four jumps reach 4/4, or one whole lap.",
+          "Take one more jump of the same size. The point 5/4 is one quarter beyond 1."
+        ]
+      },
+      {
+        "title": "Rename a fraction by splitting each part",
+        "body": "Equivalent fractions mark the same point. Split every quarter in half, and one lap now has eight pieces. The old three quarters cover six of those pieces. This is why multiplying both numbers in a fraction by the same positive whole number keeps its value. The pieces shrink just as their count grows.\n\nReverse this by grouping pieces together and dividing both numbers by a shared factor. This is called simplifying a fraction.",
+        "example": "Can 6/8 of a lap be written in quarters?",
+        "steps": [
+          "Group the eight equal pieces into pairs. The track now has four pairs.",
+          "The six pieces already traveled form three pairs.",
+          "Three of four pairs give 3/4. Both names designate the same distance."
+        ]
+      },
+      {
+        "title": "Match the units before adding",
+        "body": "When you add equal pieces, the number of pieces changes and the piece size stays the same. One eighth plus two eighths gives three eighths. For different sizes, first rename the pieces so they agree. A shared bottom number is called a common denominator.",
+        "example": "How far is half a lap followed by a quarter lap?",
+        "steps": [
+          "Split each half into two equal parts. This turns 1/2 into 2/4.",
+          "Both distances are in quarters now. Add the counts, 2 + 1 = 3.",
+          "The meeting point is 3/4 of the way around the track, one quarter short of a lap."
+        ]
+      }
+    ],
+    "apply": "Fold a paper strip into halves, then quarters, then eighths. Unfold and mark the first half. Count how many quarter and eighth intervals end at that same mark.",
+    "mistake": "Adding denominators silently changes the pieces. Two quarter laps together make 2/4. Calling the result 2/8 would put the runner back at the first quarter.",
+    "practice": [
+      {
+        "q": "A lap has six equal sections. Which fraction marks the end of the fifth section?",
+        "answer": 1,
+        "why": "Each section is a sixth. Five jumps cover 5/6 of the lap. Reversing the counts would give more than one lap.",
+        "hint": "Name the size of each section before counting sections.",
+        "options": [
+          "6/5",
+          "5/6",
+          "1/6"
+        ]
+      },
+      {
+        "q": "Write 2/3 as sixths. What number goes on top?",
+        "answer": 4,
+        "why": "Each third splits into two sixths. Two thirds become four sixths. Changing only the denominator would halve the distance.",
+        "hint": "Split every third into two pieces."
+      },
+      {
+        "q": "Find 1/2 + 1/8. You can type a fraction using /.",
+        "answer": 0.625,
+        "why": "Half a lap is four eighths. With one more eighth you have 5/8. Keep the denominator eight because the piece size stays fixed.",
+        "hint": "Count how many eighths fill half a lap."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "In 7/10, what does 10 tell you?",
+        "answer": 2,
+        "why": "The denominator names the number of equal pieces that make one whole. Seven tells how many are counted.",
+        "options": [
+          "How many pieces you counted",
+          "How many whole laps you ran",
+          "How many equal pieces make a whole"
+        ]
+      },
+      {
+        "q": "Which fraction lies beyond 1 on a number line?",
+        "answer": 0,
+        "why": "Four fourths reach 1. Six fourths take two more steps. Three fourths stop short and four fourths land exactly on 1.",
+        "options": [
+          "6/4",
+          "3/4",
+          "4/4"
+        ]
+      },
+      {
+        "q": "Find 2/8 + 1/8.",
+        "answer": 0.375,
+        "why": "All jumps are eighths. Two jumps and one more give three eighths, written 3/8. Adding the bottom numbers would shrink the jumps."
+      },
+      {
+        "q": "Which fraction equals 3/5?",
+        "answer": 1,
+        "why": "Splitting each fifth into two pieces makes each of the three fifths worth two tenths. That yields six tenths.",
+        "options": [
+          "3/10",
+          "6/10",
+          "6/5"
+        ]
+      },
+      {
+        "q": "A hiker walks 1/2 of a route, then another 1/4 of the full route. What fraction of the route remains?",
+        "answer": 0.25,
+        "why": "The first part covers two quarters and the next adds one quarter. Three quarters are covered. Of the original four quarters, one quarter remains."
+      }
+    ],
+    "summary": "A fraction counts equal parts of a specified whole. Equivalent fractions change the name while preserving the distance. For addition, match the part sizes first.",
+    "review": "Draw a line from 0 to 2 in quarters. Place 1/2, 4/4 and 7/4. Then halve every interval and name those three positions in eighths.",
+    "refs": [
+      [
+        "OpenStax Prealgebra · Fractions",
+        "https://openstax.org/books/prealgebra/pages/4-key-concepts"
+      ]
+    ],
+    "prereqs": [
+      "multiply-divide"
+    ]
+  },
+  {
+    "id": "decimals",
+    "stage": 1,
+    "subject": "Basic Mathematics",
+    "course": "Everyday arithmetic",
+    "unit": "Parts of a whole",
+    "topic": "Decimals",
+    "title": "Reading tenths and hundredths",
+    "minutes": 12,
+    "difficulty": "Beginner",
+    "goals": [
+      "Translate between decimals and fractions with denominators of 10 or 100.",
+      "Compare, add and subtract decimals using matching places."
+    ],
+    "requires": "Read place value, regroup whole numbers and recognize equal fractions.",
+    "intro": "Two runners finish a lap in 52.8 and 52.73 seconds. Which runner took less time? Reading the digits after the point as whole numbers can send you to the wrong finish line.",
+    "sections": [
+      {
+        "title": "Continue the place-value pattern",
+        "body": "The decimal point separates whole ones on its left from smaller parts on its right. Each step right makes the place ten times smaller. Split a one into ten equal pieces and each is a tenth, written 0.1. Split each tenth into ten pieces and each is a hundredth, written 0.01.\n\nUse a grid with ten rows of ten small squares to picture this. A full row of ten squares is one tenth of the grid. Eight full rows cover 80 squares. This explains why 0.8 and 0.80 describe the same amount. The extra zero adds no hundredths.",
+        "example": "What fraction of a grid is shaded by three full rows and two more squares?",
+        "steps": [
+          "Three rows of ten squares cover thirty squares, or 3/10.",
+          "Two more squares bring the count to 32 out of 100, written 32/100.",
+          "Write three in the tenths place and two in the hundredths place to get 0.32."
+        ]
+      },
+      {
+        "title": "Compare and calculate in the same units",
+        "body": "Align decimal points to put ones under ones and tenths under tenths. Add zeros at the far right after any decimal digits if you need to see the same places. Compare from the largest place, just as with whole numbers.\n\nTo add or subtract, you can temporarily count in hundredths. Ten hundredths trade for one tenth. If adding 0.27 + 0.06, count 27 + 6 = 33 hundredths and write 0.33.",
+        "example": "Which lap was faster, 52.8 or 52.73 seconds? By how much?",
+        "steps": [
+          "Write 52.8 as 52.80. Both times have 52 whole seconds.",
+          "Compare the remaining hundredths. Seventy-three hundredths is less than eighty, so 52.73 seconds is faster.",
+          "Subtract 80 − 73 = 7 hundredths. The difference is 0.07 seconds."
+        ]
+      }
+    ],
+    "apply": "Draw a ten-by-ten grid and shade 0.4 of it. Shade 0.16 more in a different pattern without overlap. Count the total shaded squares, then write that count in hundredths.",
+    "mistake": "A zero at the end of 0.5 leaves it unchanged as 0.50. A zero between the point and the 5 makes 0.05, just five hundredths.",
+    "practice": [
+      {
+        "q": "Which decimal represents nine hundredths?",
+        "answer": 0,
+        "why": "Count decimal places from the point. The first is tenths, the second hundredths and the third thousandths. So 0.9 is nine tenths, 0.09 is nine hundredths and 0.009 is nine thousandths.",
+        "hint": "Leave a place for tenths.",
+        "options": [
+          "0.09",
+          "0.9",
+          "0.009"
+        ]
+      },
+      {
+        "q": "Enter the larger number, 0.42 or 0.5.",
+        "answer": 0.5,
+        "why": "Write 0.5 as 0.50. Fifty hundredths exceed forty-two hundredths by eight hundredths.",
+        "hint": "Give each number two decimal places."
+      },
+      {
+        "q": "Find 1.6 + 0.24.",
+        "answer": 1.84,
+        "why": "Write 1.60 as 160 hundredths and 0.24 as 24 hundredths. Together that gives 184 hundredths, or 1.84.",
+        "hint": "Align the points before combining place values."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What decimal does 47/100 represent?",
+        "answer": 0.47,
+        "why": "Forty-seven hundredths contain four tenths and seven further hundredths, so the value is 0.47."
+      },
+      {
+        "q": "Which number equals 2.30?",
+        "answer": 1,
+        "why": "Both have two ones and three tenths. Dropping the final zero removes zero hundredths. Moving the 3 would change its value.",
+        "options": [
+          "2.03",
+          "2.3",
+          "23"
+        ]
+      },
+      {
+        "q": "Which is the shortest time?",
+        "answer": 2,
+        "why": "Compare 8.90, 8.81 and 8.79 in seconds. The last has just seven tenths, fewer than the other two.",
+        "options": [
+          "8.9 seconds",
+          "8.81 seconds",
+          "8.79 seconds"
+        ]
+      },
+      {
+        "q": "Find 0.36 + 0.7.",
+        "answer": 1.06,
+        "why": "Seven tenths equal 70 hundredths. Add 36 and 70 to get 106 hundredths, or one whole and six hundredths."
+      },
+      {
+        "q": "A recording lasts 3.2 seconds. You remove 0.15 seconds. How many seconds remain?",
+        "answer": 3.05,
+        "why": "Count in hundredths. Take 15 from 320 to leave 305, which is 3.05 seconds. Writing 3.5 would put 5 in the tenths place."
+      }
+    ],
+    "summary": "Decimals extend place value beyond ones. To compare or combine decimals, work in a shared unit like hundredths.",
+    "review": "Without notes, explain why 0.7, 0.70 and 70/100 land at the same spot. Find two decimals whose sum lands there too.",
+    "refs": [
+      [
+        "OpenStax Prealgebra · Decimals",
+        "https://openstax.org/books/prealgebra/pages/5-key-concepts"
+      ]
+    ],
+    "prereqs": [
+      "fractions"
+    ]
+  },
+  {
+    "id": "ratios",
+    "stage": 1,
+    "subject": "Basic Mathematics",
+    "course": "Everyday arithmetic",
+    "unit": "Comparing quantities",
+    "topic": "Ratios",
+    "title": "Scaling a pattern with ratios",
+    "minutes": 12,
+    "difficulty": "Beginner",
+    "goals": [
+      "Distinguish a comparison of two parts from a comparison with the total.",
+      "Scale a ratio and calculate an amount per one unit."
+    ],
+    "requires": "Multiply and divide whole numbers and identify the parts of a fraction.",
+    "intro": "A mosaic alternates groups of two dark tiles and three bright tiles. A larger wall needs 18 bright tiles. How many dark ones will keep the pattern intact?",
+    "sections": [
+      {
+        "title": "Label both sides of a ratio",
+        "body": "A ratio describes how much of one quantity goes with another. In the mosaic, the ratio of dark tiles to bright tiles reads “two to three” and can be written 2:3. The labels fix the order. Reversing the question to bright tiles to dark tiles gives 3:2.\n\nEach repeat has five tiles altogether. Comparing dark tiles to all tiles gives 2:5. The fraction of the whole that is dark is 2/5. Before writing numbers, identify whether the second quantity is another part or the entire collection.",
+        "example": "A flag has four white stripes and one blue stripe. How would you compare the stripes?",
+        "steps": [
+          "Write white to blue in the given order, 4:1.",
+          "Count all the stripes. Four plus one makes five.",
+          "White to all stripes is 4:5, so 4/5 of the stripes are white."
+        ]
+      },
+      {
+        "title": "Repeat the entire pattern",
+        "body": "Equivalent ratios have the same relative amounts. Making six copies of a pattern multiplies each quantity by six. The multiplier is the scale factor. Dividing both quantities by a shared positive factor reverses that process.",
+        "example": "How many dark tiles go with 18 bright tiles at a ratio of 2:3?",
+        "steps": [
+          "Each repeat needs three bright tiles. The 18 bright tiles supply 18 ÷ 3 = 6 repeats.",
+          "Each repeat needs two dark tiles, so count 6 × 2 = 12 dark tiles.",
+          "Check by dividing 12 and 18 by six. This restores the original 2:3."
+        ]
+      },
+      {
+        "title": "Compare amounts per one",
+        "body": "A rate compares quantities with different units, like tiles laid per minute. A unit rate gives the first amount for one unit of the second. Divide the first amount by the second, keeping the labels. An average rate describes the entire interval. To predict another interval, you need a reason to expect the same pace.",
+        "example": "A builder lays 28 tiles in four minutes. How many tiles could they lay in six minutes at this pace?",
+        "steps": [
+          "Find the average for one minute by sharing 28 across four minutes. That is seven tiles per minute.",
+          "Six minutes at seven tiles each give 6 × 7 = 42 tiles. The prediction assumes the pace holds."
+        ]
+      }
+    ],
+    "apply": "Design a repeating border using three circles and two squares. Draw four repeats. Compare the ratio of circles to squares with the fraction of all shapes that are circles.",
+    "mistake": "Adding one tile to both colors changes 2:3 to 3:4. Two repeats of the original would give 4:6. Scaling works by repeating each part equally many times.",
+    "practice": [
+      {
+        "q": "A kit has five wheels and two gears. What is the ratio of gears to wheels?",
+        "answer": 2,
+        "why": "Place gears first and wheels second to get 2:5. Seven counts every part in the kit.",
+        "hint": "Say each label aloud before writing its number.",
+        "options": [
+          "5:2",
+          "2:7",
+          "2:5"
+        ]
+      },
+      {
+        "q": "A repeated design uses one star per four dots. How many dots go with nine stars?",
+        "answer": 36,
+        "why": "Nine stars mean nine copies of the design. Each contains four dots. Nine groups of four give 36.",
+        "hint": "How many copies does one star represent?"
+      },
+      {
+        "q": "A printer produces 48 pages in six minutes. What is the average number of pages per minute?",
+        "answer": 8,
+        "why": "Divide 48 pages by six minutes. Eight pages in each of six minutes would account for all 48.",
+        "hint": "Share the total across the minutes."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A bowl holds four round beads and six square beads. What fraction of all beads are round?",
+        "answer": 0.4,
+        "why": "The whole has 4 + 6 = 10 beads. Four of those ten are round, so the fraction is 4/10. A denominator of six would compare rounds with squares."
+      },
+      {
+        "q": "Which ratio is equivalent to 3:5?",
+        "answer": 1,
+        "why": "Four copies give 12 of the first part and 20 of the second. Adding the same amount to each count changes the ratio.",
+        "options": [
+          "6:8",
+          "12:20",
+          "5:3"
+        ]
+      },
+      {
+        "q": "For every three short pieces, a model uses two long ones. How many short pieces go with 14 long ones?",
+        "answer": 21,
+        "why": "Fourteen long pieces supply seven groups of two. Each needs three short pieces, so seven groups use 21."
+      },
+      {
+        "q": "A reader covers 45 pages in five days. What is the average in pages per day?",
+        "answer": 9,
+        "why": "Divide pages by days to get 45 ÷ 5 = 9. The average alone does not tell us how many were read on any specific day."
+      },
+      {
+        "q": "Which worker finished more boxes per hour on average?",
+        "answer": 0,
+        "why": "Divide 24 by three to get eight per hour. Divide 35 by five to get seven per hour. Comparing totals alone ignores time.",
+        "options": [
+          "Rey finished 24 in 3 hours.",
+          "Jin finished 35 in 5 hours.",
+          "They had equal rates."
+        ]
+      }
+    ],
+    "summary": "A ratio keeps labels in order. Scale both quantities by the same factor. Divide to express a rate per one unit.",
+    "review": "Tomorrow, create two different batches with the same ratio of triangles to circles. Explain how you checked they match.",
+    "refs": [
+      [
+        "OpenStax Prealgebra · Ratios and rate",
+        "https://openstax.org/books/prealgebra/pages/5-6-ratios-and-rate"
+      ]
+    ],
+    "prereqs": [
+      "decimals"
+    ]
+  },
+  {
+    "id": "percentages",
+    "stage": 1,
+    "subject": "Basic Mathematics",
+    "course": "Everyday arithmetic",
+    "unit": "Comparing quantities",
+    "topic": "Percentages",
+    "title": "What counts as 100 percent?",
+    "minutes": 12,
+    "difficulty": "Beginner",
+    "goals": [
+      "Express a part of a whole as a percent.",
+      "Find a percentage of a quantity and distinguish it from the amount remaining."
+    ],
+    "requires": "Read decimals and scale equivalent fractions or ratios.",
+    "intro": "Two teams each finished 12 tasks. One team had 16 tasks on its list and the other had 24. What would make their progress easier to compare?",
+    "sections": [
+      {
+        "title": "Use the same sized scale",
+        "body": "Percent means “per hundred.” The symbol % signals that scale. A full list represents 100%. Half a list represents 50% because half of 100 is 50. The meaning of 50% depends on which list you choose as the whole.\n\nWrite the part over the whole, then find an equivalent fraction with 100 on the bottom. For example, 3/5 becomes 60/100 by multiplying both numbers by 20. That makes 3/5, 0.60 and 60% different ways of expressing the same share.",
+        "example": "What percentage of each team’s list is finished?",
+        "steps": [
+          "For the first team, 12/16 simplifies to 3/4 when you divide both numbers by four.",
+          "Multiply 3 and 4 by 25 to get 75/100. The first team is 75% finished.",
+          "For the second team, 12/24 is half, or 50%. The same count covers a smaller share of the longer list."
+        ]
+      },
+      {
+        "title": "Build a percentage from easier pieces",
+        "body": "To find a percentage of a quantity, decide which quantity represents 100%. Divide that whole into 100 equal parts and count as many as the percent specifies. Often a shortcut is to group the parts. Ten percent is one tenth, so divide the whole by ten. Five percent is half of ten percent. Twenty-five percent is one quarter.\n\nIf the question asks what remains, subtract the part from the whole. You can check that the used share and remaining share add to 100%.",
+        "example": "An audio editor removes 15% of a 120-second clip. How many seconds remain?",
+        "steps": [
+          "The whole clip is 120 seconds. Ten percent uses one tenth of 120, or 12 seconds.",
+          "Five percent takes half that time, six seconds. Together 15% accounts for 18 seconds.",
+          "Remove 18 from 120. The edited clip lasts 102 seconds, which is the remaining 85%."
+        ]
+      }
+    ],
+    "apply": "Draw a progress bar for a 20-page story. Mark each page as a five-percent step. Shade seven pages and label both the percentage read and the percentage remaining.",
+    "mistake": "The percent sign carries a value. A share of 0.8 is eight tenths, or 80%. Writing 0.8% would mean less than one part in a hundred.",
+    "practice": [
+      {
+        "q": "Which percent is the same as 0.35?",
+        "answer": 1,
+        "why": "The decimal is 35 hundredths. The percent sign already means per hundred, so write 35%.",
+        "hint": "Write the decimal as a fraction out of 100.",
+        "options": [
+          "3.5%",
+          "35%",
+          "350%"
+        ]
+      },
+      {
+        "q": "A group reviews 8 out of 20 drawings. What percent is that? Enter the number without the percent sign.",
+        "answer": 40,
+        "why": "Multiply both 8 and 20 by five to get 40/100. The reviewed share is 40%.",
+        "hint": "Scale the full set of 20 up to 100."
+      },
+      {
+        "q": "Find 15% of 60 minutes. Enter minutes.",
+        "answer": 9,
+        "why": "Ten percent of 60 is six. Five percent is three. Their sum is nine minutes. Subtracting from 60 would instead give the remaining minutes.",
+        "hint": "Combine one tenth with half of one tenth."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "For a 40-question survey, which quantity represents 100% of the questions?",
+        "answer": 2,
+        "why": "The full survey establishes the base of 40 questions. The 100 in a percentage gives a comparison scale.",
+        "options": [
+          "1 question",
+          "100 questions",
+          "40 questions"
+        ]
+      },
+      {
+        "q": "Which decimal is equivalent to 7%?",
+        "answer": 0,
+        "why": "Seven per hundred means 7/100, written 0.07. Seven tenths would be 70%.",
+        "options": [
+          "0.07",
+          "0.7",
+          "7"
+        ]
+      },
+      {
+        "q": "Six of eight boxes are full. What percent are full? Enter the number without the percent sign.",
+        "answer": 75,
+        "why": "Six eighths simplifies to three quarters. One quarter equals 25%, so three quarters equal 75%."
+      },
+      {
+        "q": "There are 32 students. How many make up 25% of the group?",
+        "answer": 8,
+        "why": "A quarter of 100 is 25, so split the group into four equal parts. Each part has eight students."
+      },
+      {
+        "q": "You used 30% of a 90-minute session. How many minutes are left?",
+        "answer": 63,
+        "why": "Ten percent is nine minutes and 30% is three times that, or 27 minutes used. Subtract 27 from 90 to leave 63."
+      }
+    ],
+    "summary": "Name the whole before calculating. Write shares per hundred to compare them, and use simple fractions to find percentages of actual quantities.",
+    "review": "Pick a collection of 40 objects or draw 40 dots. Mark 10%, 25% and 50% of the same collection. Explain how the counts would change with 80 objects.",
+    "refs": [
+      [
+        "OpenStax Prealgebra · Percents",
+        "https://openstax.org/books/prealgebra/pages/6-key-concepts"
+      ]
+    ],
+    "prereqs": [
+      "ratios"
+    ]
+  },
+  {
+    "id": "negative-numbers",
+    "stage": 1,
+    "subject": "Basic Mathematics",
+    "course": "Everyday arithmetic",
+    "unit": "Rules for calculation",
+    "topic": "Negative numbers",
+    "title": "Moving on both sides of zero",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "goals": [
+      "Order integers on a number line.",
+      "Add and subtract signed numbers by tracking direction.",
+      "Predict the sign of a product or quotient."
+    ],
+    "requires": "Compare whole numbers and use the four arithmetic operations.",
+    "intro": "You start on parking level −2, two levels below the street. A friend waits on level 3. How many levels must the elevator climb?",
+    "sections": [
+      {
+        "title": "Give zero a meaning",
+        "body": "Integers are the whole numbers and their negatives. Zero marks a reference point. On a horizontal number line, positive numbers lie to its right and negative numbers to its left. Zero itself is neither positive nor negative. A number farther right is greater. For example, −1 is greater than −4.\n\nOpposites sit the same distance from zero on different sides, like 3 and −3. Their distance from zero is called absolute value. A pair of straight bars names it, so |−3| = 3. Distance has no direction.",
+        "example": "How far is it from level −2 to level 3?",
+        "steps": [
+          "Take two upward steps from −2, visiting −1 and then zero.",
+          "Climb three more levels from zero to 3. The total climb is 2 + 3 = 5 levels."
+        ]
+      },
+      {
+        "title": "Read addition as a move",
+        "body": "A plus sign tells you to apply a change. Adding a positive number moves right, while adding a negative moves left. Parentheses can keep the sign with the number, so 2 + (−5) means start at 2 and move five places left to −3.\n\nSubtracting a change means undoing it. To undo a move left, move right by the same amount. That is why subtracting a negative amounts to adding its positive opposite. To subtract a positive, move left.",
+        "example": "An elevator finishes at −1 after a change of −4 levels. Where did it start?",
+        "steps": [
+          "To find the starting point, undo the last change using −1 − (−4).",
+          "Undo four steps down by going four steps up. From −1, one step reaches zero and three more reach 3.",
+          "Check the original trip. Starting at 3 and adding −4 ends at −1."
+        ]
+      },
+      {
+        "title": "Find the sign before multiplying",
+        "body": "Three changes of −2 give −6, so 3 × (−2) = −6. Watch what happens as the first factor drops by one each time. Two copies of −2 give −4, one gives −2 and zero gives 0. Each time, removing one negative change increases the result by two. Continuing the pattern gives (−1) × (−2) = 2 and (−2) × (−2) = 4.\n\nFor two nonzero factors, matching signs give a positive product and differing signs give a negative product. Division finds a missing factor, so the same sign rule works for division of nonzero numbers.",
+        "example": "Find (−18) ÷ (−3).",
+        "steps": [
+          "The signs match. A positive answer multiplied by −3 would give a negative total.",
+          "Use 18 ÷ 3 = 6. Check that 6 × (−3) = −18."
+        ]
+      }
+    ],
+    "apply": "Draw levels −4 through 4 on a strip of paper. Start at −3 and move up five levels, then down four. Reverse both moves in reverse order and check that you get back to −3.",
+    "mistake": "Two negatives in a sum still move you left. In −2 + (−3), start at −2 and move left three more to reach −5. Use the matching-sign shortcut for multiplication or division.",
+    "practice": [
+      {
+        "q": "Which level is higher?",
+        "answer": 2,
+        "why": "Level −1 is one step below zero. The other levels are farther below zero.",
+        "hint": "Start at zero and count down to each level.",
+        "options": [
+          "−8",
+          "−4",
+          "−1"
+        ]
+      },
+      {
+        "q": "Evaluate −3 + 7.",
+        "answer": 4,
+        "why": "Three steps right reach zero. The remaining four steps reach 4. A result of 10 would add the distances while ignoring direction.",
+        "hint": "How many steps get you to zero?"
+      },
+      {
+        "q": "Find 1 − (−5).",
+        "answer": 6,
+        "why": "Undoing a five-step move left means going five steps right from 1, ending at 6.",
+        "hint": "Reverse the direction of the change in parentheses."
+      },
+      {
+        "q": "Find (−4) × 3.",
+        "answer": -12,
+        "why": "Three groups of −4 give −4 + (−4) + (−4) = −12. The factors have different signs.",
+        "hint": "Think of three identical drops of four levels."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is |−9|?",
+        "answer": 9,
+        "why": "The bars ask for distance from zero. That is nine steps, regardless of direction."
+      },
+      {
+        "q": "Find −5 + (−2).",
+        "answer": -7,
+        "why": "From −5, move two places left and reach −7. Adding a negative moves you farther below zero here."
+      },
+      {
+        "q": "An elevator starts on level −3 and finishes on level 4. How many levels did it climb?",
+        "answer": 7,
+        "why": "It climbs three levels to reach zero and four more to reach 4. This gives 4 − (−3) = 7."
+      },
+      {
+        "q": "Which expression gives a positive answer?",
+        "answer": 1,
+        "why": "Matching negative factors give a positive product of 12. The sum is −7 and the quotient with differing signs is −3.",
+        "options": [
+          "−3 + (−4)",
+          "(−3) × (−4)",
+          "(−12) ÷ 4"
+        ]
+      },
+      {
+        "q": "Find 20 ÷ (−5).",
+        "answer": -4,
+        "why": "The signs differ. A factor of −4 multiplied by −5 restores positive 20."
+      }
+    ],
+    "summary": "Numbers farther right are greater. Adding applies a change and subtracting undoes one. For products or quotients of nonzero values, compare the signs.",
+    "review": "Use your number line tomorrow to explain how −2 + (−4) and −2 − (−4) lead to different endpoints. Then work out (−2) × (−4) and explain its sign.",
+    "refs": [
+      [
+        "OpenStax Prealgebra · Integers",
+        "https://openstax.org/books/prealgebra/pages/3-key-concepts"
+      ]
+    ],
+    "prereqs": [
+      "add-subtract"
+    ]
+  },
+  {
+    "id": "operation-order",
+    "stage": 1,
+    "subject": "Basic Mathematics",
+    "course": "Everyday arithmetic",
+    "unit": "Rules for calculation",
+    "topic": "Order of operations",
+    "title": "Which calculation comes first?",
+    "minutes": 13,
+    "difficulty": "Beginner",
+    "goals": [
+      "Evaluate a calculation with groups, powers and multiple operations.",
+      "Choose parentheses to represent a real situation."
+    ],
+    "requires": "Add, subtract, multiply and divide integers.",
+    "intro": "Three friends each bring four books. You bring two more. A classmate writes 2 + 3 × 4 and gets 20. Could that describe your collection?",
+    "sections": [
+      {
+        "title": "Show what belongs together",
+        "body": "An expression is a set of numbers and operations describing a value. Evaluating it means finding that value. The order of operations is an agreement about how to read an expression. It lets people write “two extra books and three groups of four” as 2 + 3 × 4. Multiplication forms groups before addition joins amounts.\n\nParentheses ask you to treat their contents as a unit. With more than one group nested inside another, start with the innermost. A different grouping can tell a different story.",
+        "example": "Compare 2 + 3 × 4 with (2 + 3) × 4.",
+        "steps": [
+          "Three groups of four give twelve. In the first expression, add the two extra books once to get 14.",
+          "In the second expression, join 2 + 3 first to get 5. Multiplying 5 × 4 gives 20.",
+          "The second expression would fit five people contributing four books each. The first describes the original group."
+        ]
+      },
+      {
+        "title": "Read a power as a compact product",
+        "body": "In a power like 3², the large number is the base and the small raised number is the exponent. For a positive whole exponent, the exponent counts copies of the base multiplied together. Three squared, 3², is 3 × 3 = 9. Two cubed, 2³, is 2 × 2 × 2 = 8.\n\nInside each group, evaluate powers before multiplication and division. Parentheses clarify whether a minus sign belongs to the base. In (−3)² both factors are negative, giving 9. In −3² the power uses 3 as its base, then the minus changes the result to −9.",
+        "example": "Evaluate 2 × (1 + 3)².",
+        "steps": [
+          "Combine the group to get 4. The expression becomes 2 × 4².",
+          "The square applies to 4, giving 4 × 4 = 16.",
+          "Now take twice that amount. The result is 32."
+        ]
+      },
+      {
+        "title": "Break ties from left to right",
+        "body": "After groups and powers, multiplication and division have equal priority. Do whichever of those two comes first as you read left to right. Then handle addition and subtraction, also tied, moving left to right. Rewrite the entire remaining expression at each step to keep signs attached.",
+        "example": "Find 18 − 12 ÷ 3 × 2 + 1.",
+        "steps": [
+          "Among division and multiplication, division comes first here. Replace 12 ÷ 3 with 4 to get 18 − 4 × 2 + 1.",
+          "Multiply 4 × 2 to get 18 − 8 + 1.",
+          "Subtract first, since subtraction is leftmost. Then 10 + 1 = 11."
+        ]
+      }
+    ],
+    "apply": "Write one expression for four bundles of three pencils plus two loose pencils. Write another for four bundles each containing three pencils and two pens. Circle the group that repeats in each story.",
+    "mistake": "An exponent counts factors. In 5², write two copies of 5 and multiply them. Doubling five would describe 2 × 5.",
+    "practice": [
+      {
+        "q": "Evaluate 7 + 2 × 6.",
+        "answer": 19,
+        "why": "Two groups of six give twelve. Join seven more to get 19. Adding first would require parentheses around 7 + 2.",
+        "hint": "Identify the repeated group first."
+      },
+      {
+        "q": "Find (5 − 2)³.",
+        "answer": 27,
+        "why": "The group gives 3, then three factors of 3 give 3 × 3 × 3 = 27. Multiplying 3 by the exponent would give only 9.",
+        "hint": "Work inside parentheses, then write the power as repeated factors."
+      },
+      {
+        "q": "Find 24 ÷ 4 × 2.",
+        "answer": 12,
+        "why": "Division and multiplication tie. Evaluate 24 ÷ 4 = 6 before multiplying by 2. A result of 3 would require grouping 4 × 2.",
+        "hint": "For operations of equal rank, work from left to right."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which expression describes six bags with two red and three blue marbles in each bag?",
+        "answer": 1,
+        "why": "Each bag has a group of 2 + 3 marbles. Both colors repeat in all six bags, so parentheses must include them both.",
+        "options": [
+          "6 × 2 + 3",
+          "6 × (2 + 3)",
+          "6 + 2 × 3"
+        ]
+      },
+      {
+        "q": "Find 16 − 7 + 2.",
+        "answer": 11,
+        "why": "Subtraction and addition share priority. Start with 16 − 7 = 9, then add two. Grouping 7 + 2 would change the problem."
+      },
+      {
+        "q": "Evaluate 2 + 3² × 2.",
+        "answer": 20,
+        "why": "Square 3 to get 9. Multiply 9 by 2 to get 18, then add the first 2 to get 20."
+      },
+      {
+        "q": "Find (−4)².",
+        "answer": 16,
+        "why": "The minus sign belongs to the grouped base. Multiply −4 by −4 for a positive 16."
+      },
+      {
+        "q": "Evaluate 30 ÷ (2 + 3) × 4 − 5.",
+        "answer": 19,
+        "why": "The group gives five. Divide 30 by five for six. Multiply six by four for 24 and subtract five to get 19."
+      }
+    ],
+    "summary": "Resolve groups from the inside, then powers, then multiplication and division, then addition and subtraction. Resolve each tied pair from left to right.",
+    "review": "Write a short story for 8 + 2 × 5 and another for (8 + 2) × 5. Tomorrow, solve both and explain why the totals differ.",
+    "refs": [
+      [
+        "OpenStax Prealgebra · The language of algebra",
+        "https://openstax.org/books/prealgebra/pages/2-key-concepts"
+      ],
+      [
+        "OpenStax Prealgebra · Integers",
+        "https://openstax.org/books/prealgebra/pages/3-key-concepts"
+      ]
+    ],
+    "prereqs": [
+      "negative-numbers",
+      "multiply-divide"
+    ]
+  },
+  {
+    "id": "measure-shapes",
+    "stage": 1,
+    "subject": "Basic Mathematics",
+    "course": "Everyday arithmetic",
+    "unit": "Shapes and measurement",
+    "topic": "Basic geometry and measurement",
+    "title": "The border and the space inside",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "goals": [
+      "Measure a length and convert meters to centimeters.",
+      "Calculate perimeter and area for rectangles.",
+      "Use half a rectangle to find the area of a right triangle."
+    ],
+    "requires": "Add, subtract, multiply and divide whole numbers. Recognize one half.",
+    "intro": "A display board needs tape around its edge and paper over its face. You can use the same ruler for both jobs. Why do they call for different calculations?",
+    "sections": [
+      {
+        "title": "Measure equal intervals",
+        "body": "Geometry studies shapes and space. A length tells how far apart two points are. A unit is an agreed amount used for measuring. One meter (m) contains 100 centimeters (cm). Measuring the same length in the smaller unit takes more units. Two meters therefore cover 200 centimeters.\n\nLine up the start of an object with zero on a ruler. If you start at a different mark, subtract that starting reading from the ending reading. Counting every mark, including both ends, counts one too many. Convert mixed units to the same unit before adding lengths.",
+        "example": "A paper strip starts at the 3 cm mark and ends at 17 cm. How long would it be with one extra meter added?",
+        "steps": [
+          "The strip covers 17 − 3 = 14 intervals of one centimeter.",
+          "One meter adds 100 cm. The new length is 14 + 100 = 114 cm."
+        ]
+      },
+      {
+        "title": "Walk the edge and tile the face",
+        "body": "A rectangle has four straight sides and four right angles. A right angle is a square corner, like the corner of a sheet of paper. Opposite sides match in length. A square is a rectangle with all four sides equal. Perimeter is the distance around a shape. Add all its side lengths.\n\nArea measures the surface inside. A square centimeter (cm²) is the area of a square one centimeter on each side. To tile a rectangle with these squares, count how many fit in one row and multiply by the number of rows. That is why area equals length times width for a rectangle.",
+        "example": "How much tape and paper cover the edge and face of a 12 cm by 5 cm board, ignoring overlap?",
+        "steps": [
+          "Trace the four sides. They measure 12, 5, 12 and 5 cm.",
+          "Add those lengths to get 34 cm of tape.",
+          "Each row of paper covers 12 square centimeters and there are five rows, so the paper covers 60 cm²."
+        ]
+      },
+      {
+        "title": "Cut across opposite corners",
+        "body": "A triangle has three straight sides. A right triangle has one square corner. A line joining opposite corners of a rectangle is a diagonal. It splits the rectangle into two matching right triangles that cover the rectangle together. Turning one halfway around places it over the other, so their areas are equal.\n\nFor a right triangle, use the two sides that meet at the square corner as base and height. Multiply them, then divide by two for the area.",
+        "example": "A triangular pennant has sides of 8 cm and 6 cm meeting at its square corner. What area does it cover?",
+        "steps": [
+          "Draw a matching right triangle to complete an 8 cm by 6 cm rectangle.",
+          "The whole rectangle covers 8 × 6 = 48 cm².",
+          "One pennant uses half of that, or 24 cm²."
+        ]
+      }
+    ],
+    "apply": "Sketch two possible posters on grid paper, one 3 by 8 squares and the other 4 by 6. Count their areas and compare the border lengths. Which needs less tape for the same coverage?",
+    "mistake": "A length of 1 m equals 100 cm, but a square meter contains 100 rows of 100 square centimeters. Converting an area requires accounting for both directions.",
+    "practice": [
+      {
+        "q": "A line starts at 4 cm and ends at 13 cm on a ruler. How long is it in centimeters?",
+        "answer": 9,
+        "why": "Subtract the starting mark from the ending mark. The nine intervals from 4 to 13 give 9 cm. Counting both marks as intervals would give ten.",
+        "hint": "Count the spaces between marks."
+      },
+      {
+        "q": "How many centimeters of trim frame a rectangular card 7 cm long and 4 cm wide?",
+        "answer": 22,
+        "why": "The four sides measure 7, 4, 7 and 4 cm. Adding gives 22 cm. The product 28 describes the area in square centimeters.",
+        "hint": "Trace all four sides."
+      },
+      {
+        "q": "A right triangle has a 10 cm base and a 7 cm height meeting at its square corner. How many square centimeters does it cover?",
+        "answer": 35,
+        "why": "The matching rectangle covers 10 × 7 = 70 cm². One of the two matching triangles covers 35 cm².",
+        "hint": "Complete the surrounding rectangle, then take half."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Convert 3 m and 8 cm into centimeters.",
+        "answer": 308,
+        "why": "Three meters make 300 centimeters. Add the remaining eight centimeters. Adding 3 and 8 directly mixes units."
+      },
+      {
+        "q": "Which unit measures the area of a postcard?",
+        "answer": 0,
+        "why": "Square centimeters count tiles across a surface. Centimeters and meters measure lengths.",
+        "options": [
+          "cm²",
+          "cm",
+          "m"
+        ]
+      },
+      {
+        "q": "A square has a side length of 6 cm. Find its perimeter in centimeters.",
+        "answer": 24,
+        "why": "Four equal sides give 6 + 6 + 6 + 6 = 24 cm. The product 6 × 6 would give its area."
+      },
+      {
+        "q": "A rectangle is 9 cm by 4 cm. How many one-centimeter squares cover it with no gaps or overlaps?",
+        "answer": 36,
+        "why": "Four rows of nine unit squares give 36 squares. Adding the side lengths would give the border instead."
+      },
+      {
+        "q": "A diagonal divides a rectangle of area 54 cm² into two matching triangles. What is the area of one triangle in square centimeters?",
+        "answer": 27,
+        "why": "The triangles fill the rectangle and have the same area, so divide 54 by two. Each covers 27 cm²."
+      }
+    ],
+    "summary": "Measure length in equal intervals. Perimeter adds boundary lengths and area counts square units inside. A diagonal halves a rectangle’s area.",
+    "review": "Draw a 5 cm by 8 cm rectangle. Find its perimeter and area. Draw one diagonal and explain how the two triangle areas rebuild the rectangle.",
+    "refs": [
+      [
+        "OpenStax Prealgebra · Geometry",
+        "https://openstax.org/books/prealgebra/pages/9-key-concepts"
+      ],
+      [
+        "OpenStax Prealgebra · Systems of measurement",
+        "https://openstax.org/books/prealgebra/pages/7-5-systems-of-measurement"
+      ]
+    ],
+    "prereqs": [
+      "multiply-divide",
+      "fractions"
+    ]
+  }
+]

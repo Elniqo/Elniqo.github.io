@@ -1,0 +1,12 @@
+[
+ {"Learning How to Learn":["Independent study"],"Basic Mathematics":["Everyday arithmetic"],"Reading Comprehension":["Reading closely"],"Scientific Thinking":["From questions to evidence"],"Internet Basics":["From devices to digital citizenship"]},
+ {"Mathematics":["Pre-Algebra","Algebra I","Geometry","Algebra II","Trigonometry","Precalculus","Calculus","Statistics","Probability","Linear Algebra","Discrete Mathematics"],
+ "Physics":["Measurement and units","Motion","Forces","Newton's laws","Work and energy","Momentum","Thermodynamics","Waves","Electricity","Magnetism","Optics","Relativity","Introductory quantum mechanics"],
+ "Chemistry":["Matter","Atomic structure","Periodic table","Chemical bonding","Chemical formulas","Chemical reactions","Stoichiometry","Solutions","Acids and bases","Thermochemistry","Organic chemistry fundamentals"],
+ "Biology":["Characteristics of life","Cell biology","Genetics fundamentals","Evolution","Anatomy","Physiology","Ecology","Biodiversity"],
+ "Computer Science":["Computational thinking","Computer architecture","Binary","Programming fundamentals","Algorithms","Data structures","Databases","Networking","Defensive digital security"],
+ "Humanities and Social Sciences":["World History","United States History","Geography","Government","Economics","Philosophy","Psychology","Sociology","Ethics","Literature","Writing","Languages"],
+ "Earth and Space Science":["Geology","Atmospheric science","Climate science","Astronomy","Planetary science","Astrophysics","Cosmology"]},
+ {"Engineering":["Engineering fundamentals","Mechanical engineering","Electrical engineering","Civil engineering","Aerospace engineering"],"Computing":["Software development","Web development"],"Research":["Data analysis","Research methods"],"Business":["Entrepreneurship","Financial literacy","Project management"],"Communication":["Communication","Leadership"],"Design":["Architecture","Design","Practical problem-solving"]},
+ {"Computing":["Artificial intelligence","Machine learning","Robotics","Automation","Advanced computing"],"Space":["Space exploration","Space infrastructure"],"Energy":["Renewable energy","Advanced energy science"],"Sustainability":["Sustainable infrastructure","Systems thinking","Resource management","Planetary sustainability"],"Materials":["Materials science","Biotechnology concepts"],"Society":["Future economics","Civilization development","Kardashev scale"]}
+]

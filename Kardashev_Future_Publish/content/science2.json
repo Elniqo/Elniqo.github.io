@@ -1,0 +1,1205 @@
+[
+  {
+    "id": "heat-work",
+    "stage": 2,
+    "subject": "Physics",
+    "course": "Thermodynamics",
+    "unit": "Conservation of energy",
+    "topic": "First law",
+    "title": "Where does the energy go?",
+    "minutes": 18,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Separate energy transfers from energy stored inside a system.",
+      "Calculate a change in internal energy using signed heat and work."
+    ],
+    "requires": "Add and subtract signed numbers. Energy is measured in joules (J).",
+    "intro": "A gas in a sealed cylinder absorbs 60 J while pushing a sliding lid outward. Did all 60 J stay in the gas? To find out, draw a boundary around the gas and follow what crosses it.",
+    "sections": [
+      {
+        "title": "Choose a system",
+        "body": "The system is the part of the world you choose to track. Everything outside its boundary is the surroundings. A closed system can exchange energy while keeping the same matter inside. We consider fixed amounts of gas with no overall change in the motion or height of the gas as a whole.\n\nInternal energy U includes the microscopic motion and interactions of the particles. Heat Q is energy transferred because of a temperature difference. Mechanical work transfers energy when a force moves something. A gas can do work by pushing a lid, called a piston, through a distance.",
+        "example": "A warmer wall supplies 12 J to gas under a fixed piston. What crosses the gas boundary?",
+        "steps": [
+          "The gas is our system. The warmer wall is in the surroundings.",
+          "The temperature difference drives 12 J of heat into the gas.",
+          "The piston stays still. The gas exerts a force but does no piston work. All 12 J increase its internal energy."
+        ]
+      },
+      {
+        "title": "Account for both paths",
+        "body": "Use Q positive for heat entering and negative for heat leaving. Use W positive for work the gas does on the surroundings. This convention counts outward work as a cost to the gas.\n\nThe first law of thermodynamics expresses conservation of energy. With only these transfers, ΔU = Q − W. The Greek letter Δ means change, final minus initial. Subtracting W removes energy the system has passed on.",
+        "example": "In the opening cylinder the gas does 25 J of work. Its initial internal energy was 140 J. What is the final value?",
+        "steps": [
+          "Set Q = +60 J and W = +25 J.",
+          "Subtract the work. ΔU = 60 − 25 = +35 J.",
+          "Add the change to the starting value. U ends at 140 + 35 = 175 J. The 35 J gain and 25 J of work account for all 60 J."
+        ]
+      },
+      {
+        "title": "When the surroundings push back",
+        "body": "If the piston compresses the gas, the surroundings do work on it. Our W measures work done by the gas, so W is negative during compression. Subtracting this negative amount adds energy. Decide each sign before doing arithmetic.",
+        "example": "During compression the surroundings do 30 J of work on the gas and 8 J leave as heat. Does U rise?",
+        "steps": [
+          "Heat leaves, so Q = −8 J. Work enters, so W = −30 J.",
+          "ΔU = −8 − (−30) = −8 + 30 = +22 J.",
+          "U rises because compression supplies more energy than cooling removes."
+        ]
+      }
+    ],
+    "apply": "Picture gas compressed in a bicycle pump during a closed part of the stroke. Draw an arrow for incoming work. If the gas gets warmer than the barrel, add an arrow for heat leaving. Label the signs using the gas as your system.",
+    "mistake": "Heat describes a transfer. Once energy has crossed the boundary, account for it in the internal energy of the gas. Counting the incoming heat again as stored heat counts it twice.",
+    "practice": [
+      {
+        "q": "Gas absorbs 28 J and does 10 J of work. Find ΔU in J.",
+        "answer": 18,
+        "why": "Both symbols are positive here. Only 28 − 10 = 18 J stay in the gas.",
+        "hint": "Put heat in the Q column and work by the gas in W. Then subtract."
+      },
+      {
+        "q": "Which observation shows mechanical work by the gas?",
+        "options": [
+          "The wall gets cooler",
+          "A fixed lid feels pressure",
+          "The gas lifts a weighted piston"
+        ],
+        "answer": 2,
+        "why": "Lifting the piston requires force through a distance. Pressure alone lacks displacement and cooling alone does not establish motion.",
+        "hint": "Look for motion caused by the force."
+      },
+      {
+        "q": "Gas releases 15 J of heat with the piston fixed. Find ΔU in J.",
+        "answer": -15,
+        "why": "Q = −15 J and W = 0. With no incoming energy, the gas loses 15 J.",
+        "hint": "Heat is leaving. Does the piston travel?"
+      },
+      {
+        "q": "The piston does 24 J of work on gas that loses 9 J as heat. Find ΔU in J.",
+        "answer": 15,
+        "why": "W = −24 J and Q = −9 J. The balance is −9 − (−24) = +15 J.",
+        "hint": "The gas receives work. Choose a negative W."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "The surroundings do 7 J of work on a gas. What is W in our convention, in J?",
+        "answer": -7,
+        "why": "W counts outward work as positive. Work enters the gas, so W is −7 J."
+      },
+      {
+        "q": "A gas does 45 J of work and absorbs 30 J of heat. Find ΔU in J.",
+        "answer": -15,
+        "why": "The gas sends out more than it receives. 30 − 45 = −15 J."
+      },
+      {
+        "q": "Which quantity records the microscopic energy of a gas at a given instant?",
+        "options": [
+          "Heat Q",
+          "Internal energy U",
+          "Work W"
+        ],
+        "answer": 1,
+        "why": "U describes the gas at that instant. Q and W track transfers during a process."
+      },
+      {
+        "q": "A gas starts at 90 J, absorbs 16 J and does 6 J of work. Give its final internal energy in J.",
+        "answer": 100,
+        "why": "ΔU = 16 − 6 = 10 J. Add the gain to 90 J to get 100 J."
+      },
+      {
+        "q": "Gas does 18 J of work while ΔU is zero. Find Q in J.",
+        "answer": 18,
+        "why": "Set 0 = Q − 18. The incoming heat must exactly replace the outgoing work, so Q = +18 J."
+      }
+    ],
+    "summary": "With heat in positive and work by the gas positive, ΔU = Q − W. Draw arrows first and use the change to update the starting energy.",
+    "review": "Tomorrow sketch compression with and without heat loss. Explain why ΔU can be positive in both sketches.",
+    "refs": [
+      [
+        "15.1 The First Law of Thermodynamics - College Physics | OpenStax",
+        "https://openstax.org/books/college-physics/pages/15-1-the-first-law-of-thermodynamics"
+      ]
+    ],
+    "prereqs": [
+      "kinetic"
+    ]
+  },
+  {
+    "id": "charge-flow",
+    "stage": 2,
+    "subject": "Physics",
+    "course": "Electricity",
+    "unit": "Moving charge",
+    "topic": "Current",
+    "title": "How much charge passes each second?",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "goals": [
+      "Distinguish charge from current and match each to its unit.",
+      "Use an interval to calculate average current or transferred charge."
+    ],
+    "requires": "Multiply and divide decimals. One minute contains 60 seconds.",
+    "intro": "A meter counts 12 coulombs passing one point in a wire. Is that a large current? The answer depends on how long the count took.",
+    "sections": [
+      {
+        "title": "Count a crossing",
+        "body": "Electric charge is a property of matter that can have either sign. The unit of charge is the coulomb (C). Imagine a gate across a wire. Electric current describes the rate of net charge passing through the gate. Net means opposite contributions count against each other.\n\nBy convention, current points in the direction positive charge would move. Electrons carry negative charge. If they are the only moving charges, conventional current points opposite to their drift, the small average motion of the electrons.",
+        "example": "An arrow points right along a wire. The electrons drift left. Which way does conventional current point?",
+        "steps": [
+          "Identify the moving carriers as negative.",
+          "Negative charge going left contributes the same current direction as positive charge going right.",
+          "Conventional current points right, along the arrow."
+        ]
+      },
+      {
+        "title": "Divide by elapsed time",
+        "body": "For charge passing in one steady direction, use the amounts as positive numbers. Average current I = Q ÷ t, where Q is the charge crossing during the interval and t is the duration in seconds. Dividing finds the charge per second. One ampere (A) equals one coulomb per second.",
+        "example": "Compare 12 C crossing in 3 s with 12 C crossing in 8 s.",
+        "steps": [
+          "The first average is 12 ÷ 3 = 4 A.",
+          "The second is 12 ÷ 8 = 1.5 A.",
+          "The same charge passed each time. The shorter interval has the greater average rate."
+        ]
+      },
+      {
+        "title": "Reconstruct the total",
+        "body": "If an average rate is known, multiply by duration to find charge. Q = I × t because each second contributes I coulombs on average. If current changes between intervals, first find the charge in each interval, then divide the total by the full duration.",
+        "example": "A device draws 2 A for 3 s, then 1 A for 9 s in the same direction. Find the overall average.",
+        "steps": [
+          "The first stretch delivers 2 × 3 = 6 C. The second delivers 1 × 9 = 9 C.",
+          "Add charges to get 15 C over 3 + 9 = 12 s.",
+          "The average is 15 ÷ 12 = 1.25 A. Simply averaging the two rates gives equal weight to unequal durations."
+        ]
+      }
+    ],
+    "apply": "Draw a fictional current log for a sensor that spends 10 seconds awake and 50 seconds idle. Choose a current for each state. Estimate the total charge used in a minute and explain which state contributes more.",
+    "mistake": "An average of 2 A does not guarantee that exactly 2 C moved in every second. A varying current can yield the same overall rate.",
+    "practice": [
+      {
+        "q": "A meter records 18 C in 6 s. Find the average current in A.",
+        "answer": 3,
+        "why": "Divide 18 C by 6 s. Each second accounts for 3 C on average, so I = 3 A.",
+        "hint": "Write the amount above the duration."
+      },
+      {
+        "q": "In a metal wire electrons drift right. Which direction is conventional current?",
+        "options": [
+          "Left",
+          "Right",
+          "There is no current"
+        ],
+        "answer": 0,
+        "why": "Negative carriers moving right give current to the left. Their negative sign reverses the direction.",
+        "hint": "Imagine positive carriers producing the same current."
+      },
+      {
+        "q": "A steady current of 0.5 A lasts 1 minute. How many C pass?",
+        "answer": 30,
+        "why": "Convert the minute to 60 s. Then 0.5 × 60 = 30 C.",
+        "hint": "Use seconds with amperes."
+      },
+      {
+        "q": "A sensor draws 4 A for 1 s then 1 A for 5 s. Find the overall average in A.",
+        "answer": 1.5,
+        "why": "The charges are 4 C and 5 C, giving 9 C in 6 s. Divide to get 1.5 A.",
+        "hint": "Compute charge for each interval before averaging."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which unit equals one ampere?",
+        "options": [
+          "C × s",
+          "s per C",
+          "C per s"
+        ],
+        "answer": 2,
+        "why": "An ampere measures charge each second. The reciprocal measures time per unit of charge."
+      },
+      {
+        "q": "A steady 2.5 A passes for 8 s. Find the charge in C.",
+        "answer": 20,
+        "why": "Each second contributes 2.5 C, so 2.5 × 8 = 20 C."
+      },
+      {
+        "q": "A counter registers 90 C in half a minute. Find the average in A.",
+        "answer": 3,
+        "why": "Half a minute is 30 s. Divide 90 by 30 to obtain 3 A."
+      },
+      {
+        "q": "If a fixed amount of charge crosses in twice the time, what happens to average current?",
+        "options": [
+          "It doubles",
+          "It halves",
+          "It stays the same"
+        ],
+        "answer": 1,
+        "why": "Dividing the same amount by twice the duration gives half the rate."
+      },
+      {
+        "q": "A current is 3 A for 2 s then zero for 6 s. Find the average in A over the entire interval.",
+        "answer": 0.75,
+        "why": "The charge is 3 × 2 + 0 × 6 = 6 C. The idle seconds count toward the duration, giving 6 ÷ 8 = 0.75 A."
+      }
+    ],
+    "summary": "Charge counts how much crossed. Current measures how quickly. Divide total charge in coulombs by total time in seconds to get average amperes.",
+    "review": "Create two different current logs that each transfer 24 C in 12 s. Check that both average 2 A.",
+    "refs": [
+      [
+        "20.1 Current - College Physics | OpenStax",
+        "https://openstax.org/books/college-physics/pages/20-1-current"
+      ]
+    ],
+    "prereqs": [
+      "units",
+      "ratios"
+    ]
+  },
+  {
+    "id": "magnetic-domains",
+    "stage": 2,
+    "subject": "Physics",
+    "course": "Magnetism",
+    "unit": "From atoms to magnets",
+    "topic": "Poles and domains",
+    "title": "Why can a magnet attract plain iron?",
+    "minutes": 16,
+    "difficulty": "Beginner",
+    "goals": [
+      "Predict attraction and repulsion between labeled poles.",
+      "Use a model of magnetic domains to explain why attraction alone cannot identify a permanent magnet."
+    ],
+    "requires": "Subtract whole numbers and compare directions.",
+    "intro": "An unlabeled strip is attracted to the north end of a magnet. Is the near end of the strip a permanent south pole? A second test can reveal a surprise.",
+    "sections": [
+      {
+        "title": "Compare two permanent magnets",
+        "body": "A permanent magnet keeps much of its magnetism when other magnets are removed. Each ordinary bar magnet has two regions called poles, labeled north (N) and south (S). The magnetic field describes magnetic influence throughout the space around it.\n\nFor two aligned bars placed end to end, focus on the nearest poles. Like poles repel, pushing apart. Unlike poles attract, pulling together.",
+        "example": "A fixed bar has its north pole facing right. A second bar on its right has its south pole facing left. What if the second bar is turned end for end?",
+        "steps": [
+          "Initially the facing ends are N and S, so the bars attract.",
+          "Turning the second bar puts its N end nearest the fixed N.",
+          "The pair now repels. Both magnets still have both poles."
+        ]
+      },
+      {
+        "title": "Look inside a piece of iron",
+        "body": "Iron is ferromagnetic. Its atoms can organize into small regions called domains. Within a domain, many atomic magnetic effects line up. Domains pointing in different directions can cancel across the whole piece.\n\nModel a set of equal contributions with arrows pointing only right or left. Assign +1 per right arrow and −1 per left arrow. The sum is a model score for net alignment. Real domains can differ in size and direction.",
+        "example": "An iron strip has five right arrows and three left arrows in this model. What if one left arrow turns right?",
+        "steps": [
+          "Initially 5 − 3 = +2.",
+          "One contribution changes from −1 to +1. Now six arrows point right and two point left.",
+          "The new sum is 6 − 2 = +4. Reversing a contribution changed the sum by two."
+        ]
+      },
+      {
+        "title": "Test an unknown strip",
+        "body": "The field of a nearby magnet can make favorably aligned regions in initially unmagnetized iron grow. This induced magnetization can place the opposite pole at the near end. Turning the magnet around can reverse the induced effect. Either pole can therefore attract ordinary soft iron.\n\nCompare two candidates in an idealized test. One is initially unmagnetized soft iron that readily loses its alignment. The other is a permanent bar magnet with fixed poles. Hold the strip orientation steady and change which pole approaches the same end.",
+        "example": "The unknown end attracts a north test pole and repels a south test pole. What fits?",
+        "steps": [
+          "Attraction to north alone fits either soft iron or a permanent south pole.",
+          "Repulsion from south identifies a fixed like pole among the two candidates.",
+          "The unknown end acts as a permanent south pole."
+        ]
+      }
+    ],
+    "apply": "Make a paper puzzle with one strip labeled N and S and one representing soft iron. Hide the strip names. Write both test outcomes for a partner and ask which observation rules out soft iron.",
+    "mistake": "Zero net alignment in the model still allows many aligned regions inside the material. Cancellation explains how strong local effects can leave a weak overall effect.",
+    "practice": [
+      {
+        "q": "Two bar magnets face S to S. Predict their motion if free to slide along their common line.",
+        "options": [
+          "Pull together",
+          "Push apart",
+          "No interaction"
+        ],
+        "answer": 1,
+        "why": "Both ends have the same label, so they repel. Two south poles behave like two north poles in this test.",
+        "hint": "Compare the two facing labels."
+      },
+      {
+        "q": "Model 7 right and 4 left arrows. What is their signed score?",
+        "answer": 3,
+        "why": "The right arrows contribute +7 and the left arrows −4. Their sum is +3.",
+        "hint": "Subtract left from right."
+      },
+      {
+        "q": "An iron model has 6 arrows each way. Which description fits?",
+        "options": [
+          "There are no domains",
+          "The score is 12",
+          "The overall score is zero"
+        ],
+        "answer": 2,
+        "why": "The twelve contributions cancel in opposite pairs. A zero sum still allows individual domains.",
+        "hint": "Compare the two counts."
+      },
+      {
+        "q": "A fixed end attracts both test poles in turn. Which candidate fits the ideal test?",
+        "options": [
+          "Initially unmagnetized soft iron",
+          "A fixed N end",
+          "A fixed S end"
+        ],
+        "answer": 0,
+        "why": "Soft iron can change its alignment. A fixed pole would repel one of the two test poles.",
+        "hint": "Think about which material can change its near pole."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "An unknown end repels N in the two-candidate test. Identify it.",
+        "options": [
+          "Soft iron",
+          "A permanent N pole",
+          "A permanent S pole"
+        ],
+        "answer": 1,
+        "why": "Repulsion indicates like fixed poles here. Soft iron can be attracted and a south end attracts north."
+      },
+      {
+        "q": "Five left and two right contributions give what signed score?",
+        "answer": -3,
+        "why": "Right contributes +2 and left contributes −5. The sum is −3, indicating a leftward preference."
+      },
+      {
+        "q": "A score begins at zero. Two left arrows turn right. What is the new score?",
+        "answer": 4,
+        "why": "Each change removes −1 and adds +1. Two reversals increase the score by four."
+      },
+      {
+        "q": "What is a magnetic domain in iron?",
+        "options": [
+          "A unit of force",
+          "The gap between bars",
+          "A region with aligned atomic magnetic effects"
+        ],
+        "answer": 2,
+        "why": "A domain lies in the material. Force and the surrounding space describe other parts of the interaction."
+      },
+      {
+        "q": "Only one test has been made. An unknown end attracts S. What remains possible?",
+        "options": [
+          "Both soft iron and a permanent N end",
+          "Only a permanent N end",
+          "Only a permanent S end"
+        ],
+        "answer": 0,
+        "why": "An N end attracts S. Induced alignment in soft iron can give the same observation, so the single test is inconclusive."
+      }
+    ],
+    "summary": "Permanent like poles repel. A field can also align domains in soft iron, producing attraction with either test pole. Repulsion gives more specific evidence in this two-candidate test.",
+    "review": "Sketch three strips with scores of zero, +2 and −2 using six arrows per strip. Then explain why an attraction test alone leaves two possibilities.",
+    "refs": [
+      [
+        "Ch. 22 Section Summary - College Physics for AP® Courses | OpenStax",
+        "https://openstax.org/books/college-physics-ap-courses/pages/22-section-summary"
+      ]
+    ],
+    "prereqs": [
+      "force-map"
+    ]
+  },
+  {
+    "id": "light-clock",
+    "stage": 2,
+    "subject": "Physics",
+    "course": "Relativity",
+    "unit": "Comparing clocks",
+    "topic": "Time dilation",
+    "title": "One light pulse, two elapsed times",
+    "minutes": 21,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Identify the clock that measures proper time for two specified events.",
+      "Explain why the moving clock’s tick takes longer in the station frame and calculate the difference using a supplied factor."
+    ],
+    "requires": "Multiply and divide decimals. For motion at constant speed, time equals distance divided by speed.",
+    "intro": "Imagine a spacecraft coasting past a station. A pulse travels up to a mirror and back inside the craft. Both crews can identify the same pair of events that mark the start and finish of one tick. Can they assign different durations to that same tick?",
+    "sections": [
+      {
+        "title": "Choose the events and the frame",
+        "body": "An event is something that happens at one place and time. A reference frame is a system of positions and synchronized clocks used to assign events places and times. We compare two inertial frames, each moving in a straight line at constant speed relative to the other. Ignore gravity.\n\nWhen two events occur at the same place in one frame, a single clock at rest there measures their proper time interval. We write this as τ, pronounced tau.",
+        "example": "Event A is light leaving a detector fixed to the cabin floor. Event B is the pulse returning to that detector. Which frame measures τ?",
+        "steps": [
+          "In the cabin frame the detector stays at one position. Both events happen there.",
+          "In the station frame the detector moves during the trip, so the events have different positions.",
+          "The cabin clock measures τ. The station can use synchronized clocks along the route."
+        ]
+      },
+      {
+        "title": "Trace the route of the light",
+        "body": "Imagine the ship moving horizontally, with the mirror directly above the detector in the cabin frame. In that frame light goes straight up and down. In the station frame the ship moves sideways while light travels, so the pulse follows two longer diagonal segments.\n\nSpecial relativity gives the same speed c for light in a vacuum in both frames. With the same speed, a longer route takes more time. The station assigns a longer duration to the cabin tick. This difference is time dilation.",
+        "example": "Suppose one leg is 3 distance units in the cabin frame and 5 in the station frame. Compare the full paths.",
+        "steps": [
+          "Double each leg for the round trip. The paths have lengths 6 and 10 units.",
+          "Divide each length by the same light speed c. The durations are 6/c and 10/c.",
+          "Their ratio is 10/6 = 5/3. The station assigns five time units for every three cabin units."
+        ]
+      },
+      {
+        "title": "Use a supplied time factor",
+        "body": "For the same pair of events the station interval equals γ × τ. Gamma, written γ, is the ratio of the longer interval to the proper interval. It depends on relative speed and is at least one. It equals one at zero relative speed. This lesson supplies the factor.\n\nThe crew’s own clock ticks normally for them. These calculations compare assigned event times after accounting for signal travel. A telescope image can also be affected by light taking longer or shorter to reach a viewer.",
+        "example": "A station measures 15 seconds between departures of two pulses from one cabin detector. If γ = 1.25, what does the cabin clock read between departures?",
+        "steps": [
+          "Both departures occur at one cabin position. The unknown cabin interval is τ.",
+          "The longer interval obeys 15 = 1.25 × τ. Divide by 1.25 to get τ = 12 seconds.",
+          "Check by multiplying 12 by 1.25. The station result is 15 seconds as required."
+        ]
+      }
+    ],
+    "apply": "Draw the same tick twice. On the station sketch, move the floor detector to a new position by the time the pulse returns. Label the events, then explain to a partner how equal light speeds can give different times.",
+    "mistake": "Time dilation concerns a specified pair of events. If you switch to two ticks of a station clock, you have changed the events and must identify the proper time again.",
+    "practice": [
+      {
+        "q": "Two flashes leave one lamp fixed to the station. Which frame measures their proper interval?",
+        "options": [
+          "Ship",
+          "Station",
+          "Whichever receives the flashes first"
+        ],
+        "answer": 1,
+        "why": "Both departures happen at one station position. The arrival of the light elsewhere is a different event.",
+        "hint": "Find the frame where the lamp stays put."
+      },
+      {
+        "q": "The cabin clock measures 4 s between ticks. If γ = 1.5, how many seconds does the station assign?",
+        "answer": 6,
+        "why": "The cabin supplies τ, so the station gives 1.5 × 4 = 6 s.",
+        "hint": "Multiply the proper interval by the factor."
+      },
+      {
+        "q": "Which quantity is the same for both crews in the light-clock explanation?",
+        "options": [
+          "Distance traveled",
+          "Elapsed time",
+          "Speed of light in vacuum"
+        ],
+        "answer": 2,
+        "why": "Both frames assign speed c. The station path and interval are longer.",
+        "hint": "Think about the shared divisor in distance divided by speed."
+      },
+      {
+        "q": "The station assigns 24 s to a cabin process at a single detector. If γ = 2, find τ in s.",
+        "answer": 12,
+        "why": "Divide the longer interval by 2. The cabin measures 12 s.",
+        "hint": "Which time is already the longer one?"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "With γ = 1.25 and a proper duration of 8 s, what duration in s does the other frame assign?",
+        "answer": 10,
+        "why": "The factor multiplies the proper time. 1.25 × 8 = 10 s."
+      },
+      {
+        "q": "A clock on the station measures 5 seconds between two events beside it. The ship assigns 6 s to those events. What is γ?",
+        "answer": 1.2,
+        "why": "The proper time is 5 s. The ratio of the longer interval to it is 6 ÷ 5 = 1.2."
+      },
+      {
+        "q": "Why is each leg diagonal in the station frame?",
+        "options": [
+          "The mirror and detector move sideways during the tick",
+          "The light slows down in vacuum",
+          "The cabin clock malfunctions"
+        ],
+        "answer": 0,
+        "why": "The reflecting and receiving points move with the cabin. The path must meet them while light keeps speed c."
+      },
+      {
+        "q": "What value does γ have for clocks at rest relative to each other?",
+        "answer": 1,
+        "why": "At zero relative speed, both durations agree. Their ratio is one."
+      },
+      {
+        "q": "A ship clock emits two pulses. A station clock receives them. Which pair defines the ship clock’s proper emission interval?",
+        "options": [
+          "First emission and first reception",
+          "The two receptions",
+          "The two emissions"
+        ],
+        "answer": 2,
+        "why": "Both emissions happen at the same position in the ship frame. Receptions mark different events at the station."
+      }
+    ],
+    "summary": "Identify the two events, then find the frame where their positions coincide. Its clock measures τ. For this straight-line motion the other frame assigns γ × τ.",
+    "review": "Draw the light paths from memory. Mark the proper interval, then reverse the example by placing the light clock in the station and viewing it from the ship.",
+    "refs": [
+      [
+        "28.2 Simultaneity And Time Dilation - College Physics | OpenStax",
+        "https://openstax.org/books/college-physics/pages/28-2-simultaneity-and-time-dilation"
+      ]
+    ],
+    "prereqs": [
+      "motion",
+      "diagonals"
+    ]
+  },
+  {
+    "id": "photon-steps",
+    "stage": 2,
+    "subject": "Physics",
+    "course": "Introductory quantum mechanics",
+    "unit": "Light and matter",
+    "topic": "Photon energy",
+    "title": "When can light free an electron?",
+    "minutes": 20,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Compare energy per photon with the total energy in a light pulse.",
+      "Use a minimum escape energy to predict electron emission in a single-photon model."
+    ],
+    "requires": "Multiply ratios and subtract decimals. Electrons are negatively charged particles in matter.",
+    "intro": "Light can knock electrons out of a metal. In a common experiment, even a crowd of low-energy photons can fail where one higher-energy photon succeeds. Which numbers predict the difference?",
+    "sections": [
+      {
+        "title": "Energy arrives in packets",
+        "body": "Frequency f counts wave cycles per second. A photon is one packet, or quantum, of light. Its energy follows E = h × f. Here h is Planck’s constant, the same positive number for every frequency. This means doubling f doubles E.\n\nFor comparisons, choose one photon as a reference with a known energy on a common scale. The actual size of h cancels when we divide one photon energy by another.",
+        "example": "A reference photon has 2 energy units on a chosen scale. A second photon has 1.5 times the reference frequency. What is its energy?",
+        "steps": [
+          "Both energies use the same multiplier h. The frequency ratio therefore gives the energy ratio.",
+          "Multiply 2 by 1.5 to get 3 energy units.",
+          "Higher frequency increased the energy of this individual photon."
+        ]
+      },
+      {
+        "title": "Separate photon count from frequency",
+        "body": "For a pulse of N identical photons, total energy is N × E. In a fixed time over a fixed area, adding photons of the same frequency increases intensity, the energy arriving per second per unit area. Each packet still carries h × f.\n\nDifferent combinations of count and frequency can deliver the same total energy. To predict a process in which one electron absorbs one photon, keep track of the individual packet size.",
+        "example": "Pulse A has 8 photons of 2 units each. Pulse B has 4 of 4 units each. Compare them.",
+        "steps": [
+          "A carries 8 × 2 = 16 units. B carries 4 × 4 = 16 units.",
+          "Total energy ties, but each B photon carries twice as much.",
+          "If one electron absorbs one photon, pulse B can supply that electron with more energy."
+        ]
+      },
+      {
+        "title": "Pay the escape energy",
+        "body": "The photoelectric effect is electron emission when light strikes a material. The work function is the least energy needed to free an electron from the surface. In this single-photon model, a photon below that threshold cannot eject an electron. Above it, the maximum kinetic energy, energy of motion, equals photon energy minus the work function.\n\nAt the threshold, the maximum leftover energy is zero. We ignore processes involving several photons in one absorption event. A sufficient photon energy makes emission possible, without guaranteeing it occurs.",
+        "example": "A surface needs 3 units to release an electron. Compare photons of 2 and 5 units.",
+        "steps": [
+          "A 2-unit photon falls short by one. There is no emitted electron to assign negative motion energy to.",
+          "A 5-unit photon can pay the 3-unit cost.",
+          "The maximum kinetic energy is 5 − 3 = 2 units. Some electrons can leave with less."
+        ]
+      }
+    ],
+    "apply": "Design a paper model for a light detector. Pick a work function and draw two pulses with equal total energy. Make only one pulse capable of releasing electrons in the single-photon model. Label the energy of one photon in each.",
+    "mistake": "Adding more below-threshold photons at one frequency increases the total energy. The energy available in any single absorption stays below the threshold.",
+    "practice": [
+      {
+        "q": "A 3-unit photon is compared with a photon at twice its frequency. Find the second photon’s energy in units.",
+        "answer": 6,
+        "why": "Since h stays fixed, twice the frequency gives twice the energy. 2 × 3 = 6.",
+        "hint": "Find the frequency multiplier."
+      },
+      {
+        "q": "A pulse has 7 identical photons, each with 4 units. What is its total energy in units?",
+        "answer": 28,
+        "why": "Count all seven contributions. 7 × 4 = 28 units.",
+        "hint": "Multiply count by packet size."
+      },
+      {
+        "q": "A photon has 7 units and a surface needs 4.5. Find the maximum kinetic energy in units.",
+        "answer": 2.5,
+        "why": "The photon exceeds the work function. Subtract the cost to get 7 − 4.5 = 2.5.",
+        "hint": "How much remains after escape?"
+      },
+      {
+        "q": "Each photon delivers 2 units against a 3-unit work function. What happens if the photon count triples in this model?",
+        "options": [
+          "Each photon now has 6 units",
+          "Emission remains impossible",
+          "The work function drops to 1"
+        ],
+        "answer": 1,
+        "why": "Each absorption supplies only 2 units. Adding more such photons does not change the surface threshold.",
+        "hint": "Focus on one absorption."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which change doubles the energy per photon?",
+        "options": [
+          "Twice as many identical photons",
+          "Twice the exposure time at fixed frequency",
+          "Twice the frequency"
+        ],
+        "answer": 2,
+        "why": "E = h × f. Count and duration can affect how many photons arrive, while frequency sets each packet’s energy."
+      },
+      {
+        "q": "Twelve identical photons carry 48 units total. Find the energy of one in units.",
+        "answer": 4,
+        "why": "Divide the total by the count. 48 ÷ 12 = 4."
+      },
+      {
+        "q": "A photon carries 9 units. The surface requires 5. Find the maximum kinetic energy in units.",
+        "answer": 4,
+        "why": "The 5-unit escape cost leaves 9 − 5 = 4 units for motion."
+      },
+      {
+        "q": "The work function is 6 units. Which pulse can eject an electron by single-photon absorption?",
+        "options": [
+          "Two photons of 7 units each",
+          "Twenty photons of 5 units each",
+          "Fifty photons of 1 unit each"
+        ],
+        "answer": 0,
+        "why": "Only the 7-unit packets clear the threshold. Many smaller packets cannot be pooled in this model."
+      },
+      {
+        "q": "Photon energy exactly equals a work function of 4 units. What is the maximum leftover energy in units?",
+        "answer": 0,
+        "why": "The energy budget is 4 − 4 = 0. All available energy goes into meeting the escape cost."
+      }
+    ],
+    "summary": "Frequency sets photon energy. Photon count and packet size together set total pulse energy. Compare one packet with the work function before calculating leftover motion energy.",
+    "review": "Explain how fewer photons could allow emission while a larger number fails. Give your own example with equal total pulse energies.",
+    "refs": [
+      [
+        "6.2 Photoelectric Effect - University Physics Volume 3 | OpenStax",
+        "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect"
+      ]
+    ],
+    "prereqs": [
+      "waves",
+      "ratios"
+    ]
+  },
+  {
+    "id": "molarity",
+    "stage": 2,
+    "subject": "Chemistry",
+    "course": "Solutions",
+    "unit": "Describing mixtures",
+    "topic": "Molar concentration",
+    "title": "How concentrated is a solution?",
+    "minutes": 17,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Calculate molarity using the final solution volume in liters.",
+      "Predict concentration after dilution by tracking the amount of dissolved material."
+    ],
+    "requires": "Multiply and divide decimals. A mole (mol) is a counting unit for a very large fixed number of particles.",
+    "intro": "Two samples each contain 0.10 mol of dissolved sugar. One sample fills a small bottle and the other fills a large jug. What number tells you how much sugar you would find in equal volumes of each?",
+    "sections": [
+      {
+        "title": "Choose the denominator",
+        "body": "A solution is a mixture with uniform composition throughout. The solute is the material dissolved, and the solvent is the medium it dissolves in. Concentration describes how much solute is present in a given quantity of solution.\n\nMolarity M measures moles of solute per liter of finished solution. Write M = n ÷ V, where n is amount in moles and V is solution volume in liters. A concentration of 1 mol/L is also written 1 M.",
+        "example": "Sample A has 0.10 mol in 0.50 L of solution. Sample B has 0.10 mol in 2.0 L. Which is more concentrated?",
+        "steps": [
+          "For A, divide 0.10 by 0.50 to get 0.20 mol/L.",
+          "For B, 0.10 ÷ 2.0 = 0.05 mol/L.",
+          "A is four times as concentrated. Its solute is spread through one quarter as much volume."
+        ]
+      },
+      {
+        "title": "Work with small samples",
+        "body": "One liter equals 1,000 milliliters (mL). Divide milliliters by 1,000 before using a concentration per liter. Rearranging the equation gives n = M × V. The liter in the denominator cancels the liter in the volume, leaving moles.\n\nA uniform sample has the same concentration as the larger solution from which it came. Removing some takes both solute and solvent in the same proportion.",
+        "example": "How many moles of sugar are in a 250 mL portion of a 0.40 mol/L solution?",
+        "steps": [
+          "Convert 250 mL to 250 ÷ 1,000 = 0.250 L.",
+          "Multiply 0.40 mol/L by 0.250 L to get 0.100 mol.",
+          "The portion has one quarter of the solute in a full liter because it is one quarter of a liter."
+        ]
+      },
+      {
+        "title": "Track the amount through dilution",
+        "body": "Dilution means lowering concentration by adding solvent. Assume no solute is lost, added or changed by a reaction. Then the initial amount and final amount agree. In symbols, M₁V₁ = M₂V₂. Subscripts 1 and 2 label before and after.\n\nUse the measured final solution volume. Using only the amount of solvent added leaves out the starting solution.",
+        "example": "A data sheet records 0.30 L at 0.60 M before dilution and 0.90 L afterward. Find the new molarity.",
+        "steps": [
+          "The starting amount is 0.60 × 0.30 = 0.18 mol.",
+          "The same 0.18 mol now occupy 0.90 L. Divide to get 0.20 M.",
+          "The volume tripled, so the concentration fell to one third."
+        ]
+      }
+    ],
+    "apply": "On paper, draw equal squares for 100 mL portions and dots for 0.01 mol. Start with eight dots shared evenly across two squares. Redistribute them over four squares. Label both concentrations in mol/L.",
+    "mistake": "The denominator is the volume of the finished solution. A recorded volume of pure solvent before dissolving a solute can differ from the final mixture volume.",
+    "practice": [
+      {
+        "q": "A solution has 0.15 mol in 0.50 L. What is its molarity in mol/L?",
+        "answer": 0.3,
+        "why": "Divide the amount by the volume. 0.15 ÷ 0.50 = 0.30 mol/L. A full liter would hold twice that sample’s amount.",
+        "hint": "Find the amount per full liter."
+      },
+      {
+        "q": "How many liters are in 80 mL?",
+        "answer": 0.08,
+        "why": "There are 1,000 mL per liter. 80 ÷ 1,000 = 0.080 L.",
+        "hint": "A milliliter is one thousandth of a liter."
+      },
+      {
+        "q": "Find the moles of solute in 200 mL at 0.50 mol/L.",
+        "answer": 0.1,
+        "why": "Convert to 0.200 L, then multiply 0.50 × 0.200 = 0.100 mol.",
+        "hint": "Cancel liters by multiplying mol/L by L."
+      },
+      {
+        "q": "A 0.20 L solution at 0.75 M is diluted to a total of 0.50 L. Find the final molarity in mol/L.",
+        "answer": 0.3,
+        "why": "The solute amount stays 0.75 × 0.20 = 0.15 mol. Dividing by 0.50 L gives 0.30 mol/L.",
+        "hint": "Find the initial moles, then use the final volume."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which volume belongs in the molarity formula?",
+        "options": [
+          "Volume of pure solvent initially",
+          "Final solution volume in liters",
+          "Volume of solvent added during dilution"
+        ],
+        "answer": 1,
+        "why": "Molarity compares solute amount to the whole finished mixture. Neither solvent measurement alone supplies this volume."
+      },
+      {
+        "q": "A 400 mL solution contains 0.12 mol of sugar. Calculate its molarity in mol/L.",
+        "answer": 0.3,
+        "why": "400 mL is 0.400 L. Divide 0.12 by 0.400 to obtain 0.30 mol/L."
+      },
+      {
+        "q": "How many moles are present in 0.25 L of a 0.80 M solution?",
+        "answer": 0.2,
+        "why": "Multiply amount per liter by liters. 0.80 × 0.25 = 0.20 mol."
+      },
+      {
+        "q": "Half of a uniform 0.60 M solution is poured out. What is the remaining molarity in mol/L?",
+        "answer": 0.6,
+        "why": "Half the solute and half the solution volume remain. Their ratio is unchanged at 0.60 mol/L."
+      },
+      {
+        "q": "A solution at 0.90 M is diluted to six times its original volume. What is the final molarity in mol/L?",
+        "answer": 0.15,
+        "why": "The solute amount stays fixed. Dividing 0.90 by 6 gives 0.15 mol/L."
+      }
+    ],
+    "summary": "Divide moles by liters of solution for molarity. Multiplying molarity by volume recovers the amount, which stays fixed during simple dilution.",
+    "review": "Compare removing half a sample with doubling its volume by adding solvent. Write what happens to amount, volume and concentration in each case.",
+    "refs": [
+      [
+        "3.3 Molarity - Chemistry 2e | OpenStax",
+        "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+      ],
+      [
+        "Ch. 3 Key Terms - Chemistry 2e | OpenStax",
+        "https://openstax.org/books/chemistry-2e/pages/3-key-terms"
+      ]
+    ],
+    "prereqs": [
+      "stoichiometry"
+    ]
+  },
+  {
+    "id": "proton-transfer",
+    "stage": 2,
+    "subject": "Chemistry",
+    "course": "Acids and bases",
+    "unit": "Reading reactions",
+    "topic": "Proton donors and acceptors",
+    "title": "Follow a single proton",
+    "minutes": 17,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Identify which participant donates a proton and which accepts it.",
+      "Match conjugate pairs by hydrogen count and charge."
+    ],
+    "requires": "Read chemical formulas and signed charges. A lower number counts atoms. A raised + or − indicates net electric charge.",
+    "intro": "Water takes different roles in different reactions. To identify its role, compare its formula before and after one proton moves.",
+    "sections": [
+      {
+        "title": "Track a positive charge",
+        "body": "In the Brønsted–Lowry model, an acid donates a proton, H⁺, and a base accepts one. For ordinary hydrogen, a proton is the positively charged nucleus. Losing H⁺ reduces a particle’s charge by one. Gaining it increases the charge by one.\n\nUse an arrow to read a reaction from left to right. The substances on the left are reactants and the ones on the right are products. Track the atoms other than the transferred H to recognize each participant on both sides.",
+        "example": "In NH₄⁺ + H₂O → NH₃ + H₃O⁺, which particle donates H⁺?",
+        "steps": [
+          "Follow nitrogen, N. NH₄⁺ becomes NH₃. It loses one H and its charge drops from +1 to zero.",
+          "Follow oxygen, O. H₂O becomes H₃O⁺. It gains one H and its charge increases from zero to +1.",
+          "NH₄⁺ acts as the acid. Water acts as the base. Total charge is +1 on both sides."
+        ]
+      },
+      {
+        "title": "Match conjugate pairs",
+        "body": "An acid after losing a proton is its conjugate base. It could accept that proton again. A base after gaining a proton is its conjugate acid. Each conjugate pair differs by exactly one H⁺. All the other atoms stay the same.\n\nAn unmarked charge is zero. Removing a positive unit from a neutral particle leaves a negative charge. Removing another makes it more negative.",
+        "example": "HCO₃⁻ donates one H⁺. Find its conjugate base.",
+        "steps": [
+          "Remove the single H and keep one carbon and three oxygen atoms.",
+          "Start at −1 and subtract one. The new charge is −2.",
+          "The result is CO₃²⁻. Adding H⁺ would recover HCO₃⁻."
+        ]
+      },
+      {
+        "title": "Let the reaction decide",
+        "body": "Water can accept H⁺ to form H₃O⁺, called hydronium. It can also donate H⁺ to form OH⁻, called hydroxide. A species that can play either role is amphiprotic. A formula alone may leave its role undecided.\n\nThe arrow here identifies the direction we are examining. Reversing a proton transfer exchanges the donor and acceptor roles of the corresponding pairs.",
+        "example": "Read NH₃ + H₂O → NH₄⁺ + OH⁻. How does water behave this time?",
+        "steps": [
+          "Water becomes OH⁻. It loses one H and its charge falls by one, so it acts as an acid.",
+          "NH₃ gains H⁺ to become NH₄⁺ and acts as a base.",
+          "The pairs are H₂O with OH⁻, and NH₄⁺ with NH₃. Water played the opposite role in the opening example."
+        ]
+      }
+    ],
+    "apply": "Make formula cards for H₃O⁺, H₂O, OH⁻, NH₄⁺ and NH₃. Arrange each family in order of decreasing proton count. Write the charge change next to each step and identify which card can appear in two different pairs.",
+    "mistake": "A pair of molecules reacting together need not be a conjugate pair. The conjugate partner usually appears across the arrow, with one H⁺ gained or lost.",
+    "practice": [
+      {
+        "q": "NH₃ gains H⁺ to form NH₄⁺. What role does NH₃ play?",
+        "options": [
+          "Acid",
+          "Neither",
+          "Base"
+        ],
+        "answer": 2,
+        "why": "NH₃ accepts the proton, so it is the base. NH₄⁺ is its conjugate acid.",
+        "hint": "Follow the hydrogen count from three to four."
+      },
+      {
+        "q": "A particle has charge −2 and accepts H⁺. What is its new signed charge?",
+        "answer": -1,
+        "why": "Add the positive unit. −2 + 1 = −1.",
+        "hint": "Add the proton’s charge to the initial value."
+      },
+      {
+        "q": "Which is the conjugate base of H₃O⁺?",
+        "options": [
+          "H₂O",
+          "OH⁻",
+          "NH₃"
+        ],
+        "answer": 0,
+        "why": "Remove one H⁺ to obtain H₂O. Reaching OH⁻ would remove two, while NH₃ introduces nitrogen.",
+        "hint": "Keep the oxygen and remove one positive hydrogen."
+      },
+      {
+        "q": "Water becomes OH⁻ in a proton transfer. Which statement fits?",
+        "options": [
+          "Water gained H⁺",
+          "Water donated H⁺",
+          "Water kept the same charge"
+        ],
+        "answer": 1,
+        "why": "Water lost one H and its charge fell from zero to −1. Both changes indicate donation.",
+        "hint": "Compare the starting and final charges."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "In HCl + H₂O → Cl⁻ + H₃O⁺, identify the acid reactant.",
+        "options": [
+          "H₂O",
+          "HCl",
+          "H₃O⁺"
+        ],
+        "answer": 1,
+        "why": "HCl loses H⁺ to become Cl⁻. Water accepts the proton and H₃O⁺ is a product."
+      },
+      {
+        "q": "A neutral particle donates one H⁺. Give the resulting signed charge.",
+        "answer": -1,
+        "why": "Zero minus one gives −1. The particle has lost a positive unit."
+      },
+      {
+        "q": "Which formulas form a conjugate pair?",
+        "options": [
+          "H₃O⁺ and OH⁻",
+          "NH₃ and H₂O",
+          "HCO₃⁻ and CO₃²⁻"
+        ],
+        "answer": 2,
+        "why": "Only the last pair differs by one proton. The first differs by two and the second changes the other atoms."
+      },
+      {
+        "q": "What is the conjugate acid of H₂O?",
+        "options": [
+          "H₃O⁺",
+          "OH⁻",
+          "H₂O"
+        ],
+        "answer": 0,
+        "why": "Adding H⁺ produces H₃O⁺. Removing H⁺ instead produces its conjugate base, OH⁻."
+      },
+      {
+        "q": "Why can water be described as amphiprotic?",
+        "options": [
+          "It is always a donor",
+          "It can donate or accept a proton",
+          "It contains exactly one hydrogen"
+        ],
+        "answer": 1,
+        "why": "Its partner can make either transfer possible. Its two hydrogen atoms alone do not establish which role it plays."
+      }
+    ],
+    "summary": "Track one H⁺ and its positive charge. The acid loses it, the base gains it, and each original species differs from its conjugate by that one proton.",
+    "review": "Reverse the opening equation. Identify both reactant roles and explain why the two conjugate pairs remain the same.",
+    "refs": [
+      [
+        "14.1 Brønsted-Lowry Acids and Bases - Chemistry | OpenStax",
+        "https://openstax.org/books/chemistry/pages/14-1-bronsted-lowry-acids-and-bases"
+      ],
+      [
+        "14.3 Relative Strengths of Acids and Bases - Chemistry: Atoms First 2e | OpenStax",
+        "https://openstax.org/books/chemistry-atoms-first-2e/pages/14-3-relative-strengths-of-acids-and-bases"
+      ]
+    ],
+    "prereqs": [
+      "bonding",
+      "reactions"
+    ]
+  },
+  {
+    "id": "enthalpy",
+    "stage": 2,
+    "subject": "Chemistry",
+    "course": "Thermochemistry",
+    "unit": "Energy changes",
+    "topic": "Enthalpy of a process",
+    "title": "Read the sign of an energy change",
+    "minutes": 18,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Use a system boundary to interpret the sign of an enthalpy change.",
+      "Scale and reverse an energy change for a stated process."
+    ],
+    "requires": "Multiply and subtract signed numbers. A joule (J) measures energy and a kilojoule (kJ) equals 1,000 J.",
+    "intro": "A warming pack transfers 18 kJ to its surroundings. One observer writes +18 kJ and another writes −18 kJ. To understand their signs, find out which side of the pack each person tracked.",
+    "sections": [
+      {
+        "title": "Set the boundary",
+        "body": "Call the material undergoing a change the system. Its surroundings include the container and nearby air. Enthalpy H is an energy quantity that accounts for internal energy and the product of pressure and volume. Its change is ΔH = H(final) − H(initial).\n\nAt constant pressure, when expansion or compression is the only work, ΔH equals the heat transferred into the system, with its sign. Assume these conditions throughout. An exothermic change releases heat and has negative ΔH. An endothermic change takes in heat and has positive ΔH.",
+        "example": "The material in our warming pack releases 18 kJ. Which sign belongs to the material?",
+        "steps": [
+          "Choose the changing material inside the pack as the system.",
+          "Heat crosses outward, so the material has ΔH = −18 kJ. The process is exothermic.",
+          "The surroundings receive +18 kJ from that transfer. Opposite signs describe the same energy crossing the boundary."
+        ]
+      },
+      {
+        "title": "Scale by the amount",
+        "body": "A reported enthalpy change belongs to a stated quantity of material undergoing a particular change. If twice as much undergoes that same change under the same conditions, each portion contributes the same energy change. The total therefore doubles.\n\nDivide the new amount by the reference amount to find the scale factor. Multiply ΔH by that factor and keep its sign if the direction stays the same.",
+        "example": "A model material absorbs 12 kJ when 4 g melt. How much energy is absorbed when 10 g melt under identical conditions?",
+        "steps": [
+          "Scale factor = 10 ÷ 4 = 2.5.",
+          "Melting absorbs heat here. Multiply +12 kJ by 2.5 to get +30 kJ.",
+          "The rate per gram provides a check. 12 ÷ 4 = 3 kJ per gram and 10 × 3 = 30 kJ."
+        ]
+      },
+      {
+        "title": "Exchange start and finish",
+        "body": "Enthalpy is a state function. Its change depends on the starting and ending conditions. Reverse a process exactly, including those conditions, and final minus initial becomes initial minus final. The change keeps its magnitude and swaps sign.\n\nReversing and scaling are separate operations. Record one sign change for reversal, then adjust the magnitude for the amount.",
+        "example": "For that same material, 4 g melting has ΔH = +12 kJ. What is ΔH when 6 g freeze in the exact reverse change?",
+        "steps": [
+          "Reverse melting to freezing for 4 g. The change is −12 kJ.",
+          "Scale the amount by 6 ÷ 4 = 1.5.",
+          "Multiply −12 × 1.5 to get −18 kJ. The freezing material releases heat."
+        ]
+      }
+    ],
+    "apply": "Draw energy arrows for a reusable thermal pack in two states. Assign a fictional energy change to one transition. Add the reverse transition and show that the two changes sum to zero when the pack returns to its starting state.",
+    "mistake": "A negative ΔH describes a decrease in enthalpy. It does not specify the temperature or tell you how quickly the process happens.",
+    "practice": [
+      {
+        "q": "A system absorbs 25 kJ under the lesson conditions. Give ΔH in kJ.",
+        "answer": 25,
+        "why": "Heat enters the system, so its enthalpy change is +25 kJ.",
+        "hint": "Look at the arrow from the system’s point of view."
+      },
+      {
+        "q": "What word describes a change with ΔH = −9 kJ?",
+        "options": [
+          "Exothermic",
+          "Endothermic",
+          "No heat transfer"
+        ],
+        "answer": 0,
+        "why": "A negative change indicates outward heat transfer, making the process exothermic.",
+        "hint": "Does energy enter or leave?"
+      },
+      {
+        "q": "A model change releases 8 kJ per 2 g. Give ΔH in kJ for 7 g.",
+        "answer": -28,
+        "why": "The scale factor is 7 ÷ 2 = 3.5. Multiplying −8 by 3.5 gives −28 kJ.",
+        "hint": "Start with a negative number for heat released."
+      },
+      {
+        "q": "The forward change has ΔH = −36 kJ. Give ΔH in kJ for the exact reverse with half as much material.",
+        "answer": 18,
+        "why": "Reversal gives +36 kJ. Half as much gives +18 kJ.",
+        "hint": "Reverse the sign before scaling."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A system loses 42 kJ as heat under the stated conditions. Give its ΔH in kJ.",
+        "answer": -42,
+        "why": "The system passes energy outward, so ΔH = −42 kJ."
+      },
+      {
+        "q": "Which conditions make ΔH equal the heat absorbed in this lesson?",
+        "options": [
+          "Any process at any pressure",
+          "Constant pressure with only expansion or compression work",
+          "No temperature change alone"
+        ],
+        "answer": 1,
+        "why": "The pressure and work conditions justify the heat interpretation. A steady temperature alone does not supply them."
+      },
+      {
+        "q": "Enthalpy increases from 45 to 58 kJ on one reference scale. Find ΔH in kJ.",
+        "answer": 13,
+        "why": "Final minus initial is 58 − 45 = +13 kJ."
+      },
+      {
+        "q": "A model transition has ΔH = +15 kJ for 3 g. Find ΔH in kJ for 12 g undergoing the same transition.",
+        "answer": 60,
+        "why": "The amount increases by a factor of four. Multiply +15 by 4 for +60 kJ."
+      },
+      {
+        "q": "For a 5 g sample, a process has ΔH = +20 kJ. Give ΔH in kJ for 2 g undergoing the exact reverse.",
+        "answer": -8,
+        "why": "Reverse to −20 kJ for 5 g, then multiply by 2 ÷ 5. The result is −8 kJ."
+      }
+    ],
+    "summary": "At constant pressure with only expansion or compression work, heat entering the system gives positive ΔH. Reversing the change swaps the sign and scaling the amount scales the magnitude.",
+    "review": "Choose a signed energy change for 6 g. Predict the change for 3 g going forward and 12 g going backward. Check your signs with arrows.",
+    "refs": [
+      [
+        "9.3 Enthalpy - Chemistry: Atoms First 2e | OpenStax",
+        "https://openstax.org/books/chemistry-atoms-first-2e/pages/9-3-enthalpy"
+      ]
+    ],
+    "prereqs": [
+      "heat-work",
+      "reactions"
+    ]
+  },
+  {
+    "id": "carbon-skeletons",
+    "stage": 2,
+    "subject": "Chemistry",
+    "course": "Organic chemistry fundamentals",
+    "unit": "Hydrocarbon structure",
+    "topic": "Open-chain alkanes",
+    "title": "Same formula, different carbon skeletons",
+    "minutes": 19,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Complete single-bond carbon structures by counting missing hydrogens.",
+      "Distinguish a new carbon connection from a redrawing of the same molecule."
+    ],
+    "requires": "Read chemical symbols C for carbon and H for hydrogen. A lower number after a symbol counts atoms.",
+    "intro": "Four carbon atoms and ten hydrogen atoms can form two different molecules even if every bond is single. To find both, focus first on which carbon atoms are neighbors.",
+    "sections": [
+      {
+        "title": "Count the bonds",
+        "body": "A hydrocarbon contains only carbon and hydrogen. This lesson studies open-chain alkanes, hydrocarbons made of single bonds with no closed loops. A single bond joins two atoms through a shared pair of electrons. In these neutral molecules each carbon makes four single bonds and each hydrogen makes one.\n\nThe carbon skeleton shows only which carbon atoms connect directly. For each carbon, subtract its carbon neighbors from four. The remaining bonds connect to hydrogens. A dash represents a single bond.",
+        "example": "Complete the skeleton C–C–C. How many hydrogens are needed?",
+        "steps": [
+          "Each end carbon has one carbon neighbor, leaving 4 − 1 = 3 hydrogens.",
+          "The middle carbon has two carbon neighbors, leaving 4 − 2 = 2 hydrogens.",
+          "Write CH₃–CH₂–CH₃. Add 3 + 2 + 3 = 8 hydrogens. The molecular formula, which lists atom totals, is C₃H₈."
+        ]
+      },
+      {
+        "title": "Build a branch",
+        "body": "An unbranched carbon chain has two ends when it contains at least two carbons. Each internal carbon connects to two other carbons. A branch point connects directly to three or four carbons. The chain can bend on paper without changing its connections.\n\nIn a condensed formula, parentheses after a carbon group show a branch attached to that group. In CH₃–CH(CH₃)–CH₃, the group inside parentheses attaches to the central CH.",
+        "example": "Compare four carbons in a single chain with one central carbon connected to three outer carbons.",
+        "steps": [
+          "The chain is CH₃–CH₂–CH₂–CH₃. It has 3 + 2 + 2 + 3 = 10 hydrogens.",
+          "In the branched arrangement the central carbon has three carbon neighbors and one hydrogen. Each outer carbon has three hydrogens.",
+          "The second structure has 1 + 3 + 3 + 3 = 10 hydrogens. Both formulas are C₄H₁₀, but only the second skeleton has a branch point."
+        ]
+      },
+      {
+        "title": "Compare connections",
+        "body": "Constitutional isomers have the same molecular formula and different connections between atoms. A rotation of a drawing or reading a chain backward leaves all connections intact. A different count of carbon neighbors at a branch point can prove a difference.\n\nFor longer chains, equal counts alone may miss different branch positions. You can check by matching the carbon atoms one by one and seeing whether every neighboring pair still matches.",
+        "example": "Compare CH₃–CH(CH₃)–CH₂–CH₃ with CH₃–CH₂–CH(CH₃)–CH₃. Are these different molecules?",
+        "steps": [
+          "Both have five carbons. Identify the CH with a branch in each drawing.",
+          "Read the second structure from its right end. The branch is then on the second carbon, just as in the first.",
+          "Every neighbor matches. The second drawing is the first in reverse order."
+        ]
+      }
+    ],
+    "apply": "Use six paper circles to represent carbon atoms. Arrange them in an unbranched chain, then move one end to form a branch at an internal carbon. Mark every carbon’s hydrogen count. Use the final formulas and connections to classify the two structures.",
+    "mistake": "A zigzag drawing can be an unbranched chain. Count direct carbon neighbors at each atom before deciding that a bend represents a branch.",
+    "practice": [
+      {
+        "q": "A carbon has two carbon neighbors in an open-chain alkane. How many hydrogens attach to it?",
+        "answer": 2,
+        "why": "Each carbon neighbor uses one bond. The remaining 4 − 2 = 2 bonds go to hydrogens.",
+        "hint": "Start from four available bonds."
+      },
+      {
+        "q": "How many hydrogens complete the skeleton C–C?",
+        "answer": 6,
+        "why": "Each carbon has one carbon neighbor and three hydrogens. Add 3 + 3 = 6.",
+        "hint": "Check both ends separately."
+      },
+      {
+        "q": "Which carbon is a branch point?",
+        "options": [
+          "One with one carbon neighbor",
+          "One with two carbon neighbors",
+          "One with three carbon neighbors"
+        ],
+        "answer": 2,
+        "why": "The first is an end and the second lies along a chain. Three different carbon neighbors introduce a branch.",
+        "hint": "Count only directly attached carbon atoms."
+      },
+      {
+        "q": "How many hydrogens are on the central carbon of a molecule with four outer carbons all bonded directly to that center?",
+        "answer": 0,
+        "why": "Four carbon neighbors use all four single bonds of the center. The outer carbons carry the hydrogens.",
+        "hint": "Subtract the neighbor count from four."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How many hydrogens are needed for five carbons in an unbranched open-chain alkane?",
+        "answer": 12,
+        "why": "The two ends contribute 6 hydrogens. Three internal carbons contribute 6 more, giving 12."
+      },
+      {
+        "q": "Which observation establishes constitutional isomerism?",
+        "options": [
+          "Equal molecular formulas alone",
+          "Equal molecular formulas and different connections",
+          "Different molecular formulas"
+        ],
+        "answer": 1,
+        "why": "The atom totals must match, and some connections must differ. A formula alone leaves the connections open."
+      },
+      {
+        "q": "In CH₃–CH(CH₃)–CH₃, how many carbons attach directly to the central CH?",
+        "answer": 3,
+        "why": "The left, right and parenthesized CH₃ groups all attach to the center. That gives three carbon neighbors."
+      },
+      {
+        "q": "An unbranched chain is drawn again as a zigzag with all neighbors unchanged. What changed?",
+        "options": [
+          "The drawing only",
+          "The molecular formula",
+          "The number of branches"
+        ],
+        "answer": 0,
+        "why": "Bending a drawing leaves the connections and atom counts unchanged. No carbon gained a neighbor."
+      },
+      {
+        "q": "A central carbon connects to four outer carbons and there are no other carbons. How many hydrogens complete the molecule?",
+        "answer": 12,
+        "why": "The center uses all four bonds. Each outer carbon needs three hydrogens, giving 4 × 3 = 12 in total."
+      }
+    ],
+    "summary": "Each carbon in an open-chain alkane has four single bonds. Complete its unused bonds with hydrogens. Compare both atom counts and connections when deciding whether two drawings show constitutional isomers.",
+    "review": "Redraw the two C₄H₁₀ skeletons without looking. Explain why no rotation can turn a carbon with three carbon neighbors into one with two.",
+    "refs": [
+      [
+        "3.2 Alkanes and Alkane Isomers - Organic Chemistry | OpenStax",
+        "https://openstax.org/books/organic-chemistry/pages/3-2-alkanes-and-alkane-isomers"
+      ]
+    ],
+    "prereqs": [
+      "bonding"
+    ]
+  }
+]

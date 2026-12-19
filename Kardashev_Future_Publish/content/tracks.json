@@ -1,0 +1,276 @@
+[
+  {
+    "id": "study",
+    "title": "Study independently",
+    "purpose": "Turn a question into a study plan you can test, adjust and repeat.",
+    "lessons": [
+      "curiosity",
+      "recall",
+      "useful-notes",
+      "study-plan",
+      "reflection"
+    ],
+    "project": {
+      "title": "Build a three-day field notebook",
+      "brief": "You have ten minutes per day to learn the difference between an observation and an interpretation. A park log says “Eight ducks are under the bridge. They are afraid of the rain.” Plan three short sessions. Write the exact question you will ask from memory, the source you will check and one change you will make if your first explanation is wrong.",
+      "checks": [
+        "Every session fits in ten minutes.",
+        "At least one closed-book question requires an explanation.",
+        "I include a way to spot and correct a mistake."
+      ],
+      "model": "Day 1. Spend three minutes reading the log. Close it and spend four minutes answering “What did the observer count, and what did the observer infer?” Check for three minutes. Eight ducks under a bridge is a count and location. Fear is an interpretation.\n\nDay 2. Recall both definitions for two minutes. Write a different possible reason for sheltering for four minutes. Check the observations lesson for four minutes. If I treated fear as a measurement, underline only what a camera could record in this example.\n\nDay 3. Use five minutes to write a fresh example, three to explain it aloud and two to compare the explanation with my definitions."
+    }
+  },
+  {
+    "id": "algebra",
+    "title": "Solve your first equations",
+    "purpose": "Turn a story into an expression, solve for an unknown and check that both sides agree.",
+    "lessons": [
+      "variables",
+      "balance",
+      "one-step",
+      "two-step",
+      "distribution",
+      "both-sides",
+      "inequalities"
+    ],
+    "project": {
+      "title": "Choose a print plan",
+      "brief": "A club needs identical flyers. Plan A charges 6 credits to set up and 2 per flyer. Plan B charges 15 to set up and 1 per flyer. Define a variable, build both expressions and find where the prices agree. Recommend a plan for 8 and for 12 flyers. Give the rule for any whole-number order.",
+      "checks": [
+        "Both expressions include a fixed charge and a changing charge.",
+        "I keep equality when I isolate the variable and check the solution.",
+        "I justify both recommendations, including the exact tie."
+      ],
+      "model": "Let n be the number of flyers, a nonnegative whole number. The costs are 6 + 2n and 15 + n. Setting them equal finds the tie. Subtract n from both sides to get 6 + n = 15, then subtract 6 to get n = 9. Both plans cost 24 at 9.\n\nAt 8, A costs 22 and B costs 23. At 12, A costs 30 and B costs 27. The difference A minus B is n − 9. Choose A below 9, either at 9 and B above 9. The lower setup charge helps small orders, while the lower unit price helps larger ones."
+    }
+  },
+  {
+    "id": "energy",
+    "title": "Power a planet",
+    "purpose": "Follow energy from a moving object to a solar battery. Decide what planetary power use can tell us about a civilization.",
+    "lessons": [
+      "units",
+      "motion",
+      "kinetic",
+      "solar-storage",
+      "kardashev"
+    ],
+    "project": {
+      "title": "Keep the study room lit",
+      "brief": "An imaginary study room stores 160 watt-hours of sunlight during a day. The storage system delivers 75% of that amount to the room. Four lamps each use 8 watts for four hours. Write an energy budget, decide whether the plan works and propose a change. Explain why this calculation alone cannot place a civilization on the Kardashev scale.",
+      "checks": [
+        "I compare energy in the same units on both sides.",
+        "My revised plan fits within the usable supply.",
+        "I explain the limits of a single-room measurement."
+      ],
+      "model": "Usable energy is 160 × 0.75 = 120 Wh. The lamps need 4 × 8 W = 32 W. For four hours that becomes 128 Wh. Demand exceeds supply by 8 Wh.\n\nRunning three lamps for the full time uses 3 × 8 × 4 = 96 Wh. That leaves 24 Wh in this model. We would need to check whether three lamps light the space adequately. This is one room’s energy over a few hours. A planetary comparison needs civilization-wide power over a stated period and a stated convention for comparison."
+    }
+  },
+  {
+    "id": "space",
+    "title": "Plan a lunar mission",
+    "purpose": "Investigate the sky, calculate communication delays and map the risks of a space project.",
+    "lessons": [
+      "seasons",
+      "moon-phases",
+      "signal-delay",
+      "orbital-debris",
+      "critical-path"
+    ],
+    "project": {
+      "title": "Write a lunar communications schedule",
+      "brief": "Use a simplified classroom model. A station is 390,000 km away, a signal covers 300,000 km each second and processing at the station takes 2 seconds. A camera starts a 6-second self-test at the instant you send a request. The next step needs both a reply and a finished self-test. Draw a time line in words. Calculate the earliest start and describe what changes if processing takes 5 seconds instead.",
+      "checks": [
+        "I include both directions of travel.",
+        "I distinguish parallel tasks from tasks that must wait.",
+        "I identify which task controls the start in each case."
+      ],
+      "model": "The request arrives at 390,000 ÷ 300,000 = 1.3 s. Processing ends at 3.3 s, and the return trip adds another 1.3 s. A reply is available at 4.6 s. The camera finishes at 6 s. Both conditions first hold at 6 s.\n\nWith 5 s of processing, the reply arrives at 1.3 + 5 + 1.3 = 7.6 s. The camera still finishes at 6 s. The reply now controls the start. Adding both complete task durations would count time twice because the self-test and exchange overlap."
+    }
+  },
+  {
+    "id": "evidence",
+    "title": "Investigate a claim",
+    "purpose": "Identify the claim in a paragraph, challenge the source and decide whether the evidence supports a cause.",
+    "lessons": [
+      "main-idea",
+      "inference",
+      "critical-reading",
+      "credibility",
+      "fair-tests",
+      "reading-data",
+      "causes"
+    ],
+    "project": {
+      "title": "Edit a headline before it runs",
+      "brief": "A fictional report says “The new garden made everyone read more.” It compares 12 volunteers who used the garden and read a mean of 18 minutes daily with 12 other pupils who read a mean of 13 minutes. No earlier reading records were collected. Write a headline supported by the data, one competing explanation and a more informative comparison.",
+      "checks": [
+        "My headline describes the actual groups and the measured difference.",
+        "I explain why the difference alone cannot settle cause.",
+        "I propose evidence that could separate two explanations."
+      ],
+      "model": "“Garden volunteers averaged five more minutes of daily reading in a group of 24.” The difference is 18 − 13 = 5 minutes. The word “everyone” would require individual information. A mean can conceal decreases.\n\nPeople who already liked reading might have volunteered. With consent, compare similar groups before and after randomly offering the same quiet reading time in two settings. Record changes over the same period. Identical instructions and a comparison group would help separate a setting effect from changes in available time."
+    }
+  },
+  {
+    "id": "engineering",
+    "title": "Design a paper bridge",
+    "purpose": "Start from a real need, select useful measurements, compare structures and explain your choices.",
+    "lessons": [
+      "measure-shapes",
+      "design-brief",
+      "force-map",
+      "bridges",
+      "instructions"
+    ],
+    "project": {
+      "title": "Choose a bridge for a model town",
+      "brief": "Two folded paper designs used identical sheets and spans in a classroom model. The loads held in three trials, in identical counters, were A = 6, 7, 8 and B = 4, 10, 10. The model town requires at least 6 in every trial. Recommend a design. Explain why the largest single result might mislead and propose the next fair test. Use the supplied data only.",
+      "checks": [
+        "My recommendation follows the minimum requirement.",
+        "I compare repeated results instead of quoting a single trial.",
+        "I name what changes and what stays fixed in the next test."
+      ],
+      "model": "Design A meets the threshold on all three trials. B has the highest individual result but drops to 4. A is the only design that meets the stated requirement in these trials. B even has a higher mean, 8 compared with 7 for A, which shows why the design requirement matters.\n\nFor another comparison, change only the fold pattern. Keep the span, paper type, placement of counters and failure rule fixed. Use fresh sheets and repeat each pattern equally often. The paper model cannot certify a full-sized bridge."
+    }
+  },
+  {
+    "id": "web",
+    "title": "Understand the web",
+    "purpose": "Trace a page from network to browser. Design its structure and make it easier for others to use.",
+    "lessons": [
+      "networks",
+      "packets",
+      "web-pages",
+      "page-outline",
+      "accessible-design"
+    ],
+    "project": {
+      "title": "Rescue a school website",
+      "brief": "A school page contains a large unlabeled picture, four links called “here” and a schedule that uses only green for open and red for closed. Draft an accessible page outline and rewrite two links. Then explain the journey from requesting the page to reading it in a browser. Describe a way to test the page without relying on color.",
+      "checks": [
+        "The heading structure makes the schedule easy to find.",
+        "Link names and status labels make sense without images or colors.",
+        "My explanation identifies the server, network and browser."
+      ],
+      "model": "Use one page heading, “Library hours,” then sections “This week” and “Get help.” Give the schedule columns Day, Hours and Status. A row might say “Tuesday, 3–5 pm, Open.” Keep the words even when using color. Name the links “Download the weekly schedule” and “Read library access instructions.” Describe a meaningful picture in text or give decorative artwork an empty text alternative.\n\nThe browser requests the resource. Data travels across networks in packets. The server returns page data, which the browser interprets to present the page. Tab through each link and read just its name. Then examine the page in grayscale and check every status."
+    }
+  },
+  {
+    "id": "ai",
+    "title": "Evaluate a prediction",
+    "purpose": "Read the data behind a prediction and find out how a model can get a good score for the wrong reason.",
+    "lessons": [
+      "ratios",
+      "percentages",
+      "reading-data",
+      "ai-classifier",
+      "test-sets"
+    ],
+    "project": {
+      "title": "Audit a picture sorter",
+      "brief": "A fictional sorter marks images that contain a bicycle. Twenty test images contain 4 bicycle images and 16 others. The sorter finds 2 bicycles and wrongly marks 1 other image. Find how many decisions were correct and how many bicycles were found out of the true total. Compare with a rule that always says “no bicycle.” Recommend a test-set improvement.",
+      "checks": [
+        "I distinguish the denominator for accuracy from the denominator for recall.",
+        "I compare both rules with the same examples.",
+        "I explain how to keep a test image independent of training."
+      ],
+      "model": "Two bicycle images are found and two are missed. Of 16 others, 15 are correctly left out. Accuracy is (2 + 15) ÷ 20 = 85%. Bicycle recall is 2 ÷ 4 = 50%.\n\nAlways saying no gives 16 ÷ 20 = 80% accuracy and 0 ÷ 4 = 0% recall. If missed bicycles matter, overall accuracy hides important failures. Test more varied bicycle scenes and keep related photographs of one scene together in a single split. Do not tune the sorter on the final test images."
+    }
+  },
+  {
+    "id": "chemistry",
+    "title": "Read chemical formulas",
+    "purpose": "Start with matter and atoms. Follow each element through a reaction, then use the balanced counts to compare quantities.",
+    "lessons": [
+      "matter",
+      "atoms",
+      "periodic",
+      "formulas",
+      "bonding",
+      "reactions",
+      "stoichiometry"
+    ],
+    "project": {
+      "title": "Audit an illustrated formula key",
+      "brief": "A science poster claims “3Fe₂O₃ contains 3 iron atoms and 6 oxygen atoms.” Correct the caption. Use a second illustration in words to show how 4Fe + 3O₂ and 2Fe₂O₃ compare in atom counts. Explain why changing a subscript would communicate a different idea. This is a symbol-reading exercise on paper.",
+      "checks": [
+        "I apply the outside coefficient to both element counts.",
+        "I tally iron and oxygen separately on each side.",
+        "I distinguish the number of units from their composition."
+      ],
+      "model": "One Fe₂O₃ formula unit counts two iron atoms and three oxygen atoms. Three groups give 3 × 2 = 6 iron and 3 × 3 = 9 oxygen. Correct the caption to those counts.\n\nDraw four Fe marks and three pairs of O marks. There are 4 Fe and 6 O. In a second panel draw two boxes, each containing two Fe and three O marks. The totals match. A coefficient changes the number of groups. Changing the subscript would change the ratio inside a group. The boxes illustrate atom counts only."
+    }
+  },
+  {
+    "id": "computing",
+    "title": "Think like a programmer",
+    "purpose": "Break a task into decisions, trace changing data and test the boundaries of an algorithm.",
+    "lessons": [
+      "binary",
+      "working-memory",
+      "decomposition",
+      "variables",
+      "loop-counter",
+      "search-by-halves",
+      "boundary-tests"
+    ],
+    "project": {
+      "title": "Debug the shipping counter",
+      "brief": "A classroom sorting program should count every box with at least five books. The list is [5, 3, 7, 5, 0, 8]. Someone wrote “add one when books > 5.” Trace the count after each box, correct the rule and trace again. Design the smallest test list that would expose this particular error. Explain what should happen on an empty list.",
+      "checks": [
+        "I show the running count for both rules.",
+        "My test distinguishes the two rules at the boundary.",
+        "I define a starting count and account for an empty list."
+      ],
+      "model": "Start at zero. For the strict rule the successive totals are 0, 0, 1, 1, 1, 2. It misses both boxes containing exactly five books.\n\nChange the condition to books ≥ 5. The running totals become 1, 1, 2, 3, 3, 4. The list [5] alone is enough to expose the difference. The original returns 0 and the corrected one returns 1. An empty list leaves the starting count at 0 because no update runs."
+    }
+  },
+  {
+    "id": "ecology",
+    "title": "Read a living landscape",
+    "purpose": "Connect signs of life to food webs. Compare samples and ask which changes the evidence can explain.",
+    "lessons": [
+      "observations",
+      "living-systems",
+      "cell-parts",
+      "food-webs",
+      "species-counts",
+      "causes"
+    ],
+    "project": {
+      "title": "Compare two pond surveys",
+      "brief": "In two fictional samples, the same survey team counts pond animals for ten minutes. Pond A has 8 snails, 1 grazing crustacean and 1 small fish. Pond B has 4 snails, 3 grazing crustaceans and 3 small fish. Both snail and crustacean groups eat algae, and fish eat the crustaceans. Compare the kinds present and how evenly they are represented. Trace one food path. Explain one limit of this comparison.",
+      "checks": [
+        "I separate the number of kinds from the number of individuals.",
+        "I point a food arrow from food to consumer.",
+        "I avoid claiming that these counts cover the whole pond."
+      ],
+      "model": "Both samples contain ten animals and three named groups. B has a more even distribution, 4, 3 and 3, while eight out of ten in A are snails. The names are broad groups. Counting them cannot establish how many distinct species were present.\n\nOne path is algae → grazing crustaceans → small fish. The arrows follow the transfer from food to consumer. A short sample may miss animals hiding in deeper water. Repeating comparable observations at several places and times would help assess that uncertainty."
+    }
+  },
+  {
+    "id": "writing",
+    "title": "Build an argument",
+    "purpose": "Follow a historical claim from a source to a defensible paragraph. Check what your evidence leaves open.",
+    "lessons": [
+      "context-clues",
+      "main-idea",
+      "inference",
+      "suffrage",
+      "valid-arguments",
+      "evidence-paragraphs"
+    ],
+    "project": {
+      "title": "Write a careful history caption",
+      "brief": "Use two notes from a fictional museum editor. Note A says the Nineteenth Amendment was ratified in 1920 and bars denial of citizens’ voting rights on the basis of sex. Note B says discriminatory barriers continued to prevent many Black women from voting. Write a two- or three-sentence caption explaining both the change and its limits. Identify which note supports each sentence and one question the notes leave open.",
+      "checks": [
+        "I describe the formal protection accurately.",
+        "I include the continued barriers without generalizing to everyone.",
+        "I distinguish the editor’s notes from my unanswered question."
+      ],
+      "model": "“In 1920 the Nineteenth Amendment protected citizens against denial of the vote on the basis of sex. Discriminatory barriers continued to prevent many Black women from exercising that right.” The first sentence follows note A and the second follows note B.\n\nA useful remaining question is how registration practices differed between two counties in the following decade. County records and testimony would help investigate that question. The two notes alone do not settle it. See the suffrage lesson’s source links before developing the caption further."
+    }
+  }
+]

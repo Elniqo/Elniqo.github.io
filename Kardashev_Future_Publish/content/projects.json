@@ -1,0 +1,1005 @@
+[
+  {
+    "id": "bridges",
+    "subject": "Engineering",
+    "course": "Civil engineering",
+    "unit": "Structures under load",
+    "topic": "Beam shape",
+    "title": "Fold a paper bridge",
+    "minutes": 25,
+    "difficulty": "Beginner",
+    "goals": [
+      "Explain why a fold can help a paper beam resist bending.",
+      "Run a fair comparison and report a result within the limits of the test."
+    ],
+    "requires": "Count objects, measure lengths in centimeters and divide by two.",
+    "intro": "Imagine you can change the shape of a footbridge but have no extra material. Will folding a sheet of paper give you a useful design idea? Build two models and let their behavior guide your next sketch.",
+    "sections": [
+      {
+        "title": "Follow the load",
+        "body": "A beam is a piece that reaches across a gap. The gap between the inside edges of two supports is the span in this model. A load is a force on the beam, such as the downward push from a small eraser. The paper transfers that push to the books supporting its ends.\n\nWhen a beam sags in the middle, its upper side tends to shorten and its lower side tends to stretch. A flat sheet is very thin in that direction. Turn up its two long edges and you put paper farther above the base. Bending the deeper shape now requires more stretching and shortening for the same curve. This can make it stiffer, meaning it bends less under the same load.",
+        "example": "You have a 24 cm strip and a 14 cm gap. How much paper should rest on each support if the strip is centered?",
+        "steps": [
+          "Take the span away from the length. The two ends share 24 − 14 = 10 cm.",
+          "Divide equally. Each end rests on 5 cm of support.",
+          "Fold along the length so the two walls run from book to book. The 24 cm length remains available across the books."
+        ]
+      },
+      {
+        "title": "Make a result you can defend",
+        "body": "In a fair comparison, deliberately change one feature and hold other likely influences steady. Here the feature is the shape seen from an end. Keep the paper type and size, span, supports, center loading point and test time the same. Set a stopping rule before you start.\n\nOne possible rule is to count each identical light object if the bridge holds the load for five seconds without touching the table or slipping. Stop after six objects even if it still holds. A test with a cap gives a lower bound when the model passes the cap. That means you know it held at least that many.",
+        "example": "In a sample test a flat bridge touches the table on object 2. A folded model still holds at 6 when testing stops. What can you report?",
+        "steps": [
+          "The second object ends the flat test. Only the first passed for five seconds.",
+          "Record 1 for the flat sheet and “at least 6” for the folded model.",
+          "The fold helped under these conditions. The heaviest load possible remains unknown."
+        ]
+      }
+    ],
+    "apply": "Place two similar books flat on a table, 12 cm apart. Center one sheet across them. Use up to six identical light objects such as small erasers, adding them gently at the middle. Use the five-second rule above. If the empty sheet already touches the table, record zero. Repeat with a fresh matching sheet, turning each long edge up 2 cm. Sketch both end shapes and record the counts. If possible, repeat both tests with fresh sheets. If both reach six, describe the tie and propose a change to the span for both. Keep this a tabletop model.",
+    "mistake": "A bridge that bends a little can still hold its load. Decide in advance what counts as a failed trial so that each design faces the same test.",
+    "practice": [
+      {
+        "q": "A 28 cm sheet spans 18 cm. How many centimeters overlap each support if centered?",
+        "answer": 5,
+        "why": "The gap uses 18 cm. Split the remaining 10 cm between the two ends to get 5 cm each.",
+        "hint": "Subtract the gap first, then split what remains."
+      },
+      {
+        "q": "Which comparison best isolates the fold?",
+        "answer": 1,
+        "why": "Using matching sheets and keeping the span and loading point fixed leaves shape as the intended change. Thickness and span can also affect bending.",
+        "options": [
+          "Folded thick paper against flat thin paper",
+          "Matching sheets with the same gap and load position",
+          "Different gaps with identical erasers"
+        ],
+        "hint": "Find the pair that keeps everything else alike."
+      },
+      {
+        "q": "A sheet holds 4 objects for five seconds but slides off with 5. What count meets the rule?",
+        "answer": 4,
+        "why": "Only the loads through 4 passed the time and position rule. The object that caused the slip does not count.",
+        "hint": "Count successful loads only."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is the span in this tabletop model?",
+        "answer": 1,
+        "why": "Span measures the unsupported gap. The full sheet includes overlap, and the folds rise above this gap.",
+        "options": [
+          "Length of the paper",
+          "Distance between the inner edges of the books",
+          "Height of the folded sides"
+        ]
+      },
+      {
+        "q": "A centered 30 cm beam rests 4 cm on each book. Find the span in centimeters.",
+        "answer": 22,
+        "why": "Both ends overlap the books. Remove 4 + 4 from 30 to find 22 cm of gap."
+      },
+      {
+        "q": "Why can raised long edges reduce sag?",
+        "answer": 0,
+        "why": "The same sheet and load remain. The taller cross section, or shape seen from the end, makes bending harder.",
+        "options": [
+          "They give the beam a deeper shape that resists bending.",
+          "They remove the downward force.",
+          "They add extra paper."
+        ]
+      },
+      {
+        "q": "Both designs reach the limit of six. What conclusion follows?",
+        "answer": 2,
+        "why": "You stopped before either failed. The loads beyond six are unknown for both.",
+        "options": [
+          "They must fail with seven.",
+          "They have exactly equal maximum strength.",
+          "Each held at least six in this test."
+        ]
+      },
+      {
+        "q": "The new bridge also has a shorter span. What should you do before crediting a fold for a gain?",
+        "answer": 1,
+        "why": "A shorter gap can change the result. Matching the gaps makes the comparison clearer. A new weight difference would add another uncertainty.",
+        "options": [
+          "Try a larger weight on just the flat sheet.",
+          "Retest both shapes at the same span.",
+          "Credit the fold immediately."
+        ]
+      }
+    ],
+    "summary": "Folds can increase a beam’s depth and resistance to bending. A useful comparison also describes the controls, success rule and test limit.",
+    "review": "Sketch the end of each bridge from memory. Mark the one feature you changed and three conditions you held fixed.",
+    "refs": [
+      [
+        "TeachEngineering · Bridging the Gaps",
+        "https://www.teachengineering.org/lessons/cub_brid_lesson01"
+      ],
+      [
+        "Science Buddies · Build the Best Paper Bridge",
+        "https://www.sciencebuddies.org/stem-activities/build-best-bridge"
+      ]
+    ],
+    "stage": 3,
+    "prereqs": [
+      "fair-tests",
+      "measure-shapes"
+    ]
+  },
+  {
+    "id": "floor-plan",
+    "subject": "Design",
+    "course": "Architecture",
+    "unit": "Drawing to scale",
+    "topic": "Floor plans",
+    "title": "Fit a study space on one page",
+    "minutes": 22,
+    "difficulty": "Beginner",
+    "goals": [
+      "Convert actual lengths to drawing lengths and back.",
+      "Compare two layouts by checking space along both directions."
+    ],
+    "requires": "Multiply and divide whole numbers, use decimals and recognize rectangles.",
+    "intro": "Two desks might fit inside a room and still leave no room for the activity you planned. Use a scale drawing to find a layout for a study space before anyone moves furniture.",
+    "sections": [
+      {
+        "title": "Make every length tell the same story",
+        "body": "A floor plan shows a space from above. A scale is a rule connecting distance on the plan with distance in the room. At a scale of 1 to 50, each centimeter on paper represents 50 centimeters in the room. This works because all lengths use the same reduction factor.\n\nChoose a single unit before dividing. One meter equals 100 centimeters. To draw a real length at this scale, divide its length in centimeters by 50. To recover the real length, multiply the drawing length by 50. Each operation undoes the other.",
+        "example": "At 1 to 50, what rectangle represents a room 4 m long and 3 m wide?",
+        "steps": [
+          "Convert to 400 cm and 300 cm so the units match.",
+          "Divide each length by 50. Draw an 8 cm by 6 cm rectangle.",
+          "Check the short side. On paper 6 cm represents 6 × 50 = 300 cm, or 3 m."
+        ]
+      },
+      {
+        "title": "Reserve space before placing objects",
+        "body": "A footprint is the floor area an object covers when viewed from above. Draw every footprint at the same scale as the room. A layout also needs room for movement. Mark an area to keep empty before adding desks. A plan can fail even if the total desk area is small, because one edge sticks into that area.\n\nMeasure separately along the length and width. A quarter-turn swaps which edge of a rectangular desk runs along a wall. Check both dimensions again after rotating it.",
+        "example": "A 3 m wall has a 1 m stretch reserved for an activity. Can two desks each 120 cm by 60 cm sit side by side along the remaining wall?",
+        "steps": [
+          "The usable stretch is 300 − 100 = 200 cm. Placing both 120 cm edges against the wall uses 240 cm, too much.",
+          "Turn both desks. The two 60 cm edges now use 120 cm, leaving 80 cm along the wall.",
+          "The desks now reach 120 cm out from the wall. Check the drawing for anything in that space before choosing the layout."
+        ]
+      }
+    ],
+    "apply": "Draw a fictional 4 m by 3 m room at a scale of 1 to 50. Reserve a 1 m wide strip along a short wall for a display. Draw two 120 cm by 60 cm desks and a 1 m square table. Try a second arrangement with one desk rotated. Label the scale, dimensions and smallest gap between two objects on each plan. Recommend one for a group activity and explain a trade-off. These invented dimensions are for a drawing exercise only.",
+    "mistake": "A room at one scale and a table at another can look convincing together. Check at least one dimension of each object by converting it back into real centimeters.",
+    "practice": [
+      {
+        "q": "A shelf is 150 cm long. How many centimeters represent it at 1 to 50?",
+        "answer": 3,
+        "why": "The real length contains 150 ÷ 50 = 3 groups of 50 cm. Each group takes one centimeter of paper.",
+        "hint": "How many groups of 50 fit in the real length?"
+      },
+      {
+        "q": "On a 1 to 50 plan a table is 2.5 cm wide. Find its actual width in centimeters.",
+        "answer": 125,
+        "why": "Each paper centimeter stands for 50 cm, giving 2.5 × 50 = 125 cm. Dividing would shrink it twice.",
+        "hint": "You are returning to the larger real size."
+      },
+      {
+        "q": "A 200 cm wall has 90 cm reserved. Which edge of a 120 cm by 60 cm desk can fit along the remaining part?",
+        "answer": 2,
+        "why": "There are 110 cm free. Only the 60 cm edge fits, and the desk will project 120 cm outward.",
+        "options": [
+          "Either edge",
+          "Only the 120 cm edge",
+          "Only the 60 cm edge"
+        ],
+        "hint": "Subtract the reserved length first."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A room is 5 m long. At 1 to 50 how many centimeters long is the drawing?",
+        "answer": 10,
+        "why": "Convert 5 m to 500 cm first, then divide by 50 to get 10 cm."
+      },
+      {
+        "q": "At 1 to 50 a gap on the plan measures 1.5 cm. How many real centimeters does it represent?",
+        "answer": 75,
+        "why": "Scale up from paper by multiplying 1.5 × 50 = 75 cm."
+      },
+      {
+        "q": "A 140 cm by 70 cm desk turns a quarter-turn so its short edge touches the wall. How far in centimeters does it project into the room?",
+        "answer": 140,
+        "why": "The short edge is along the wall. The other edge, 140 cm, now extends into the room."
+      },
+      {
+        "q": "Why might a small shelf still make a plan unsuitable?",
+        "answer": 0,
+        "why": "An overlap uses space twice. Matching the scale and using consistent units make the problem visible.",
+        "options": [
+          "Its footprint overlaps the space reserved for another activity.",
+          "Its scale matches the room.",
+          "It is measured in centimeters."
+        ]
+      },
+      {
+        "q": "A 2 m rug measures 2 cm on a drawing at 1 to 50. What should change?",
+        "answer": 1,
+        "why": "Two meters is 200 cm. Dividing by 50 gives 4 cm. A 2 cm drawing would represent only 1 m.",
+        "options": [
+          "Keep this size.",
+          "Draw it 4 cm long.",
+          "Draw it 100 cm long."
+        ]
+      }
+    ],
+    "summary": "Use consistent units and one scale for all lengths. A layout has to fit along both directions while leaving the reserved spaces open.",
+    "review": "Cover the labels on one plan. Reconstruct the real dimensions of the table and room, then compare them with your originals.",
+    "refs": [
+      [
+        "Illustrative Mathematics · Family Support Materials, Scale Drawings",
+        "https://cms-assets.illustrativemathematics.org/4cy8yz0863bufwya841fbte7pw4h#page=3"
+      ]
+    ],
+    "stage": 3,
+    "prereqs": [
+      "measure-shapes",
+      "ratios"
+    ]
+  },
+  {
+    "id": "boundary-tests",
+    "subject": "Computing",
+    "course": "Software development",
+    "unit": "Testing decisions",
+    "topic": "Conditional logic",
+    "title": "Find the bug at the cutoff",
+    "minutes": 20,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Trace the first matching branch of a decision.",
+      "Choose test cases that expose a missing equality or a misplaced condition."
+    ],
+    "requires": "Compare whole numbers and substitute a number for a variable.",
+    "intro": "A learning app says you need at least eight correct answers to earn a badge. You get eight, yet the screen says “Try again.” Writing down what should happen at the exact cutoff can reveal the mistake.",
+    "sections": [
+      {
+        "title": "Translate the rule into a decision",
+        "body": "An input is a value a program receives. Here the input n is the number correct, a whole number from 0 through 10. A condition is a question with a true or false answer. A branch is a path of instructions selected by that answer. An if statement runs its branch when the condition is true. An else branch covers the remaining cases.\n\nUse n > 8 for “more than eight” and n ≥ 8 for “at least eight.” The second includes eight. In JavaScript you type >= for ≥. A boundary is the point where a small change can alter the result. For whole numbers, try one below, exactly at and one above the cutoff.",
+        "example": "An app awards a badge if n > 8 and otherwise says “Try again.” Which test catches its mistake against the promise of at least eight?",
+        "steps": [
+          "For 7 both the promise and the program give “Try again.”",
+          "For 8 the promise gives a badge. The condition 8 > 8 is false, so the program gives “Try again.”",
+          "For 9 both give a badge. Change the comparison to n ≥ 8 and run all three checks again."
+        ]
+      },
+      {
+        "title": "Trace a chain in order",
+        "body": "In a single if, else if, else chain, the first true condition chooses the result. Later branches are skipped. When higher scores also satisfy a lower cutoff, put the highest cutoff first.\n\nA test case pairs an input with the output you expect from the written rule. Decide that expected output before tracing the program. Compare the two results. A failed test gives a precise example to investigate. Passing a few tests still leaves untried inputs.",
+        "example": "A perfect score of 10 should say “Expert.” Scores 8 and 9 should say “Badge.” The chain checks n ≥ 8 before it checks n ≥ 10. What happens at 10?",
+        "steps": [
+          "Write the expected result, Expert.",
+          "With n = 10 the first check succeeds. The chain returns Badge and skips the Expert branch.",
+          "Move the n ≥ 10 check first and keep n ≥ 8 second. Trace 9 and 10 again. Each now reaches its intended branch."
+        ]
+      }
+    ],
+    "apply": "On paper, design a quiz helper for whole scores from 0 through 6. It should show “Review” below 3, “Practice” for 3 or 4 and “Ready” for 5 or 6. Make a table with columns for score, expected result, first true condition and actual result. Fill the expected column for all seven inputs. Write your chain, trace every row, then swap its first two cutoff checks. Circle any changes and explain the first failure. Restore the correct order.",
+    "mistake": "A test built by copying the program’s own rule can repeat the same bug. Work from the promise to the learner when you fill out the expected column.",
+    "practice": [
+      {
+        "q": "A reward starts at 5. Which condition implements that promise?",
+        "answer": 1,
+        "why": "The value 5 must qualify. Both strict comparisons reject it. The inclusive comparison accepts 5 and all larger values.",
+        "options": [
+          "n > 5",
+          "n ≥ 5",
+          "n > 6"
+        ],
+        "hint": "Substitute exactly 5 into each condition."
+      },
+      {
+        "q": "A chain says “if n ≥ 6, Gold, else if n ≥ 4, Silver, else Bronze.” What appears for n = 5?",
+        "answer": 2,
+        "why": "Five fails the first cutoff but passes the second. Bronze applies only if both checks fail.",
+        "options": [
+          "Bronze",
+          "Gold",
+          "Silver"
+        ],
+        "hint": "Stop at the first true condition."
+      },
+      {
+        "q": "Which test distinguishes n ≥ 3 from n > 3 for whole numbers? Enter the score.",
+        "answer": 3,
+        "why": "At exactly 3 the first condition is true and the second false. Below and above it the comparisons agree.",
+        "hint": "Try the cutoff itself."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which whole number from 0 through 10 is the smallest to satisfy n > 6?",
+        "answer": 7,
+        "why": "Six equals the cutoff. Seven is the first whole score strictly above it."
+      },
+      {
+        "q": "Pick the three whole-number boundary tests around a cutoff of 4.",
+        "answer": 0,
+        "why": "The first group includes the immediate neighbors on both sides and the cutoff itself. The others leave out one or both neighbors.",
+        "options": [
+          "3, 4, 5",
+          "0, 1, 2",
+          "4, 6, 8"
+        ]
+      },
+      {
+        "q": "The chain checks n ≥ 2 for “Started” before n ≥ 5 for “Finished.” What appears for 6?",
+        "answer": 2,
+        "why": "Six satisfies the first condition, so the chain stops at Started. The later matching branch is skipped.",
+        "options": [
+          "Finished",
+          "Both messages",
+          "Started"
+        ]
+      },
+      {
+        "q": "Where should the expected output for a test come from?",
+        "answer": 1,
+        "why": "An independent rule lets you detect mistakes in the present program. Copying a past run can preserve a bug.",
+        "options": [
+          "The last run of the program",
+          "The written behavior the program promises",
+          "A guess based on the most frequent output"
+        ]
+      },
+      {
+        "q": "Scores are whole numbers from 0 through 5. How many rows cover every allowed score once?",
+        "answer": 6,
+        "why": "The six values are 0, 1, 2, 3, 4 and 5. Count both endpoints."
+      }
+    ],
+    "summary": "An exact cutoff can change an outcome. State the expected behavior first, then trace conditions in order and compare results at the boundaries.",
+    "review": "Write two different chains that handle a score of 4 alike but disagree at 5. Explain which comparison caused the difference.",
+    "refs": [
+      [
+        "MDN · if...else",
+        "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+      ],
+      [
+        "MDN · Greater than or equal",
+        "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Greater_than_or_equal"
+      ]
+    ],
+    "stage": 3,
+    "prereqs": [
+      "variables"
+    ]
+  },
+  {
+    "id": "page-outline",
+    "subject": "Computing",
+    "course": "Web development",
+    "unit": "Accessible page structure",
+    "topic": "Headings and links",
+    "title": "Map a page you can navigate by ear",
+    "minutes": 18,
+    "difficulty": "Beginner",
+    "goals": [
+      "Assign heading levels to a page and its subsections.",
+      "Rewrite links so their purpose survives outside the paragraph."
+    ],
+    "requires": "Know what a web page and a link are.",
+    "intro": "Imagine trying to find the results of a bridge challenge by listening to every sentence on its web page. What if you could hear a short outline first and jump directly to the results?",
+    "sections": [
+      {
+        "title": "Give the page a structure",
+        "body": "HTML is the language that labels the parts of a web page. An element is a part with a named role, such as a paragraph or a heading. A screen reader is software that can present this structure through speech or a tactile display. Many screen readers let a person move between headings. A large bold paragraph may look like a heading while still being announced as a paragraph.\n\nFor a simple page, use one h1 heading for the whole page, h2 for each main section and h3 for sections inside an h2. The numbers describe depth. Two sections with the same parent belong at the same level. Go down one level at a time when opening a subsection.",
+        "example": "A page called “Bridge challenge” has a Method section with Materials and Steps inside it. Results sits alongside Method. Which headings go where?",
+        "steps": [
+          "Use h1 for Bridge challenge. It names the entire page.",
+          "Use h2 for Method. Give both Materials and Steps h3 because they are parts of Method.",
+          "Return to h2 for Results. This closes the smaller sections and starts another main section."
+        ]
+      },
+      {
+        "title": "Make links stand on their own",
+        "body": "Link text is the phrase a person selects to follow a link. People may skim just the links or ask software for a list of them. A phrase such as “More” loses its meaning in this list. Include the destination or action in the text. When a link opens a file, the file type can help someone decide whether to open it. PDF is a common format for a document with a fixed page layout.\n\nTry a listening test. Read the link texts aloud in isolation and predict what each opens. If two different destinations sound identical, add the missing detail.",
+        "example": "A page has two links labeled “Download.” One opens an empty recording sheet and one opens a report of the trials. Both are PDFs. What could they say?",
+        "steps": [
+          "Write down what differs. One document is for entering observations, the other contains results.",
+          "Label them “Download blank trial sheet (PDF)” and “Download bridge results (PDF).”",
+          "Read just those two phrases. A learner who needs to record data can now choose the blank sheet."
+        ]
+      }
+    ],
+    "apply": "Draft a page outline for a project you have tried. Mark one h1, two h2 headings and two h3 headings nested under one section. Add two links to distinct imagined resources. Copy just the headings and link names onto another sheet, leaving out the paragraphs. Read that list and find the instructions, then the results. Revise any label that requires surrounding text. This is a paper prototype, a rough model you can change before coding.",
+    "mistake": "Heading rank can go back from h3 to h2 when you leave a subsection. Choosing the level by how big you want the letters can hide the real organization.",
+    "practice": [
+      {
+        "q": "A page has an h1 called “Our garden.” Planting and Harvest are equal main sections. Which level should they share?",
+        "answer": 1,
+        "why": "Both belong directly under the page title. Using h2 for each expresses that relationship. Using h3 here would skip a level.",
+        "options": [
+          "h1",
+          "h2",
+          "h3"
+        ],
+        "hint": "Find the heading that contains them, then go one level deeper."
+      },
+      {
+        "q": "Which label best identifies a link to the team’s weekly schedule?",
+        "answer": 2,
+        "why": "The specific phrase tells you what opens, even in an isolated list. The other labels depend on nearby sentences.",
+        "options": [
+          "Read more",
+          "Here",
+          "Team schedule for this week"
+        ],
+        "hint": "Imagine hearing the link alone."
+      },
+      {
+        "q": "Materials is an h3 inside the h2 Method. What level number should another subsection of Method use?",
+        "answer": 3,
+        "why": "Both subsections have the same parent, so they share level 3. Using 4 would put one inside the other.",
+        "hint": "Think of two items sharing the same parent."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What gives a section title a heading role for navigation?",
+        "answer": 0,
+        "why": "Heading elements identify structure to software. A font or color change affects appearance and does not by itself identify the role.",
+        "options": [
+          "A heading element",
+          "A bigger paragraph font",
+          "A bright text color"
+        ]
+      },
+      {
+        "q": "A simple page uses an h1 title. What level number should its first main section use?",
+        "answer": 2,
+        "why": "A main section is directly beneath the h1, so it uses h2. A larger number would skip a level."
+      },
+      {
+        "q": "A subsection ends at h3. A new section beside its h2 parent begins. What heading is appropriate?",
+        "answer": 2,
+        "why": "The new section is at the same level as the former parent, so use h2. An h3 or h4 would put it inside earlier material.",
+        "options": [
+          "h4",
+          "h3",
+          "h2"
+        ]
+      },
+      {
+        "q": "Which link gives the best advance notice of a printable PDF map?",
+        "answer": 1,
+        "why": "The second label gives the action, subject and format. The others leave some or all of that unclear.",
+        "options": [
+          "Map details",
+          "Download campus map (PDF)",
+          "Click for it"
+        ]
+      },
+      {
+        "q": "What can a listening test of isolated labels reveal?",
+        "answer": 0,
+        "why": "Hearing isolated labels exposes vague destinations. It gives no timing or font measurements.",
+        "options": [
+          "Which words need more context",
+          "How fast the site downloads",
+          "The exact size of the letters"
+        ]
+      }
+    ],
+    "summary": "Heading levels express how sections fit together. Meaningful link text helps people choose a destination even when listening to a short list.",
+    "review": "Without looking at your page, rebuild its outline from the heading list. Check whether the levels preserve each parent and subsection.",
+    "refs": [
+      [
+        "W3C WAI · Headings",
+        "https://www.w3.org/WAI/tutorials/page-structure/headings/"
+      ],
+      [
+        "W3C WAI · Writing for Web Accessibility",
+        "https://www.w3.org/WAI/tips/writing/"
+      ]
+    ],
+    "stage": 3,
+    "prereqs": [
+      "web-pages",
+      "main-idea"
+    ]
+  },
+  {
+    "id": "wait-times",
+    "subject": "Research",
+    "course": "Data analysis",
+    "unit": "Summarizing observations",
+    "topic": "Mean and median",
+    "title": "What counts as a typical wait?",
+    "minutes": 18,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Compute the mean and median of a small set of observations.",
+      "Choose a summary that answers a question and describe what it leaves out."
+    ],
+    "requires": "Add, multiply, divide and order numbers, including decimals.",
+    "intro": "You are planning a supply table for a school exhibition. In a trial, four visitors pick up materials quickly and one waits a long time. What number would you put in a report about the wait?",
+    "sections": [
+      {
+        "title": "Share the total equally",
+        "body": "An observation is one recorded value, such as the number of minutes one visitor waited. Before adding, check that every entry uses the same unit and measures the same interval. Here a wait begins when a visitor joins the line and ends when they receive materials.\n\nThe arithmetic mean is the total divided by the number of observations. Picture moving minutes from long waits to short ones until every visitor has the same wait. The total stays fixed. That makes the mean useful for reconstructing the total, even if no one actually waited that long.",
+        "example": "In a fictional trial, five wait times in minutes are 2, 3, 2, 11 and 2. What is the mean?",
+        "steps": [
+          "Add every entry, including all three 2s. The total is 20 minutes of waiting across visitors.",
+          "Divide 20 by 5 visitors. The mean wait is 4 minutes.",
+          "Check that 4 × 5 = 20. These waits can overlap, so their sum is different from the time the table was open."
+        ]
+      },
+      {
+        "title": "Find the middle by position",
+        "body": "The median describes the center by position. Sort the observations from smallest to largest, keeping repeated values. With an odd number of observations, take the middle one. For an even count, average the two middle values because the middle position falls between them.\n\nChanging an unusually high observation can move the mean a lot while leaving the middle positions untouched. The median can help you describe an ordinary wait in this situation. Also report the longest wait so the difficult experience stays visible.",
+        "example": "How does the median compare with the mean for the trial? What if one more visitor waited 5 minutes?",
+        "steps": [
+          "Sort the first five values. In 2, 2, 2, 3, 11 the middle value is 2 minutes. The mean of 4 is higher because of the long wait.",
+          "Include the extra visitor and sort again. The list becomes 2, 2, 2, 3, 5, 11.",
+          "Average positions three and four. The new median is (2 + 3) ÷ 2 = 2.5 minutes. A summary may fall between observations."
+        ]
+      }
+    ],
+    "apply": "Write a note to a fictional exhibition organizer. Compare two trial lines with waits in minutes of A (1, 2, 2, 3, 12) and B (3, 4, 4, 4, 5). Calculate the mean, median and longest wait for each. Which line would you study to understand shorter ordinary waits? Which kept the longest wait lower? Check your work by multiplying each mean by five. Both totals should equal 20. These examples describe only the two trials.",
+    "mistake": "Removing a large observation just because it changes the mean hides evidence. Check for a recording error first. If the value is real, retain it and explain how it affects the summary.",
+    "practice": [
+      {
+        "q": "The waits are 2, 4, 4 and 10 minutes. What is the mean in minutes?",
+        "answer": 5,
+        "why": "All four observations count. Their sum is 20, and 20 ÷ 4 = 5. Counting the two 4s only once would change both the total and the count.",
+        "hint": "Add each entry, then divide by the number of visitors."
+      },
+      {
+        "q": "What is the median of 9, 2, 4 and 12 minutes?",
+        "answer": 6.5,
+        "why": "Sort to get 2, 4, 9, 12. The middle pair is 4 and 9, so the median is 13 ÷ 2 = 6.5.",
+        "hint": "Sort the numbers before selecting the middle pair."
+      },
+      {
+        "q": "The largest wait in 1, 3, 5, 6, 10 rises to 25. Which measure changes?",
+        "answer": 1,
+        "why": "The total rises by 15, so the mean rises by 3. The middle entry stays 5 because the largest entry stays last.",
+        "options": [
+          "Both",
+          "Mean only",
+          "Median only"
+        ],
+        "hint": "Look separately at the sum and the sorted positions."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Three visitors wait 0, 6 and 12 minutes. What is their mean in minutes?",
+        "answer": 6,
+        "why": "The total is 18 minutes across three people, giving 6 minutes each. A zero-minute wait still belongs in the count."
+      },
+      {
+        "q": "Find the median of 7, 3, 2, 15 and 3 minutes.",
+        "answer": 3,
+        "why": "The sorted list is 2, 3, 3, 7, 15. Its third entry is 3. Repeated observations each occupy a position."
+      },
+      {
+        "q": "Find the median of 4, 8, 10, 2, 3 and 6 minutes.",
+        "answer": 5,
+        "why": "Sort to get 2, 3, 4, 6, 8, 10. The center is halfway between 4 and 6, or 5."
+      },
+      {
+        "q": "A group of 8 visitors has an exact mean wait of 3.5 minutes. What is the sum of the individual waits in minutes?",
+        "answer": 28,
+        "why": "Multiply the mean by the observation count. The sum is 3.5 × 8 = 28 minutes across visitors."
+      },
+      {
+        "q": "A few real waits are unusually long. What reports both a middle experience and the worst wait?",
+        "answer": 2,
+        "why": "The median locates the middle and the maximum exposes the extreme. A single mean hides the maximum. Removing real observations also hides it.",
+        "options": [
+          "The mean by itself",
+          "A list with those waits removed",
+          "The median and the longest wait"
+        ]
+      }
+    ],
+    "summary": "The mean spreads the total evenly. The median uses the middle of the ordered list. Choose a statistic by the question you need to answer and keep unusual observations visible.",
+    "review": "Replace the 12 in trial A with 22. Predict which measure stays fixed, then recompute both measures and explain the result.",
+    "refs": [
+      [
+        "NIST · Measures of Location",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm"
+      ]
+    ],
+    "stage": 3,
+    "prereqs": [
+      "center"
+    ]
+  },
+  {
+    "id": "survey",
+    "subject": "Research",
+    "course": "Research methods",
+    "unit": "Designing surveys",
+    "topic": "Question wording",
+    "title": "Repair a survey before collecting answers",
+    "minutes": 18,
+    "difficulty": "Beginner",
+    "goals": [
+      "Write a neutral question that measures one thing over a defined period.",
+      "Test whether single-choice answers cover each case exactly once."
+    ],
+    "requires": "Read short questions and compare whole numbers.",
+    "intro": "“Did you enjoy our wonderful workshop and its handout?” A student liked the workshop but never saw the handout. What box can that student check? Sometimes the problem starts before anyone answers.",
+    "sections": [
+      {
+        "title": "Ask one question at a time",
+        "body": "A survey collects answers to a planned set of questions. Decide first what you want to learn. A leading question nudges people toward a preferred answer. Calling the workshop wonderful hints that praise is expected. A double-barreled question asks for one judgment about two things that people could rate differently.\n\nRemove words that suggest the right answer. Split separate judgments into separate questions. Name the event or time period so everyone answers about the same experience. If a person may have missed part of the event, give them a way to say so.",
+        "example": "Rewrite “Was yesterday’s brilliant science talk and display useful?” to learn what visitors found useful.",
+        "steps": [
+          "Remove “brilliant” so a negative reply feels equally possible.",
+          "Ask “How useful was the talk at yesterday’s science fair?” Ask the same question separately for the display.",
+          "Offer a range from “Not at all useful” to “Very useful” and include “I did not attend this part.” Missing the display differs from judging it unhelpful."
+        ]
+      },
+      {
+        "title": "Try the edge cases",
+        "body": "In a single-choice question a person selects just one option. For a count, the categories should cover every possible value without overlap. If two options each include the same number, a person can answer truthfully in two ways. A missing number can force a false answer.\n\nA pilot is a small trial before using a question widely. You can begin with invented examples. Try the smallest possible value, the largest and each place the options change. Check if someone who cannot remember needs a separate choice. Uncertainty carries different information from a count of zero.",
+        "example": "A question asks on how many of the last seven days a student read a story. Choices are “1–3,” “3–5” and “6–7.” What needs repair?",
+        "steps": [
+          "Zero days has nowhere to go. Three days fits two boxes.",
+          "Use “0,” “1–2,” “3–5” and “6–7.” Try every whole number from 0 through 7. Each fits once.",
+          "Add “I’m unsure” for uncertain memory. Keep these answers separate from the zero-day group."
+        ]
+      }
+    ],
+    "apply": "Build a three-question paper survey about a fictional learning fair. Ask one neutral question about a demonstration, another about the instructions and one about the number of stations visited out of six. Invent three visitors, including one who skipped the demonstration and one who visited all six. Record their answers and repair any question with a missing or duplicate option. No personal information or live responses are needed.",
+    "mistake": "A large number of responses cannot tell you which half of a two-part question someone meant. Fix the wording before gathering answers.",
+    "practice": [
+      {
+        "q": "Which word adds pressure in “How useful was our fantastic map?”",
+        "answer": 1,
+        "why": "Fantastic announces a positive judgment in advance. The remaining words identify the topic and the quality being measured.",
+        "options": [
+          "How useful",
+          "Fantastic",
+          "Map"
+        ],
+        "hint": "Find the word that praises the map."
+      },
+      {
+        "q": "For whole counts, which value fits both “0–4” and “4–8”?",
+        "answer": 4,
+        "why": "Both ranges include their endpoints. Four therefore fits twice. Ending the first range at 3 would remove the overlap.",
+        "hint": "Compare the first range’s end with the second range’s start."
+      },
+      {
+        "q": "A visitor missed the talk. Which response preserves that information?",
+        "answer": 2,
+        "why": "Only the last option records lack of experience. The others assign a judgment the person cannot make.",
+        "options": [
+          "Not useful",
+          "Somewhat useful",
+          "I did not attend"
+        ],
+        "hint": "Distinguish an absent experience from an opinion."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which question focuses on just one judgment?",
+        "answer": 0,
+        "why": "Only the first asks about one item. The other pairs could earn different ratings for each part.",
+        "options": [
+          "How clear were today’s instructions?",
+          "Were the instructions and examples clear?",
+          "Were the talk and handout interesting?"
+        ]
+      },
+      {
+        "q": "Which choices cover every whole count from 0 through 5 exactly once?",
+        "answer": 1,
+        "why": "The middle set includes six distinct counts once each. The first repeats 2 and the last misses 0.",
+        "options": [
+          "0–2, 2–5",
+          "0–1, 2–3, 4–5",
+          "1–2, 3–5"
+        ]
+      },
+      {
+        "q": "Why specify “during the last seven days”?",
+        "answer": 2,
+        "why": "The phrase defines the period. People may still forget, and it gives no reason to prefer any particular count.",
+        "options": [
+          "It prevents all memory errors.",
+          "It guarantees a positive answer.",
+          "It gives everyone the same length of time to consider."
+        ]
+      },
+      {
+        "q": "A pilot visitor can truthfully select two answers on a single-choice count question. What should change first?",
+        "answer": 1,
+        "why": "Two valid boxes signal a problem with the categories. More responses will leave the ambiguity in place.",
+        "options": [
+          "Ask more visitors.",
+          "Redraw the ranges to remove overlap.",
+          "Ignore the visitor."
+        ]
+      },
+      {
+        "q": "A person cannot remember how many stations they visited. Which choice keeps this separate from zero visits?",
+        "answer": 0,
+        "why": "Uncertain memory supplies no specific count. Recording zero or all would invent a number.",
+        "options": [
+          "I’m unsure",
+          "0",
+          "All stations"
+        ]
+      }
+    ],
+    "summary": "Choose one idea per question, remove pressure, specify a period and test whether each possible answer has a clear place.",
+    "review": "Write an example of a question that asks two things at once. Invent a person who would answer the two parts differently, then split it.",
+    "refs": [
+      [
+        "Pew Research Center · Writing Survey Questions",
+        "https://www.pewresearch.org/writing-survey-questions/"
+      ]
+    ],
+    "stage": 3,
+    "prereqs": [
+      "fair-tests",
+      "causes"
+    ]
+  },
+  {
+    "id": "critical-path",
+    "subject": "Business",
+    "course": "Project management",
+    "unit": "Scheduling a team",
+    "topic": "Dependencies",
+    "title": "Plan the fastest route to opening day",
+    "minutes": 20,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Identify which tasks depend on earlier work.",
+      "Find the earliest finish and explain the effect of a delay."
+    ],
+    "requires": "Add and subtract time in minutes, and compare whole numbers.",
+    "intro": "Your team has a few minutes to put up a classroom exhibition. One person writes captions while another arranges the display. Should you add both times when predicting the opening minute?",
+    "sections": [
+      {
+        "title": "Decide what can happen together",
+        "body": "A task is one piece of work with a clear finish. Its duration is the time it takes. A dependency means one task needs the result of another. Here a dependent task waits until the earlier one finishes. Tasks in a chain happen one after another, so their durations add.\n\nTasks can run in parallel when they can happen at the same time. Check both the order of the work and the people or tools available. If two independent tasks each need the same person’s full attention, that person must do them one after the other. We will assume separate helpers and tools wherever the examples allow work to overlap.",
+        "example": "First choose the exhibits in 4 minutes. Then one person writes labels in 6 minutes while another lays out objects in 9. When can they both start a final check?",
+        "steps": [
+          "Selection takes minutes 0 through 4. Both helpers need that decision.",
+          "Labels finish at minute 4 + 6 = 10. The layout finishes at minute 4 + 9 = 13.",
+          "The check needs both. Its earliest start is minute 13. Adding 6 and 9 would count overlapping minutes twice."
+        ]
+      },
+      {
+        "title": "Find the chain that sets the finish",
+        "body": "A path follows dependent tasks from start to finish. Under these assumptions a longest path by duration is a critical path. It sets the shortest possible elapsed time. Every task on it has to finish before the end, and none can overlap another on that same chain. Different paths can tie.\n\nAt a point where two branches must finish before the next task starts, compare their finish times. The earlier branch can absorb a delay up to the difference without holding up the next task. A longer delay may change which path is critical.",
+        "example": "Add a 3-minute final check to the exhibition. What if writing labels takes 2 minutes longer?",
+        "steps": [
+          "The path through labels originally takes 4 + 6 + 3 = 13 minutes. The layout path takes 4 + 9 + 3 = 16. Opening is possible at minute 16.",
+          "Labels can take 9 − 6 = 3 extra minutes before they start delaying the check.",
+          "With the extra 2 minutes, the labels path takes 15 minutes, still inside the 16-minute layout path. Opening time stays the same."
+        ]
+      }
+    ],
+    "apply": "Plan a paper showcase. Spend 5 minutes choosing a theme. Then allow 8 minutes for a poster and 12 minutes for exhibits in parallel. A 4-minute review needs both. Draw a box for each task, connect each task to the ones that need it and write start and finish times beside every box. Circle the longest path. Redo the schedule for one person who must give every task full attention. Explain why the expected opening time changes.",
+    "mistake": "The single longest task may be on a short path. Compare the total duration of each complete chain, including shared starting and finishing tasks.",
+    "practice": [
+      {
+        "q": "Two helpers start separate 7-minute and 11-minute tasks at minute 0. When can a task needing both start?",
+        "answer": 11,
+        "why": "Both run together. At minute 7 one remains unfinished, and at minute 11 both are ready. Adding the durations would assume one helper.",
+        "hint": "Choose the later finish."
+      },
+      {
+        "q": "A 3-minute setup precedes two parallel tasks lasting 5 and 8 minutes. A 2-minute check needs both. Find the earliest finish in minutes.",
+        "answer": 13,
+        "why": "Both tasks start at minute 3. The longer one finishes at 3 + 8 = 11. The check adds 2, giving 13.",
+        "hint": "Add the setup, longer branch and final check."
+      },
+      {
+        "q": "Two branches reach the same review at minutes 14 and 20. How many extra minutes could the first branch take without delaying the review?",
+        "answer": 6,
+        "why": "The review already waits until minute 20. The earlier branch has 20 − 14 = 6 minutes of spare time.",
+        "hint": "Find the gap between their finishes."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A proofreader needs the completed draft before starting. What does this represent?",
+        "answer": 0,
+        "why": "The draft supplies something required by proofreading. This forces an order even if two people are free.",
+        "options": [
+          "A dependency",
+          "A choice of font",
+          "Two tasks ready to start together"
+        ]
+      },
+      {
+        "q": "One person must give full attention to two tasks of 6 and 9 minutes. How many minutes does finishing both require?",
+        "answer": 15,
+        "why": "One person cannot overlap these tasks. Add 6 and 9 to get 15 minutes."
+      },
+      {
+        "q": "With enough helpers, two paths to the finish take 18 and 24 minutes. Both are required. What is the earliest finish in minutes?",
+        "answer": 24,
+        "why": "The longer path sets the finish. At minute 18 the other branch still needs six minutes."
+      },
+      {
+        "q": "Two required branches start together and take 5 and 7 minutes. The shorter one now takes 4 extra minutes. By how many minutes does their joint finish move?",
+        "answer": 2,
+        "why": "The first branch grows from 5 to 9. The finish moves from minute 7 to minute 9, using up the original 2 minutes of spare time."
+      },
+      {
+        "q": "Two longest paths tie at 12 minutes. What follows?",
+        "answer": 1,
+        "why": "Each path reaches the same latest finish and requires its full duration. Drawing order cannot break the tie.",
+        "options": [
+          "The finish requires 24 minutes.",
+          "Both paths are critical.",
+          "Only the path drawn first is critical."
+        ]
+      }
+    ],
+    "summary": "Add durations within each chain. Where work happens in parallel, wait for the latest required finish. Check that the team can really work at the same time.",
+    "review": "Change the poster estimate in your showcase to 14 minutes. Mark the new critical path and calculate the change in opening time.",
+    "refs": [
+      [
+        "BCcampus · Project Management, Project Schedule Planning",
+        "https://opentextbc.ca/projectmanagement/chapter/chapter-10-project-schedule-planning-project-management/"
+      ]
+    ],
+    "stage": 3,
+    "prereqs": [
+      "add-subtract"
+    ]
+  },
+  {
+    "id": "instructions",
+    "subject": "Communication",
+    "course": "Communication",
+    "unit": "Writing for a reader",
+    "topic": "Actionable instructions",
+    "title": "Write directions a newcomer can follow",
+    "minutes": 16,
+    "difficulty": "Beginner",
+    "goals": [
+      "Rewrite an instruction to identify the action and its target.",
+      "Put steps in a usable order and add a visible check for success."
+    ],
+    "requires": "Read short sentences and identify what happens first and next.",
+    "intro": "An exhibit has a sign saying “Complete the procedure and return it.” Someone puts a blank card back on the table. What information would have made the next step clear?",
+    "sections": [
+      {
+        "title": "Start with the reader’s task",
+        "body": "An audience is the group you are writing for. A newcomer may know the goal but have no idea what your team calls a form or where it belongs. Write down the action the reader should be able to take. Then name the object they can actually see. Use the same name on the sign and on the object.\n\nIn active voice the person doing the action is clear. “A volunteer checks the card” names the person. A direct instruction such as “Take a card” speaks to the reader, so the word “you” is understood. If someone else must act, name that person.",
+        "example": "Visitors see a stack labeled “Vote cards” and a box labeled “Votes.” Rewrite “A preference should be indicated and a submission made.”",
+        "steps": [
+          "Identify the reader’s goal. A visitor wants to vote for one exhibit.",
+          "Choose actions the visitor can perform. Take a vote card, mark one exhibit and place the card in the box.",
+          "Match the labels. “Take a vote card. Mark one exhibit. Put the card in the box labeled Votes.”"
+        ]
+      },
+      {
+        "title": "Give the reader a way to check",
+        "body": "Place instructions in the order the reader needs them. If a step requires a tool or a decision, mention it before that step. Separate important actions so a person can find where they left off. A check is something the reader can see or verify before going on.\n\nTry following only the written words. Wherever you have to guess, write down the missing detail. Often a few specific words can replace a long explanation. Keep details that change what someone does.",
+        "example": "A sign says “Drop your card in the box. Remember to choose only one exhibit. Pencils are at the entrance.” How can you reduce mistakes?",
+        "steps": [
+          "Put supplies first. “Take a pencil at the entrance and pick up a vote card.”",
+          "Give the action and check before the card leaves the visitor. “Mark one exhibit. Check that exactly one box is marked.”",
+          "Finish with the destination. “Place the card in the box labeled Votes.”"
+        ]
+      }
+    ],
+    "apply": "Create a sign of 45 words or fewer that tells a newcomer how to leave a question for a science display. Imagine cards labeled “Questions,” pencils beside the cards and a tray labeled “For the presenter.” Ask for one question per card, with no personal details. Include a check before the card is left. Cover your planning notes, act out the steps on paper and revise whichever word first makes you guess.",
+    "mistake": "Cutting every detail can make a sign shorter and harder to follow. Keep the exact label of the destination, the number of items needed and the check that prevents a likely mistake.",
+    "practice": [
+      {
+        "q": "Visitors see a tray labeled “Finished maps.” Which direction best names the action and object?",
+        "answer": 1,
+        "why": "The direct instruction names the item, action and visible destination. The other choices leave visitors guessing.",
+        "options": [
+          "Completion is requested.",
+          "Put your map in the Finished maps tray.",
+          "Put it over there."
+        ],
+        "hint": "Look for the exact words a visitor can match to the tray."
+      },
+      {
+        "q": "A visitor needs a pencil to number a card. Which detail comes before numbering?",
+        "answer": 0,
+        "why": "Getting a pencil makes the next action possible. Historical details do not help someone number a card.",
+        "options": [
+          "Where to find a pencil",
+          "Who printed last year’s cards",
+          "How many visitors came yesterday"
+        ],
+        "hint": "Find the information needed to act."
+      },
+      {
+        "q": "The goal is to choose two topics. Which check makes success visible?",
+        "answer": 2,
+        "why": "Only counting gives the reader a result to compare with the goal. Care and thought alone supply no way to verify the number.",
+        "options": [
+          "Make a thoughtful choice.",
+          "Finish carefully.",
+          "Count the marks and confirm there are two."
+        ],
+        "hint": "Look for something you could observe."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Who is the audience for a sign helping first-time visitors enter a display?",
+        "answer": 1,
+        "why": "The audience is the group expected to use the message. The visitors need to act on these directions.",
+        "options": [
+          "The company that made the paper",
+          "The first-time visitors",
+          "The person who painted the wall"
+        ]
+      },
+      {
+        "q": "Which sentence makes clear who checks the pass?",
+        "answer": 2,
+        "why": "The third sentence names both the person and the action. Neither of the others tells a visitor who checks the pass.",
+        "options": [
+          "The pass is checked.",
+          "A check occurs.",
+          "A volunteer checks the pass."
+        ]
+      },
+      {
+        "q": "Which order helps a visitor catch an error before handing in a card?",
+        "answer": 0,
+        "why": "The check needs completed marks and must happen while the visitor still holds the card.",
+        "options": [
+          "Mark, check, hand in",
+          "Hand in, check, mark",
+          "Check, hand in, mark"
+        ]
+      },
+      {
+        "q": "A sentence reads “Put it there.” What information would most improve it?",
+        "answer": 1,
+        "why": "Both pronouns rely on context. Naming the item and location removes those guesses.",
+        "options": [
+          "The history of the display",
+          "The object and its destination",
+          "The sign designer’s favorite color"
+        ]
+      },
+      {
+        "q": "Which test most directly checks whether your instructions omit a step?",
+        "answer": 2,
+        "why": "Following the exact words exposes missing actions. Counting letters or changing color does not reveal the sequence a reader needs.",
+        "options": [
+          "Count the letters in the title.",
+          "Choose a new color for the sign.",
+          "Act out only what is written and mark each point where you must guess."
+        ]
+      }
+    ],
+    "summary": "Write for the person who will act. Name the object, arrange steps in the order they are needed and include a check before the final action.",
+    "review": "Return to your sign later. Underline the action words and circle the exact labels. Add a missing object or destination wherever one is unclear.",
+    "refs": [
+      [
+        "Digital.gov · Organize the information",
+        "https://digital.gov/guides/plain-language/principles/organize/"
+      ],
+      [
+        "Digital.gov · Short and simple",
+        "https://digital.gov/guides/plain-language/principles/short-simple/"
+      ]
+    ],
+    "stage": 3,
+    "prereqs": [
+      "main-idea",
+      "summaries"
+    ]
+  }
+]

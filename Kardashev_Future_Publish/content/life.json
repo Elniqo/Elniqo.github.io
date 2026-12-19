@@ -1,0 +1,1098 @@
+[
+  {
+    "id": "living-systems",
+    "stage": 2,
+    "subject": "Biology",
+    "course": "Characteristics of life",
+    "unit": "Evidence for life",
+    "topic": "Properties of organisms",
+    "title": "Is a growing crystal alive?",
+    "minutes": 12,
+    "difficulty": "Beginner",
+    "requires": "No prior biology is needed.",
+    "prereqs": [],
+    "goals": [
+      "Separate a visible change from evidence of a living system.",
+      "Explain how several characteristics together support a claim about life."
+    ],
+    "intro": "A crystal grows in a cave. A bean plant grows by a window. If you saw only their outlines getting larger, what could you tell about either one?",
+    "sections": [
+      {
+        "title": "What grows, and how?",
+        "body": "An organism is an individual living thing. Every known organism is built from one or more cells. A cell is the smallest unit of life. A thin boundary separates its contents from its surroundings while allowing exchanges. Inside, linked chemical changes let it use energy and build parts. Together these changes make up its metabolism.\n\nAn object can grow when material sticks to its surface. Living growth involves activities within cells. This difference matters when the only clue you have is size.",
+        "example": "A crystal and a root both become longer. Which detail would help explain the difference?",
+        "steps": [
+          "Ask how length was added. A crystal can lengthen as more material joins its surface.",
+          "Cells in the root can divide and expand, using materials and energy.",
+          "The new length alone fits both stories. Evidence for active cells helps distinguish them."
+        ]
+      },
+      {
+        "title": "Responding and regulating",
+        "body": "A stimulus is a change an organism senses, such as a change in light. A response is what it does as a result. A shoot growing toward a window can respond even though the change is slow.\n\nSome responses help keep internal conditions within a workable range. This regulation is called homeostasis. A small variation in temperature can trigger responses that bring it back toward its usual range.",
+        "example": "A bird moves into shade as its body warms. Which part might be homeostasis?",
+        "steps": [
+          "Warming supplies the stimulus. Moving into shade is a response.",
+          "If the change reduces heat gain and helps keep body temperature in range, the response supports homeostasis.",
+          "Seeing the movement alone would leave its purpose uncertain. The temperature information matters."
+        ]
+      },
+      {
+        "title": "Reading a set of clues",
+        "body": "Living things develop over a lifetime. Reproduction produces new individuals and carries inherited information from one generation to the next. We look for this capacity across generations of a group, since a young individual may be too early in its life to reproduce.\n\nA single clue can mislead. A machine can respond to light. A falling leaf can move in the wind. A better explanation connects cells, metabolism, responses and a life history.",
+        "example": "A young tree has growing parts made of active cells. Its shoots bend toward light. It has never produced seeds. Is the missing seed enough to rule out life?",
+        "steps": [
+          "The cell activity and directional response support life.",
+          "Seed production can occur at a later stage of development.",
+          "The observations make sense together for a living young tree."
+        ]
+      }
+    ],
+    "apply": "Imagine a remote camera sends back a moving dot from another world. Write two possible explanations for its motion and one extra observation that could help distinguish them. A dot drifting in wind and a moving organism could look similar.",
+    "mistake": "Fast movement is a poor test of life. Some responses take days, and many nonliving things move.",
+    "practice": [
+      {
+        "q": "A dune gets taller as sand arrives. What does this establish?",
+        "options": [
+          "It has active cells",
+          "It grew by accumulating material",
+          "It reproduced"
+        ],
+        "answer": 1,
+        "why": "The incoming sand explains the height increase. Neither active cells nor a new generation follows from that observation.",
+        "hint": "Follow the added sand."
+      },
+      {
+        "q": "A shoot bends after the light direction changes. Which part is the stimulus?",
+        "options": [
+          "The bend",
+          "The whole shoot",
+          "The change in light direction"
+        ],
+        "answer": 2,
+        "why": "The light change comes first and can be sensed. The shoot is the structure, and bending is its response.",
+        "hint": "Look for the environmental change."
+      },
+      {
+        "q": "Which term names the linked chemical changes within a living cell?",
+        "answer": [
+          "metabolism"
+        ],
+        "why": "Metabolism includes changes that release usable energy and those that build materials. Homeostasis refers to regulation of conditions.",
+        "hint": "Its name begins with m."
+      },
+      {
+        "q": "A lamp switches on at dusk. Why is that weak evidence of life?",
+        "options": [
+          "An automatic device can respond to light",
+          "Responses always prove life",
+          "Only plants respond to light"
+        ],
+        "answer": 0,
+        "why": "A sensor can trigger a response in a device. We still lack evidence of active cells or a life history.",
+        "hint": "Think of another way a lamp could detect darkness."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is the smallest unit of life?",
+        "answer": [
+          "cell",
+          "a cell",
+          "the cell"
+        ],
+        "why": "A single cell can carry out life processes. A group of cells is a larger level of organization."
+      },
+      {
+        "q": "Which observation best supports homeostasis?",
+        "options": [
+          "A branch sways in wind",
+          "An animal cools toward its usual temperature after warming",
+          "A pebble rolls downhill"
+        ],
+        "answer": 1,
+        "why": "Movement alone gives no evidence of internal regulation. The return toward a temperature range is the important clue."
+      },
+      {
+        "q": "An animal produces offspring that inherit features from it. Which process is described?",
+        "options": [
+          "Reproduction",
+          "Temperature regulation",
+          "Movement"
+        ],
+        "answer": 0,
+        "why": "A new generation with inherited information is the defining clue. Temperature and movement describe other changes."
+      },
+      {
+        "q": "Which combination gives the strongest evidence of life?",
+        "options": [
+          "A larger outline and a new position",
+          "A repeated clicking sound",
+          "Organized cells using energy and building new parts"
+        ],
+        "answer": 2,
+        "why": "Cells carrying out metabolism link structure and activity. Movement, noise or size changes each have many other explanations."
+      },
+      {
+        "q": "A young plant has yet to reproduce. Which conclusion is justified?",
+        "options": [
+          "It cannot be alive",
+          "It may reproduce later in development",
+          "Its cells cannot use energy"
+        ],
+        "answer": 1,
+        "why": "Young organisms can carry out metabolism and grow long before reproduction is possible."
+      }
+    ],
+    "summary": "Look for several connected clues to life. Cells perform metabolism, organisms respond and regulate conditions, and inherited information continues across generations.",
+    "review": "Tomorrow, explain the crystal and the plant to someone using the words cell, metabolism and response.",
+    "refs": [
+      [
+        "OpenStax Biology 2e • Themes and concepts of biology",
+        "https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology"
+      ]
+    ]
+  },
+  {
+    "id": "cell-parts",
+    "stage": 2,
+    "subject": "Biology",
+    "course": "Cell biology",
+    "unit": "Cell structure",
+    "topic": "Organelles",
+    "title": "A tour inside a leaf cell",
+    "minutes": 13,
+    "difficulty": "Beginner",
+    "requires": "Know that cells are the basic units of living things.",
+    "prereqs": [
+      "living-systems"
+    ],
+    "goals": [
+      "Match a membrane, nucleus, mitochondrion and chloroplast to their main roles.",
+      "Explain why a leaf cell can need both chloroplasts and mitochondria."
+    ],
+    "intro": "A diagram of a green leaf cell shows two kinds of tiny structures that deal with energy. Why keep both?",
+    "sections": [
+      {
+        "title": "Drawing the boundary",
+        "body": "A cell membrane is a thin, selective boundary. Some materials can cross it more easily than others. This lets cells exchange substances while keeping the inside different from the surroundings. Plant cells also have a stiff cell wall outside the membrane. The wall helps the cell keep its shape.\n\nAn organelle is a structure in a cell with a particular job. In plant and animal cells, internal membranes enclose many organelles. Different chemical activities can take place in separate spaces.",
+        "example": "A drawing shows a thick supporting layer with a thin selective layer just inside it. Which label goes where?",
+        "steps": [
+          "Start with the location. The plant cell wall lies farther out.",
+          "Use function as a second check. Support fits the wall, and selective passage fits the membrane.",
+          "Both layers belong in this drawing. The wall does not replace the membrane."
+        ]
+      },
+      {
+        "title": "Where instructions are kept",
+        "body": "DNA is a molecule that stores inherited information. In a typical leaf cell or animal cell, most DNA lies in a membrane-bound compartment called the nucleus. The cell uses information in DNA to build proteins, molecules that perform many jobs, including helping chemical changes occur.\n\nCells with this kind of nucleus belong to the group called eukaryotes. Plants and animals are both in this group. Some other cells, such as those of bacteria, lack a membrane-bound nucleus.",
+        "example": "A diagram identification key asks whether a nucleus alone separates a leaf cell from a typical animal cell. Does it?",
+        "steps": [
+          "Both cells can have a nucleus. This clue places them in the same broad group.",
+          "Look for another feature, such as a stiff cell wall, which animal cells lack.",
+          "A useful comparison needs a feature that differs between the two options."
+        ]
+      },
+      {
+        "title": "Two energy jobs",
+        "body": "A chloroplast captures light energy and uses it to help make sugars in a process called photosynthesis. Sugar stores chemical energy. In a process called cellular respiration, cells can release energy from food and transfer some to ATP, a molecule that supplies energy for cell work. Mitochondria carry out much of this process when oxygen is available. A single one is a mitochondrion.\n\nA green leaf cell can make sugar in light and use stored sugar both day and night. Many root cells underground lack chloroplasts and get sugar made elsewhere in the plant.",
+        "example": "A leaf receives no light overnight. Can a leaf cell still supply energy for its work?",
+        "steps": [
+          "Without light, chloroplasts lose their incoming light energy.",
+          "Stored sugars remain a source of chemical energy.",
+          "With sugar and oxygen available, mitochondria can still help produce ATP. Darkness does not switch off every energy process."
+        ]
+      }
+    ],
+    "apply": "Revise a plant diagram by replacing two vague labels that both say “makes energy.” Use “light helps build sugar” for a chloroplast and “food energy helps supply ATP” for a mitochondrion.",
+    "mistake": "Plants also use cellular respiration. Capturing light and transferring stored chemical energy to ATP are different jobs.",
+    "practice": [
+      {
+        "q": "Which structure is the selective outer boundary shared by plant and animal cells?",
+        "options": [
+          "Cell wall",
+          "Cell membrane",
+          "Nucleus"
+        ],
+        "answer": 1,
+        "why": "The membrane regulates exchanges at the cell surface. The wall gives added support in plants and the nucleus is internal.",
+        "hint": "Look for the feature the two cells share."
+      },
+      {
+        "q": "Where is most DNA in a typical leaf cell?",
+        "answer": [
+          "nucleus",
+          "the nucleus",
+          "cell nucleus"
+        ],
+        "why": "Most DNA is in the nucleus. Mitochondria and chloroplasts also contain small amounts, which is why the question says most.",
+        "hint": "Find the main compartment for instructions."
+      },
+      {
+        "q": "A green cell uses light to help make sugar. Which organelle does this?",
+        "options": [
+          "Chloroplast",
+          "Mitochondrion",
+          "Nucleus"
+        ],
+        "answer": 0,
+        "why": "Photosynthesis occurs in chloroplasts. Mitochondria help transfer energy from food to ATP, and the nucleus holds most DNA.",
+        "hint": "Which process needs light?"
+      },
+      {
+        "q": "A typical underground root cell lacks chloroplasts. How can it still get energy for work?",
+        "options": [
+          "It has no energy needs",
+          "Its wall captures sunlight",
+          "It uses sugars supplied by the plant"
+        ],
+        "answer": 2,
+        "why": "Sugar can move from other plant parts. A living root cell still needs energy, and its wall provides support.",
+        "hint": "Think about where sugars can come from."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What gives extra support outside the plant cell membrane?",
+        "options": [
+          "Cell wall",
+          "Nucleus",
+          "Mitochondrion"
+        ],
+        "answer": 0,
+        "why": "The wall lies outside and helps maintain shape. The other two structures are inside the cell."
+      },
+      {
+        "q": "What is an organelle?",
+        "options": [
+          "An entire plant",
+          "A group of animals",
+          "A specialized structure within a cell"
+        ],
+        "answer": 2,
+        "why": "Organelles divide work inside a cell. Whole plants and groups of animals are far larger levels of organization."
+      },
+      {
+        "q": "A cell has a membrane-bound nucleus. Which group fits?",
+        "options": [
+          "Only animals",
+          "Eukaryotes",
+          "Only plants"
+        ],
+        "answer": 1,
+        "why": "Both plants and animals are eukaryotes. A nucleus alone cannot distinguish those two groups."
+      },
+      {
+        "q": "Name the process that uses light energy to help make sugars in a leaf.",
+        "answer": [
+          "photosynthesis"
+        ],
+        "why": "Chloroplasts carry out photosynthesis. Cellular respiration uses chemical energy stored in food."
+      },
+      {
+        "q": "A leaf cell still has oxygen and sugar after sunset. Which prediction fits?",
+        "options": [
+          "All cell work immediately ends",
+          "A wall begins to capture light",
+          "Mitochondria can still help supply ATP"
+        ],
+        "answer": 2,
+        "why": "Mitochondria can use chemical energy from sugar after sunset. A cell wall cannot take over photosynthesis."
+      }
+    ],
+    "summary": "Cell boundaries control exchange and give support. A nucleus holds most DNA, chloroplasts capture light, and mitochondria help supply ATP from food.",
+    "review": "Draw a green cell from memory. Label the five structures in the lesson and explain which jobs could continue in darkness.",
+    "refs": [
+      [
+        "OpenStax Biology 2e • Eukaryotic cells",
+        "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+      ],
+      [
+        "OpenStax Biology 2e • Energy in living systems",
+        "https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems"
+      ],
+      [
+        "OpenStax Biology 2e • Overview of photosynthesis",
+        "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"
+      ]
+    ]
+  },
+  {
+    "id": "allele-pairs",
+    "stage": 2,
+    "subject": "Biology",
+    "course": "Genetics fundamentals",
+    "unit": "Patterns of inheritance",
+    "topic": "Genotype and phenotype",
+    "title": "What a flower color can tell you",
+    "minutes": 14,
+    "difficulty": "Beginner",
+    "requires": "Know that DNA stores inherited information. Be able to read a two-letter code.",
+    "prereqs": [
+      "cell-parts"
+    ],
+    "goals": [
+      "Translate an allele pair into an observable trait using a stated rule.",
+      "Use the same rule in reverse and explain when two answers remain possible."
+    ],
+    "intro": "Two plants in an imaginary garden have violet flowers. A label says that one carries an inherited version associated with white flowers. Can both statements be true?",
+    "sections": [
+      {
+        "title": "Reading a pair",
+        "body": "A gene is a stretch of DNA with information a cell can use to make something, such as a protein. Different versions at the same place in DNA are called alleles. In our fictional flower model each plant has two copies of one color gene, one from each parent. We label the two possible alleles V and v.\n\nThe pair at the place we are studying is the genotype there. Two matching copies form a homozygous pair. A mixed pair is heterozygous. The order of the letters in this model does not matter.",
+        "example": "One label reads vV and another reads Vv. How many distinct pairs do they show?",
+        "steps": [
+          "Count the copies of each version. Each label has one V and one v.",
+          "Writing the capital first gives Vv for both.",
+          "These are two ways of recording one heterozygous genotype."
+        ]
+      },
+      {
+        "title": "From a pair to a trait",
+        "body": "A phenotype is an observable feature, such as flower color. In our model VV and Vv give violet flowers. Only vv gives white. This is called complete dominance. The mixed pair shows the same color as VV, so we call V dominant and v recessive for this trait.\n\nDominance tells us which appearance a mixed pair has. It tells us nothing by itself about which allele is more common or more useful.",
+        "example": "A flower carries v. Must it be white?",
+        "steps": [
+          "The other allele is missing from the description. List the two possibilities, vv and Vv.",
+          "Apply the rule. vv gives white, while Vv gives violet.",
+          "A single v can be present without the white appearance. Both statements in the garden story can be true."
+        ]
+      },
+      {
+        "title": "Reasoning backward",
+        "body": "The forward rule assigns each pair one color. Reading the color backward can leave several possible pairs because more than one input can produce the same result. Start with every possible pair and cross out the ones that disagree with the observation.\n\nThis is a deliberately simple model. Many real traits involve several genes, and surroundings can affect how a trait appears. The rules for our flowers cannot be assumed for every feature.",
+        "example": "An illustration shows a white flower beside a violet one. What genotype labels can you add with confidence?",
+        "steps": [
+          "List VV, Vv and vv. Ignore letter order.",
+          "White rules out VV and Vv, leaving vv.",
+          "Violet rules out vv only. Write “VV or Vv” beside the violet flower and leave both possibilities open."
+        ]
+      }
+    ],
+    "apply": "Imagine writing captions for a garden exhibit about this fictional species. For each color, include every compatible genotype and explain why the violet caption needs more room.",
+    "mistake": "A recessive allele can remain in a mixed pair. The dominant appearance gives no information about how frequent either version is in a population.",
+    "practice": [
+      {
+        "q": "In Vv, how many copies of v appear?",
+        "answer": 1,
+        "why": "The lowercase letter appears once. The uppercase letter names the other allele.",
+        "hint": "Count lowercase symbols only."
+      },
+      {
+        "q": "Which label describes VV?",
+        "options": [
+          "Heterozygous",
+          "Homozygous",
+          "A phenotype"
+        ],
+        "answer": 1,
+        "why": "Both copies match. A mixed pair would be heterozygous. The phenotype is the flower color.",
+        "hint": "Compare the two letters including case."
+      },
+      {
+        "q": "A drawing shows violet petals. What is the observed color an example of?",
+        "options": [
+          "An allele",
+          "A DNA copy",
+          "A phenotype"
+        ],
+        "answer": 2,
+        "why": "Phenotype names the observable feature. The drawing does not reveal the DNA versions directly.",
+        "hint": "Ask what can be seen."
+      },
+      {
+        "q": "If a violet plant in the model carries v, which pair fits?",
+        "options": [
+          "Vv",
+          "VV",
+          "vv"
+        ],
+        "answer": 0,
+        "why": "VV lacks v and vv would be white. Vv satisfies both facts.",
+        "hint": "Use the color and the extra clue."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What term names a version at a given DNA location?",
+        "answer": [
+          "allele",
+          "an allele"
+        ],
+        "why": "The version is an allele. The pair at this location is the genotype in our model."
+      },
+      {
+        "q": "Which pair produces white flowers under the lesson rule?",
+        "options": [
+          "Vv",
+          "vV",
+          "vv"
+        ],
+        "answer": 2,
+        "why": "A single V yields violet in this model. Both mixed pairs contain V, leaving only vv for white."
+      },
+      {
+        "q": "How many distinct genotypes can produce violet flowers in this model?",
+        "answer": 2,
+        "why": "VV and Vv both fit. Reversing Vv to vV does not add a third genotype."
+      },
+      {
+        "q": "A second fictional species has round shapes for RR and Rr, narrow shapes for rr. What shape goes with rR?",
+        "options": [
+          "Narrow",
+          "Round",
+          "Both at once"
+        ],
+        "answer": 1,
+        "why": "rR is the mixed pair Rr. The supplied rule assigns it the round shape."
+      },
+      {
+        "q": "Which claim follows from V being dominant in this model?",
+        "options": [
+          "One V is enough for violet",
+          "V occurs more often than v",
+          "V improves survival"
+        ],
+        "answer": 0,
+        "why": "Dominance describes the mixed pair. We have no counts for frequency and no information about survival."
+      }
+    ],
+    "summary": "A genotype records DNA versions. A phenotype records a feature. Under complete dominance a mixed pair and one matching pair can look alike.",
+    "review": "List all three pairs without opening the lesson. Circle the ones that a violet flower could have and explain why one color hides a distinction.",
+    "refs": [
+      [
+        "NHGRI • Allele",
+        "https://www.genome.gov/genetics-glossary/Allele"
+      ],
+      [
+        "NHGRI • Genotype",
+        "https://www.genome.gov/genetics-glossary/genotype"
+      ],
+      [
+        "NHGRI • Phenotype",
+        "https://www.genome.gov/genetics-glossary/Phenotype"
+      ],
+      [
+        "NHGRI • Dominant",
+        "https://www.genome.gov/genetics-glossary/Dominant"
+      ],
+      [
+        "NHGRI • Gene",
+        "https://www.genome.gov/genetics-glossary/Gene"
+      ]
+    ]
+  },
+  {
+    "id": "selection",
+    "stage": 2,
+    "subject": "Biology",
+    "course": "Evolution",
+    "unit": "Populations across time",
+    "topic": "Natural selection",
+    "title": "A changing coastline and a changing population",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "requires": "Understand inherited traits. Divide a count by a total and multiply by 100 to get a percentage.",
+    "prereqs": [
+      "allele-pairs",
+      "percentages"
+    ],
+    "goals": [
+      "Identify the evidence needed to explain a population change by natural selection.",
+      "Use proportions to compare two generations of different sizes."
+    ],
+    "intro": "Imagine a shoreline where pale and dark mice live among rocks. After a change in the landscape, much of the ground is dark. Years later, dark mice make up a bigger share of the population. What could explain it?",
+    "sections": [
+      {
+        "title": "Which differences matter?",
+        "body": "A population is a group of one species living in the same area at the same time. Variation means the individuals differ. A heritable difference can pass from parents to offspring. Evolution involves a change in inherited characteristics of a population across generations.\n\nA mouse can pick up dark dust during its lifetime. Such a change by itself says little about the inherited coat colors of future generations. In the story, assume that the mice already vary in inherited coat color before the ground changes.",
+        "example": "A record lists dark coats, pale coats and dusty coats. Which difference would you track in offspring?",
+        "steps": [
+          "Distinguish coat color from a temporary covering.",
+          "Use the stated assumption that pale and dark coat colors can be inherited.",
+          "Compare inherited colors across generations. Dust on one mouse does not supply that evidence."
+        ]
+      },
+      {
+        "title": "Why proportions can shift",
+        "body": "Natural selection occurs when heritable differences lead to differences in reproductive success in a given environment. Individuals that leave more surviving offspring tend to contribute more inherited information to later generations. Biologists use fitness to describe relative reproductive success in that setting.\n\nBeing harder for predators to see might help a dark mouse survive on dark ground. The link to evolution comes when this advantage translates into more descendants inheriting the trait.",
+        "example": "Suppose pale mice average two surviving offspring each and dark mice average three. Which group has higher average fitness in the story?",
+        "steps": [
+          "Compare descendants per individual. Three is greater than two.",
+          "A larger contribution can make the inherited dark version more common over time.",
+          "The comparison depends on this environment. A pale background could change the advantage."
+        ]
+      },
+      {
+        "title": "Counts need a denominator",
+        "body": "To compare generations, divide the number with the trait by the size of the whole group. Multiply the result by 100 to express the share as a percentage. A larger count can occur just because the whole population grew.\n\nA change in share alone cannot tell us the cause. Movement of individuals into the population or chance could also change a share. Evidence about inheritance and reproduction helps test a selection explanation.",
+        "example": "In an invented record, 12 of 40 mice in one generation and 18 of 45 in the next are dark. How did their share change?",
+        "steps": [
+          "First generation, 12 ÷ 40 = 0.30, or 30%.",
+          "Second generation, 18 ÷ 45 = 0.40, or 40%.",
+          "The share rose by 40 − 30 = 10 percentage points. More evidence is needed to attribute that change to selection."
+        ]
+      }
+    ],
+    "apply": "Write a museum caption for the two counts. Give each percentage in one sentence, then describe which inheritance and offspring records would strengthen a selection explanation.",
+    "mistake": "An individual does not have to change its inherited coat color because the ground changes. Selection can shift the proportions of existing differences over generations.",
+    "practice": [
+      {
+        "q": "Which detail connects coat color across generations?",
+        "options": [
+          "Dark dust collects on fur",
+          "Coat color is heritable",
+          "The rocks are dark"
+        ],
+        "answer": 1,
+        "why": "Inheritance connects parents with descendants. Dust and rock color describe surroundings.",
+        "hint": "Look for the clue about parents and offspring."
+      },
+      {
+        "q": "What percentage is 9 dark mice out of 30? Enter the number without a percent sign.",
+        "answer": 30,
+        "why": "Nine divided by 30 is 0.3. Multiplying by 100 gives 30%. Nine alone is a count.",
+        "hint": "Divide by all 30, then multiply by 100."
+      },
+      {
+        "q": "Dark mice increase from 5 of 10 to 10 of 20. Which changed?",
+        "options": [
+          "Count only",
+          "Share only",
+          "Both count and share"
+        ],
+        "answer": 0,
+        "why": "The count doubled. Each group is half dark, so both shares equal 50%.",
+        "hint": "Compare each numerator with its own denominator."
+      },
+      {
+        "q": "Which finding most directly supports different reproductive success?",
+        "options": [
+          "One group runs faster",
+          "One group has larger ears",
+          "One group averages more surviving offspring"
+        ],
+        "answer": 2,
+        "why": "Descendants measure reproductive success. Speed and ear size would need a demonstrated link to descendants.",
+        "hint": "Which measurement counts contributions to the next generation?"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which record best describes evolution?",
+        "options": [
+          "One coat gathers dust",
+          "The share of an inherited version shifts across generations",
+          "A mouse moves to shade"
+        ],
+        "answer": 1,
+        "why": "A change in inherited composition across generations concerns the population. A temporary covering or a single movement concerns one animal."
+      },
+      {
+        "q": "In a new fictional record, 15 of 60 mice are pale. What percentage are pale? Enter a number.",
+        "answer": 25,
+        "why": "15 ÷ 60 is one quarter. One quarter of 100 is 25."
+      },
+      {
+        "q": "The share rises from 25% to 40%. How many percentage points is the increase?",
+        "answer": 15,
+        "why": "Subtract the starting percentage from the ending percentage. 40 − 25 = 15 percentage points."
+      },
+      {
+        "q": "Why might an inherited coat color be favored on one coast and less favored elsewhere?",
+        "options": [
+          "Fitness depends on conditions",
+          "All mice choose a new coat",
+          "Each color always has fixed fitness"
+        ],
+        "answer": 0,
+        "why": "The surroundings affect how easily predators see a color. Relative success can change with the setting."
+      },
+      {
+        "q": "A report gives only two changing percentages. What conclusion is supported?",
+        "options": [
+          "Selection is the only possible cause",
+          "The mice chose to evolve",
+          "The observed share changed, and the cause needs more evidence"
+        ],
+        "answer": 2,
+        "why": "Changing proportions describe a pattern. Chance or movement could also contribute, so selection needs additional evidence."
+      }
+    ],
+    "summary": "Natural selection connects inherited variation with differences in reproductive success. Compare proportions across generations and keep possible causes separate from the counted pattern.",
+    "review": "Use two groups with the same number of dark mice but different totals. Calculate both shares, then explain what more you would need to know about selection.",
+    "refs": [
+      [
+        "OpenStax Biology 2e • Adaptive evolution",
+        "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution"
+      ],
+      [
+        "OpenStax Biology 2e • Population genetics",
+        "https://openstax.org/books/biology-2e/pages/19-2-population-genetics"
+      ]
+    ]
+  },
+  {
+    "id": "body-levels",
+    "stage": 2,
+    "subject": "Biology",
+    "course": "Anatomy",
+    "unit": "Organization of the body",
+    "topic": "Cells, tissues, organs and organ systems",
+    "title": "Zooming out from a heart cell",
+    "minutes": 12,
+    "difficulty": "Beginner",
+    "requires": "Know that an organism is a living individual made of one or more cells.",
+    "prereqs": [
+      "living-systems"
+    ],
+    "goals": [
+      "Arrange the structural levels from a single cell to an organism.",
+      "Connect the arrangement of tissues in an organ to the work it performs."
+    ],
+    "intro": "Imagine a picture of a heart on a screen. As you zoom in, the chambers disappear from view and rows of tiny connected cells appear. At which point are you looking at a tissue?",
+    "sections": [
+      {
+        "title": "A cell and its neighbors",
+        "body": "Anatomy studies the structure and arrangement of body parts. A cell is the smallest living unit. Groups of related cells, along with material around them, can form a tissue that performs a shared job.\n\nMuscle tissue can contract, meaning it can produce tension and often shorten. Epithelial tissue forms coverings and linings. Connective tissue can support or bind structures. Nervous tissue carries signals. These categories help us describe repeated patterns inside organs.",
+        "example": "An image shows one heart muscle cell outlined in blue and a whole band of heart muscle outlined in yellow. Which outline represents a tissue?",
+        "steps": [
+          "The blue line picks out one living unit, a cell.",
+          "The yellow line includes many related cells working together to contract.",
+          "The band inside the yellow outline is muscle tissue."
+        ]
+      },
+      {
+        "title": "A pump made of several tissues",
+        "body": "An organ is a distinct body part made of multiple tissue types that work together. In the heart, muscle in the walls produces force, a thin lining covers the inner surface, and connective tissue helps support structures such as valves. A valve opens to allow flow and closes to limit backward flow.\n\nThe arrangement matters. Contracting walls can squeeze blood out of a chamber. Valves help direct that flow. A piece of muscle on its own lacks the whole arrangement.",
+        "example": "A museum label calls the entire heart a single tissue because it contracts. What is missing from the explanation?",
+        "steps": [
+          "Contraction identifies one important tissue type.",
+          "The heart also contains lining and support tissues in a specific arrangement.",
+          "Together these make a working pump. The whole heart belongs at the organ level."
+        ]
+      },
+      {
+        "title": "From a pump to a network",
+        "body": "Several organs working together form an organ system. The cardiovascular system includes the heart and blood vessels. Vessels are tubes through which blood travels. The pump provides force, and the branching vessels provide routes.\n\nDifferent systems work together within an organism, the whole living individual. When reading a diagram, identify what the boundary of the drawing includes before choosing a level.",
+        "example": "One illustration outlines the heart alone. A second outlines the heart and the vessels throughout the body. A third outlines the whole person with all systems. How would you label them?",
+        "steps": [
+          "One complete pump is an organ.",
+          "The pump and its routes form the cardiovascular system.",
+          "All the systems together in one living person give the organism level."
+        ]
+      }
+    ],
+    "apply": "Design three captions for a digital atlas. Move from one heart muscle cell to a band of muscle to the whole organ. Name one new feature that becomes visible at each wider scale.",
+    "mistake": "The main job of an organ does not tell us all the tissues inside it. A heart can contract and still require other tissues for a lining and support.",
+    "practice": [
+      {
+        "q": "Which comes directly after a cell when zooming out through the levels taught here?",
+        "options": [
+          "Organ",
+          "Tissue",
+          "Organ system"
+        ],
+        "answer": 1,
+        "why": "Related cells form a tissue. Several tissue types then contribute to an organ.",
+        "hint": "Think about a band of related cells."
+      },
+      {
+        "q": "A thin sheet lines an internal passage. Which tissue category fits that role best?",
+        "options": [
+          "Epithelial",
+          "Nervous",
+          "Muscle"
+        ],
+        "answer": 0,
+        "why": "Epithelial tissue forms linings. Nervous tissue sends signals and muscle provides tension.",
+        "hint": "Match the role of covering a surface."
+      },
+      {
+        "q": "Which structure limits backward flow inside the heart?",
+        "answer": [
+          "valve",
+          "a valve",
+          "heart valve",
+          "a heart valve",
+          "valves",
+          "heart valves"
+        ],
+        "why": "A valve closes against backward flow. The muscle wall provides force but cannot by itself ensure that blood travels in one direction.",
+        "hint": "It opens and closes."
+      },
+      {
+        "q": "What does the vessel network add to a model that shows only the pump?",
+        "options": [
+          "A new organism",
+          "A single muscle cell",
+          "Routes for blood to travel"
+        ],
+        "answer": 2,
+        "why": "Vessels provide pathways. The drawing now shows parts of an organ system within the same individual.",
+        "hint": "Think of the route after blood leaves a chamber."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which order goes from smallest to largest level?",
+        "options": [
+          "Cell, organ, tissue",
+          "Cell, tissue, organ",
+          "Organ, cell, tissue"
+        ],
+        "answer": 1,
+        "why": "Cells work together in tissues. Multiple tissue types form a working organ."
+      },
+      {
+        "q": "What level includes the whole heart with its walls, lining and valves?",
+        "options": [
+          "Cell",
+          "Tissue",
+          "Organ"
+        ],
+        "answer": 2,
+        "why": "The whole pump contains several tissue types working in an arrangement. A cell or a single tissue is only part of it."
+      },
+      {
+        "q": "Which type of tissue carries signals?",
+        "options": [
+          "Nervous",
+          "Epithelial",
+          "Muscle"
+        ],
+        "answer": 0,
+        "why": "Nervous tissue specializes in carrying signals. The other primary roles given here are lining and contraction."
+      },
+      {
+        "q": "The heart and blood vessels working together are an example of what level?",
+        "answer": [
+          "organ system",
+          "an organ system",
+          "system",
+          "cardiovascular system",
+          "the cardiovascular system"
+        ],
+        "why": "This is an organ system. It includes a pump and transport routes, which are only part of the whole organism."
+      },
+      {
+        "q": "Why might a contracting strip of muscle fail to direct a steady flow one way?",
+        "options": [
+          "It is already a complete person",
+          "It lacks arranged chambers and valves",
+          "Muscle cannot produce tension"
+        ],
+        "answer": 1,
+        "why": "Muscle provides force. The arrangement of chambers and valves helps turn that force into directed flow."
+      }
+    ],
+    "summary": "Cells form tissues. Several tissue types make an organ, organs cooperate in systems, and the whole individual is an organism. Structure helps explain function at every level.",
+    "review": "Close the page and describe five zoom levels, starting with one heart muscle cell. Explain what a valve adds to the pump.",
+    "refs": [
+      [
+        "OpenStax Anatomy and Physiology 2e • Structural organization",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
+      ],
+      [
+        "OpenStax Anatomy and Physiology 2e • Types of tissues",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues"
+      ],
+      [
+        "OpenStax Anatomy and Physiology 2e • Heart anatomy",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+      ]
+    ]
+  },
+  {
+    "id": "feedback",
+    "stage": 2,
+    "subject": "Biology",
+    "course": "Physiology",
+    "unit": "Regulation",
+    "topic": "Negative feedback",
+    "title": "How a body holds a steady range",
+    "minutes": 12,
+    "difficulty": "Beginner",
+    "requires": "Understand that living things respond to changes. Compare whole numbers and subtract.",
+    "prereqs": [
+      "body-levels"
+    ],
+    "goals": [
+      "Trace a change from a sensor through a control center to an effector.",
+      "Decide whether a response opposes a disturbance by following its effect."
+    ],
+    "intro": "A room can stay close to the same temperature even while its heater keeps switching on and off. Living bodies also maintain steady conditions through repeated adjustments. How can constant change produce stability?",
+    "sections": [
+      {
+        "title": "Stability with room to move",
+        "body": "Physiology studies how living structures work. For many processes to run well, conditions inside an organism must stay within certain limits. Homeostasis means keeping internal conditions in workable ranges despite disturbances. A regulated value can vary over time.\n\nIn a simple model a set point is a target value. A range is an interval of acceptable values around it. Real regulation can be more complex than a single fixed target. We will use an imaginary room to practice reading these ideas.",
+        "example": "A fictional room has a target of 20 degrees and an allowed range from 19 through 21. A reading of 21 arrives. Is the room outside its range?",
+        "steps": [
+          "Compare the reading to the target. It is one degree above.",
+          "Compare to both limits. The range includes 21.",
+          "The reading differs from the target yet remains in the allowed range."
+        ]
+      },
+      {
+        "title": "Who detects, decides and acts?",
+        "body": "A sensor detects a condition. A control center uses this information to coordinate a response. An effector is a structure that carries out the response. Its action can change the condition that the sensor measures. That return of information forms a feedback loop.\n\nIn temperature regulation, certain nerve cells detect temperature. A region in the brain helps coordinate responses. Sweat glands are one type of effector. When sweat evaporates, liquid changes to vapor and carries heat away from the skin.",
+        "example": "In a simplified warming model, nerve cells detect warming, a brain region signals sweat glands, and evaporating sweat removes heat. Which part is the effector?",
+        "steps": [
+          "Detection belongs to the temperature-sensitive nerve cells.",
+          "The brain region coordinates the response.",
+          "Sweat glands perform the action of releasing sweat. They are effectors. Evaporation is the cooling process that follows."
+        ]
+      },
+      {
+        "title": "Read the direction of change",
+        "body": "Negative feedback opposes the original change. A rise can activate a response that brings the value down. A fall can activate a response that brings it up. The word negative describes this opposing direction. As the original disturbance shrinks, the corrective response can ease.\n\nTo classify a loop, trace what happens to the same measured value after the response. A signal alone cannot tell you whether it helped restore the range.",
+        "example": "A fictional room drops to 17 degrees. A heater raises it to 19, closer to its target of 20. Does warming here count as negative feedback?",
+        "steps": [
+          "The original disturbance is a fall below the target.",
+          "The heater increases the temperature. This is opposite to the fall.",
+          "The distance to target falls from 3 degrees to 1. The correction is negative feedback even though the temperature increased."
+        ]
+      }
+    ],
+    "apply": "Draw a room controller with arrows from thermometer to controller to heater and back to room temperature. Under it draw a parallel diagram for the warming and sweating example. Circle the structure that acts in each diagram.",
+    "mistake": "Negative feedback can raise a measured value. Its defining feature is opposition to the original disturbance.",
+    "practice": [
+      {
+        "q": "A model allows readings from 8 through 12. Which value is inside the range?",
+        "options": [
+          "7",
+          "10",
+          "13"
+        ],
+        "answer": 1,
+        "why": "Ten lies between the limits. Seven is below 8 and thirteen exceeds 12.",
+        "hint": "Check both limits."
+      },
+      {
+        "q": "A device only measures room temperature and sends the reading onward. What role is it playing?",
+        "answer": [
+          "sensor",
+          "a sensor",
+          "the sensor",
+          "receptor",
+          "a receptor"
+        ],
+        "why": "The sensor measures a condition. The control center handles the information and an effector acts.",
+        "hint": "Which role detects a change?"
+      },
+      {
+        "q": "In the body example, which part coordinates the response?",
+        "options": [
+          "Sweat on the surface",
+          "The outside air",
+          "A brain region"
+        ],
+        "answer": 2,
+        "why": "The brain region coordinates signals. Sweat is released by glands, while outside air is part of the surroundings.",
+        "hint": "Look for the control center."
+      },
+      {
+        "q": "A reading rises above target. A response increases it even more. Is this negative feedback?",
+        "options": [
+          "No, it adds to the rise",
+          "Yes, every response is negative feedback",
+          "Yes, all increases are corrections"
+        ],
+        "answer": 0,
+        "why": "The second rise reinforces the first. Negative feedback would oppose that rise.",
+        "hint": "Compare the directions of the two changes."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What term describes keeping internal conditions within workable ranges?",
+        "answer": [
+          "homeostasis"
+        ],
+        "why": "Homeostasis refers to conditions staying in range. A set point is one target in a model."
+      },
+      {
+        "q": "A room target is 18 degrees. The reading is 23 degrees. How many degrees above target is it?",
+        "answer": 5,
+        "why": "The difference is 23 − 18 = 5. This measures the gap from the target."
+      },
+      {
+        "q": "What role do sweat glands play in the warming example?",
+        "options": [
+          "Sensors",
+          "Effectors",
+          "Control centers"
+        ],
+        "answer": 1,
+        "why": "They respond to signals by releasing sweat. Other structures detect warming and coordinate the response."
+      },
+      {
+        "q": "Which chain best explains a cooling effect?",
+        "options": [
+          "Heat rises, sweat evaporates, heat leaves skin",
+          "Heat rises, sweat evaporates, heat builds further",
+          "Heat rises, a reading alone carries heat away"
+        ],
+        "answer": 0,
+        "why": "Evaporation carries heat away. Merely detecting the change leaves out the process responsible for cooling."
+      },
+      {
+        "q": "A fictional controller responds to a drop below target by raising the value toward target. Which explanation fits?",
+        "options": [
+          "The value must always fall",
+          "No feedback can occur when the value varies",
+          "The response opposes the drop"
+        ],
+        "answer": 2,
+        "why": "The corrective action runs opposite to the original fall. This is negative feedback even though the reading increases."
+      }
+    ],
+    "summary": "Homeostasis allows small changes. Sensors detect, a control center coordinates, and effectors act. Negative feedback works against a disturbance.",
+    "review": "Sketch two arrows for a value falling below target and then recovering. Explain why the second arrow can point up in negative feedback.",
+    "refs": [
+      [
+        "OpenStax Anatomy and Physiology 2e • Homeostasis",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis"
+      ]
+    ]
+  },
+  {
+    "id": "species-counts",
+    "stage": 2,
+    "subject": "Biology",
+    "course": "Biodiversity",
+    "unit": "Comparing communities",
+    "topic": "Species richness and evenness",
+    "title": "Two parks, twelve birds each",
+    "minutes": 13,
+    "difficulty": "Beginner",
+    "requires": "Add whole numbers and convert a fraction to a percentage by dividing and multiplying by 100.",
+    "prereqs": [
+      "living-systems",
+      "percentages"
+    ],
+    "goals": [
+      "Calculate observed species richness and a species’ share of a count.",
+      "Distinguish evenness from richness and state a limit of the evidence."
+    ],
+    "intro": "At one park a visitor records four sparrows, four robins and four crows. At another, ten sparrows, one robin and one crow. Both lists contain twelve birds. What does a total leave out?",
+    "sections": [
+      {
+        "title": "Count the kinds present",
+        "body": "Biodiversity is the variety of life. We can consider inherited differences within a species, the different species in an area, or different ecosystems, the communities of organisms and their physical surroundings. Our park comparison looks at one part of this variety.\n\nFor this model each bird label represents one distinct species. Abundance is a count of individuals. Observed species richness is the number of different species recorded. To find it, count each represented species once. A zero in a list of possible species contributes nothing to observed richness.",
+        "example": "A record lists 5 robins, 2 sparrows, 0 crows and 1 owl. Find total abundance and observed richness.",
+        "steps": [
+          "Add the individual counts. 5 + 2 + 0 + 1 = 8 birds.",
+          "Mark the labels with positive counts. Robin, sparrow and owl qualify.",
+          "The total is 8 individuals and the observed richness is 3 species. A zero means the visitor recorded no crows."
+        ]
+      },
+      {
+        "title": "Compare how the total is shared",
+        "body": "Relative abundance is a species’ share of the total. Divide its count by the total count. If the total is zero, that share is undefined. To convert a share to a percentage, multiply by 100.\n\nEvenness describes how equally individuals are distributed across species. Equal shares give the greatest evenness for a fixed number of species. A large share belonging to just one species means the distribution is less even than equal shares.",
+        "example": "Which park in the opening story has the more even bird record?",
+        "steps": [
+          "Both records show three species and twelve birds.",
+          "At the first park each species has 4 ÷ 12 = one third of the count. At the second, sparrows alone account for 10 ÷ 12 = five sixths.",
+          "The first record is more even. Equal observed richness can hide very different distributions."
+        ]
+      },
+      {
+        "title": "Be precise about a sample",
+        "body": "A sample is the part of a larger group represented by observations. A short list may miss species that are present but rarely seen. Comparing lists made with different amounts of effort can confound the comparison, meaning that another difference could help explain the result.\n\nEven a good comparison of bird records cannot describe all the plants, insects or inherited differences in a park. State what the records show and where the evidence stops.",
+        "example": "One record covers ten minutes at one pond. A second covers a full day around a lake. Can a higher observed richness at the lake prove that the lake has more species?",
+        "steps": [
+          "The longer visit offers more chances to see a rare species.",
+          "The records differ in effort as well as location. A difference in recorded richness could reflect either.",
+          "Report the observed difference, but leave the full species totals uncertain."
+        ]
+      }
+    ],
+    "apply": "Prepare a two-line caption for the park records. Give the shared abundance and richness, then name which record is more even. Include the word “recorded” so readers know what the visitors actually counted.",
+    "mistake": "Adding another bird of a recorded species increases abundance. Richness increases only when the list gains another distinct species.",
+    "practice": [
+      {
+        "q": "Counts for three possible species are 6, 0 and 2. What is the observed species richness?",
+        "answer": 2,
+        "why": "Only the first and third species appear. Eight is the number of individuals, and three counts the possible labels.",
+        "hint": "Count the entries greater than zero."
+      },
+      {
+        "q": "One species has 5 individuals among 20. What percentage does it represent? Enter a number.",
+        "answer": 25,
+        "why": "5 ÷ 20 = 0.25. Multiplying by 100 gives 25%.",
+        "hint": "Use the whole group as the denominator."
+      },
+      {
+        "q": "Which list is more even?",
+        "options": [
+          "6, 2, 1",
+          "3, 3, 3",
+          "They must be equal because both total 9"
+        ],
+        "answer": 1,
+        "why": "The equal counts distribute the total evenly. The first list places six of the nine individuals in one species.",
+        "hint": "Compare the shares within each list."
+      },
+      {
+        "q": "What can a count of zero for a species establish?",
+        "options": [
+          "It can never occur there",
+          "It has disappeared everywhere",
+          "It was absent from the record"
+        ],
+        "answer": 2,
+        "why": "A species can be missed. The record tells us what was observed during a limited visit.",
+        "hint": "Stay within the evidence of the visit."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A record contains 4, 1, 0 and 5 individuals of four possible species. How many individuals were recorded?",
+        "answer": 10,
+        "why": "Add all four counts. 4 + 1 + 0 + 5 = 10 individuals. Counting positive labels gives richness instead."
+      },
+      {
+        "q": "A record lists species A, A, B, C, C, D. How many distinct species appear?",
+        "answer": 4,
+        "why": "A, B, C and D each count once toward richness. A repeat of a label leaves the number of distinct species unchanged."
+      },
+      {
+        "q": "Another robin joins a list that already contains robins. What changes for certain?",
+        "options": [
+          "Abundance rises and richness stays the same",
+          "Richness must rise",
+          "Both counts stay fixed"
+        ],
+        "answer": 0,
+        "why": "One individual is added. Robin already had a place among the represented species."
+      },
+      {
+        "q": "A species accounts for 8 of 40 birds. What is its relative abundance as a percentage? Enter a number.",
+        "answer": 20,
+        "why": "8 ÷ 40 = 0.2. Multiplying by 100 gives 20%."
+      },
+      {
+        "q": "Two lists have equal observed richness. Which extra information would help compare evenness?",
+        "options": [
+          "Only the park names",
+          "The individual counts for each species",
+          "Only the number of possible species"
+        ],
+        "answer": 1,
+        "why": "Evenness depends on how the individuals are distributed. A name or a count of potential labels does not supply the shares."
+      }
+    ],
+    "summary": "Abundance counts individuals. Richness counts represented species. Evenness describes how the individuals are distributed. A record has limits set by what observers could detect.",
+    "review": "Invent two lists of ten birds with the same richness and different evenness. Calculate the largest share in each list and explain the contrast.",
+    "refs": [
+      [
+        "OpenStax Biology 2e • Community ecology",
+        "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+      ],
+      [
+        "OpenStax Biology 2e • The biodiversity crisis",
+        "https://openstax.org/books/biology-2e/pages/47-1-the-biodiversity-crisis"
+      ]
+    ]
+  }
+]

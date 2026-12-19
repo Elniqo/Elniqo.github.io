@@ -1,0 +1,1305 @@
+[
+  {
+    "id": "diagonals",
+    "subject": "Mathematics",
+    "course": "Geometry",
+    "unit": "Right triangles",
+    "topic": "The Pythagorean theorem",
+    "title": "Finding a missing side",
+    "minutes": 18,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Identify the hypotenuse from a right angle.",
+      "Use square areas to explain and apply the Pythagorean theorem."
+    ],
+    "requires": "Multiply and subtract whole numbers. Find the area of a rectangle. Recognize a square corner as a 90° angle and know that a triangle’s angles total 180°.",
+    "intro": "A park is a rectangle measuring 30 m by 40 m. Walking two edges from one corner to the opposite corner takes 70 m. How much shorter would a straight path across the grass be?",
+    "sections": [
+      {
+        "title": "Turn a length into an area",
+        "body": "A right triangle has one 90° angle. Its two sides meeting at that angle are the legs, labeled a and b. The side opposite the right angle is the hypotenuse, c. It is the longest side. A square with side a has area a × a, written a².\n\nThe Pythagorean theorem says that a² + b² = c² in a right triangle. This adds the areas of the two smaller squares to get the area of the large square. A square root takes you back from an area to a length. For example, √36 = 6 because 6 × 6 = 36. For a side length we take the positive root.",
+        "example": "Draw the park diagonal. How much distance would it save?",
+        "steps": [
+          "The sides of the park meet at a right angle. They form legs of lengths 30 m and 40 m. The diagonal is opposite that angle.",
+          "The square on the diagonal has area 30² + 40² = 900 + 1,600 = 2,500 square meters.",
+          "Since 50 × 50 = 2,500, the diagonal is 50 m long. The shortcut saves 70 − 50 = 20 m."
+        ]
+      },
+      {
+        "title": "Why do the areas fit?",
+        "body": "Picture four identical right triangles inside a large square with side a + b. Place one right angle at each corner. Going clockwise along each outer edge, use length a for the first triangle and length b for the next. The four hypotenuses frame a central hole. Each side of the hole has length c. At each meeting point, the two smaller triangle angles total 90°, leaving 90° for the hole along the straight edge. The hole is a square.\n\nNow divide the same outer square horizontally and vertically into lengths a and b. The parts are an a-by-a square, a b-by-b square and two a-by-b rectangles. Split both rectangles along a diagonal and you recover the same four triangles. Removing equal triangles from equal outer squares leaves equal areas. That gives c² = a² + b².",
+        "example": "Test the rearrangement with legs of 3 and 4 units.",
+        "steps": [
+          "The outer square has side 7 and area 49. Two 3-by-4 rectangles use 2 × 12 = 24 square units.",
+          "Those rectangles make the four triangles. The remaining 49 − 24 = 25 matches the two smaller squares, 9 + 16 = 25.",
+          "In the first layout the central square therefore has area 25. Its side is √25 = 5 units."
+        ]
+      },
+      {
+        "title": "Work backward for a missing leg",
+        "body": "When the hypotenuse is known, the largest square’s area is already given. Remove the known leg’s square area to find the other leg’s square area. Then take its square root. Always identify the side opposite the right angle before deciding whether to add or subtract.",
+        "example": "A right triangle has hypotenuse 13 cm and a leg of 5 cm. Find the other leg.",
+        "steps": [
+          "The largest square has area 13² = 169 square centimeters. The known smaller square has area 5² = 25.",
+          "The missing area is 169 − 25 = 144. The side is √144 = 12 cm.",
+          "Check by adding. 5² + 12² = 25 + 144 = 169 = 13²."
+        ]
+      }
+    ],
+    "apply": "On squared paper, draw a rectangle six squares wide and eight tall. Predict its diagonal in grid units. Measure it with a paper strip and compare the strip to ten grid spaces along an edge.",
+    "mistake": "The diagonal of a rectangle is shorter than walking around two edges. Simply adding the lengths gives that longer route. The theorem adds squared leg lengths before taking a root.",
+    "practice": [
+      {
+        "q": "A right triangle has legs of 6 m and 8 m. What is the area in square meters of the square on its hypotenuse?",
+        "answer": 100,
+        "why": "Use 6² + 8² = 36 + 64 = 100. The question asks for area, so stop before taking the root.",
+        "hint": "Square each leg and add the areas."
+      },
+      {
+        "q": "A rectangular screen is 12 units tall and 16 wide. Find its diagonal length in the same units.",
+        "answer": 20,
+        "why": "The corner forms a right angle. The diagonal squared is 144 + 256 = 400. The length is 20 because 20² = 400.",
+        "hint": "Find the square area, then undo the square."
+      },
+      {
+        "q": "A right triangle has a 17 cm hypotenuse and an 8 cm leg. Find the other leg in cm.",
+        "answer": 15,
+        "why": "The missing area is 17² − 8² = 289 − 64 = 225. Its square root is 15. Adding would produce a leg longer than the hypotenuse.",
+        "hint": "Remove the known smaller area from the largest area."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "In a right triangle, which side should be labeled c in a² + b² = c²?",
+        "answer": 2,
+        "why": "The hypotenuse lies opposite the right angle. The other two sides meet at it.",
+        "options": [
+          "The shortest side",
+          "Either side touching the right angle",
+          "The side opposite the right angle"
+        ]
+      },
+      {
+        "q": "A right triangle has legs 7 and 24 units. Find the hypotenuse length.",
+        "answer": 25,
+        "why": "7² + 24² = 49 + 576 = 625. The length is √625 = 25 units."
+      },
+      {
+        "q": "The hypotenuse is 10 units and a leg is 6 units. Find the missing leg length.",
+        "answer": 8,
+        "why": "Subtract 6² from 10² to leave 100 − 36 = 64. The length is 8 units."
+      },
+      {
+        "q": "Why does moving four identical triangles within a fixed square preserve the total uncovered area when the pieces fit without overlap?",
+        "answer": 1,
+        "why": "Moving pieces changes the shape of the gaps. The total removed stays constant, so the total uncovered area stays constant too.",
+        "options": [
+          "Every side of each triangle is equal.",
+          "The same triangle areas are removed from the same total area.",
+          "Every arrangement creates exactly one hole."
+        ]
+      },
+      {
+        "q": "You know two side lengths of a triangle but no angle information. What must you establish before applying this right-triangle method directly?",
+        "answer": 0,
+        "why": "The proof uses 90° corners. Merely turning the drawing or having two equal lengths cannot guarantee a right angle.",
+        "options": [
+          "That the triangle has a right angle",
+          "That the drawing points upward",
+          "That the two sides have equal lengths"
+        ]
+      }
+    ],
+    "summary": "In a right triangle the square on the hypotenuse has the same area as the two leg squares combined. Add to find the large area, subtract to recover a smaller area, then take the square root for length.",
+    "review": "Sketch a 3–4–5 triangle in a new orientation. Hide one length at a time and explain each operation. Check that the longest side is always opposite 90°.",
+    "refs": [
+      [
+        "Math Open Reference • Interactive rearrangement of four triangles",
+        "https://www.mathopenref.com/constpythagorasproof.html"
+      ],
+      [
+        "Math Is Fun • Pythagorean theorem proof",
+        "https://www.mathsisfun.com/geometry/pythagorean-theorem-proof.html"
+      ]
+    ],
+    "stage": 2,
+    "prereqs": [
+      "measure-shapes",
+      "operation-order"
+    ]
+  },
+  {
+    "id": "center",
+    "subject": "Mathematics",
+    "course": "Statistics",
+    "unit": "Describing data",
+    "topic": "Measures of center",
+    "title": "Choosing a mean or median",
+    "minutes": 14,
+    "difficulty": "Beginner",
+    "goals": [
+      "Calculate the mean and median for small data sets.",
+      "Explain how an unusually large observation affects each measure and choose a useful summary."
+    ],
+    "requires": "Order numbers, add, divide and read simple decimals.",
+    "intro": "A club’s printer takes 2, 3, 3, 4 and 28 minutes to finish five jobs. Someone claims the average job takes eight minutes. Four people remember waiting only a few minutes. Which description helps the next person in line?",
+    "sections": [
+      {
+        "title": "The mean shares the total equally",
+        "body": "A data set is a collection of recorded values. Each recorded value is an observation. The arithmetic mean, often called the average, is the sum of the observations divided by their count. Think of distributing the total evenly. Every observation contributes, including repeated values.\n\nThe equal share may be different from every actual observation. One helpful property follows from undoing division. Multiplying the exact mean by the count returns the original total. That makes the mean useful when totals matter.",
+        "example": "Check the claim of an eight-minute average.",
+        "steps": [
+          "Add all five times, counting both 3s. The total is 2 + 3 + 3 + 4 + 28 = 40 minutes.",
+          "Share the 40 minutes among five jobs. The mean is 40 ÷ 5 = 8 minutes.",
+          "Check that 8 × 5 = 40. None of the individual jobs needed exactly eight minutes."
+        ]
+      },
+      {
+        "title": "The median follows the middle position",
+        "body": "The median is the middle value after sorting observations from smallest to largest. With an odd number of observations there is one middle value. With an even number, average the two middle values. This locates the halfway point between the central pair.\n\nAn outlier is a value unusually far from the rest. If a high outlier gets even larger but stays last, it can move the mean considerably while leaving the middle positions unchanged in a list like this one. A median can describe the center of ordinary waits, while a separate note about long delays helps readers understand the risk of a much longer wait.",
+        "example": "What happens to the printer summary if the 28-minute job is checked and corrected to 38 minutes?",
+        "steps": [
+          "The ordered list is now 2, 3, 3, 4, 38. Its third value is still 3, so the median stays 3 minutes.",
+          "The total grows by 10. Shared among five jobs the increase is 10 ÷ 5 = 2 minutes, making the new mean 10.",
+          "For an even example, suppose another 5-minute job is recorded. The six times sort to 2, 3, 3, 4, 5, 38. The median becomes (3 + 4) ÷ 2 = 3.5 minutes."
+        ]
+      }
+    ],
+    "apply": "Make a sign for the original five printer jobs. Include the median wait, the longest wait and the number of observations. In a separate line use the mean to reconstruct total printer time. Decide which line a person scheduling all five jobs would need.",
+    "mistake": "A striking observation can be genuine. Check it before considering any exclusion. Removing a real long delay simply because it raises the mean would hide information about the printer.",
+    "practice": [
+      {
+        "q": "The values are 10, 2, 4, 4. Find their mean.",
+        "answer": 5,
+        "why": "The sum is 20. There are four observations including both 4s, so the mean is 20 ÷ 4 = 5.",
+        "hint": "Count repeated values separately."
+      },
+      {
+        "q": "Find the median of 12, 5, 8, 1.",
+        "answer": 6.5,
+        "why": "Order the numbers as 1, 5, 8, 12. Average the middle pair. (5 + 8) ÷ 2 = 6.5.",
+        "hint": "An even count has two middle positions."
+      },
+      {
+        "q": "In 2, 3, 4, 5, 90 the last number changes to 900. What happens?",
+        "answer": 1,
+        "why": "The sum grows with the larger last observation. Position three still contains 4.",
+        "hint": "Ask which calculation uses the size of the last value.",
+        "options": [
+          "Both measures increase.",
+          "The mean increases and the median stays 4.",
+          "Only the median increases."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Find the mean of 3, 9, 3, 5, 10.",
+        "answer": 6,
+        "why": "Add the five values to get 30. Divide by 5 for a mean of 6."
+      },
+      {
+        "q": "What is the median of 9, 1, 8, 4, 2?",
+        "answer": 4,
+        "why": "After sorting, the values are 1, 2, 4, 8, 9. The middle value is 4."
+      },
+      {
+        "q": "Find the median of 10, 2, 6, 4, 8, 12.",
+        "answer": 7,
+        "why": "Sort to 2, 4, 6, 8, 10, 12. The central values are 6 and 8, giving (6 + 8) ÷ 2 = 7."
+      },
+      {
+        "q": "Seven trips took a mean of 6 minutes each. How many minutes did all seven trips take together?",
+        "answer": 42,
+        "why": "Multiplying the exact mean by the count gives the total. Here 6 × 7 = 42 minutes."
+      },
+      {
+        "q": "One of nine delivery times is far longer than the others. Which summary best describes the middle delivery while making that delay visible?",
+        "answer": 2,
+        "why": "The median identifies the central ordered delivery. Reporting the unusual delay separately preserves information about the extreme.",
+        "options": [
+          "Report only the largest value.",
+          "Remove the long time and say nothing.",
+          "Report the median and mention the long delay."
+        ]
+      }
+    ],
+    "summary": "The mean gives the equal share of a total. The median describes the center by position. Pick the summary that answers the question and describe unusual observations honestly.",
+    "review": "Create five times with median 4 and mean above 8. Change just the largest value. Predict the effect on each statistic before calculating it.",
+    "refs": [
+      [
+        "NIST • Measures of location",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm"
+      ],
+      [
+        "OpenStax • Measures of center",
+        "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"
+      ]
+    ],
+    "stage": 2,
+    "prereqs": [
+      "multiply-divide",
+      "decimals"
+    ]
+  },
+  {
+    "id": "motion",
+    "subject": "Physics",
+    "course": "Motion",
+    "unit": "Straight-line motion",
+    "topic": "Position and velocity",
+    "title": "Distance, speed and direction",
+    "minutes": 16,
+    "difficulty": "Beginner",
+    "goals": [
+      "Calculate distance and displacement from a series of positions.",
+      "Explain how average velocity can be zero while average speed is positive."
+    ],
+    "requires": "Add and subtract signed numbers. Divide whole numbers and read decimals.",
+    "intro": "Your team’s striker runs out to meet a pass and comes back to the same spot. One tracker reports 24 meters of running. Another shows a change of 0 meters. Could both readings be right?",
+    "sections": [
+      {
+        "title": "Draw a line and choose a direction",
+        "body": "Position tells where you are relative to a chosen zero point, the origin. Imagine a sideline with marks in meters (m). Choose right as positive. Then +5 m means five meters to the right of zero, while −5 m means five to the left.\n\nDistance is the length of the path traveled. Add the length of each stretch, regardless of direction. Displacement is the change in position, found by subtracting the starting position from the ending position. A sign tells you which way the change went. A return trip cancels an earlier change in position because it undoes that change, even though each step still adds to distance.",
+        "example": "The striker starts at +4 m, reaches +16 m and runs straight back to +4 m. What did the trackers measure?",
+        "steps": [
+          "The outward change is 16 − 4 = +12 m. The return change is 4 − 16 = −12 m.",
+          "Each stretch covers 12 m, so the total distance is 12 + 12 = 24 m.",
+          "Final position minus initial position gives 4 − 4 = 0 m of displacement. Adding the signed changes also gives zero."
+        ]
+      },
+      {
+        "title": "Measure a whole trip with one rate",
+        "body": "A rate compares one quantity with another. Average speed divides total distance by total elapsed time. Average velocity divides displacement by the same time. Seconds are written s, so meters per second are written m/s. The division spreads the total evenly over all the seconds, including any stops. The actual speed can vary throughout the trip.\n\nFor straight-line motion, a negative average velocity means the net change points toward the negative direction. Average speed cannot be negative because distance is a length.",
+        "example": "A camera rolls from +6 m to −4 m in 4 s, rests for 2 s, then moves to −2 m in 2 s. Find both averages.",
+        "steps": [
+          "Elapsed time includes the pause. Add 4 + 2 + 2 = 8 s.",
+          "The leftward stretch covers 10 m and the rightward stretch covers 2 m. Average speed is (10 + 2) ÷ 8 = 1.5 m/s.",
+          "Displacement is −2 − 6 = −8 m. Average velocity is −8 ÷ 8 = −1 m/s, pointing left overall."
+        ]
+      }
+    ],
+    "apply": "Sketch a toy train track as a numbered line on paper. Choose three stops and assign a travel time to each stretch. Give a partner just the first and last positions and total time. They can calculate average velocity. Show how changing the middle stop can change average speed without changing those clues.",
+    "mistake": "An endpoint of −2 m alone does not mean leftward motion. A trip from −5 m to −2 m has displacement −2 − (−5) = +3 m.",
+    "practice": [
+      {
+        "q": "Walk from −3 m to +5 m, then back to +2 m. What total distance did you walk in meters?",
+        "answer": 11,
+        "why": "The two stretches are 8 m and 3 m long. Add to get 11 m. The 5 m from start to finish measures displacement.",
+        "hint": "Mark the turning point. Count the spaces traveled on each stretch."
+      },
+      {
+        "q": "An elevator starts at +12 m and ends at +3 m after 3 s. Up is positive. Find the average velocity in m/s.",
+        "answer": -3,
+        "why": "The change is 3 − 12 = −9 m, so −9 ÷ 3 = −3 m/s. The minus sign means down.",
+        "hint": "Subtract the start from the finish before dividing by time."
+      },
+      {
+        "q": "A runner goes out and back along a straight track in 60 s, finishing at the starting mark. Which pair describes the whole trip?",
+        "answer": 1,
+        "why": "The path has length. The final position matches the initial one, so the displacement is zero.",
+        "hint": "Compare the runner’s path with the change between the two endpoints.",
+        "options": [
+          "Zero speed and zero velocity on average",
+          "Positive average speed and zero average velocity",
+          "Positive average speed and positive average velocity"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Move from +7 m to −2 m. What is the signed displacement in meters?",
+        "answer": -9,
+        "why": "Subtract the starting position. −2 − 7 = −9 m. A positive 9 would point the opposite way."
+      },
+      {
+        "q": "A cart goes from 0 m to +9 m and returns to +3 m in 5 s total. Find its average speed in m/s.",
+        "answer": 3,
+        "why": "The cart covers 9 + 6 = 15 m. Divide by 5 s to get 3 m/s. Using 3 m as distance would ignore the turn."
+      },
+      {
+        "q": "A van moves 40 m east in 5 s and stays still for 5 more seconds. Take east as positive. Find average velocity for the full 10 s in m/s.",
+        "answer": 4,
+        "why": "The displacement is +40 m over 10 s, giving +4 m/s. Dividing by 5 leaves out the stop."
+      },
+      {
+        "q": "Two trips have identical starting and ending positions and elapsed times. What must be equal?",
+        "answer": 1,
+        "why": "The same displacement divided by the same time gives the same velocity. Extra turns can lengthen one path.",
+        "options": [
+          "Total distance",
+          "Average velocity",
+          "Number of turns"
+        ]
+      },
+      {
+        "q": "A cart moves left from +8 m to +3 m. Right is positive. Which statement holds?",
+        "answer": 2,
+        "why": "3 − 8 = −5 m. Both marks are to the right of the origin, yet motion between them is leftward.",
+        "options": [
+          "Displacement is positive because both positions are positive.",
+          "The cart passes the origin.",
+          "Displacement is negative because the position decreased."
+        ]
+      }
+    ],
+    "summary": "Distance adds all path lengths. Displacement subtracts start from finish. Divide each by the whole elapsed time to find average speed and average velocity.",
+    "review": "Redraw the striker’s trip with left as positive. Check which signs change and why the total distance stays the same.",
+    "refs": [
+      [
+        "OpenStax • Time, velocity and speed",
+        "https://openstax.org/books/college-physics-2e/pages/2-3-time-velocity-and-speed"
+      ],
+      [
+        "OpenStax • Displacement",
+        "https://openstax.org/books/college-physics-2e/pages/2-1-displacement"
+      ]
+    ],
+    "stage": 2,
+    "prereqs": [
+      "negative-numbers",
+      "ratios"
+    ]
+  },
+  {
+    "id": "forces",
+    "subject": "Physics",
+    "course": "Newton's laws",
+    "unit": "Forces in one dimension",
+    "topic": "Net force and acceleration",
+    "title": "What changes a cart’s motion?",
+    "minutes": 19,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Combine signed forces on one object.",
+      "Use mass and net force to calculate acceleration.",
+      "Identify which object receives each force in an interaction."
+    ],
+    "requires": "Use positive and negative numbers, divide whole numbers and understand signed velocity in meters per second.",
+    "intro": "A cart rolls to the right. At one instant a sensor reports a total force of zero on it. Does that mean the cart has stopped? Start by drawing a boundary around the object whose motion you want to explain.",
+    "sections": [
+      {
+        "title": "Add forces on the same object",
+        "body": "A force is a push or pull. It has both a size, measured in newtons (N), and a direction. Net force is the combined effect of all forces on the chosen object. Along a line we can add them as signed numbers. Here right is positive, and we assume any vertical forces balance.\n\nNewton’s first law says an object with zero net force keeps its velocity. That includes staying at rest if it started at rest. A moving object keeps going at constant speed in a straight line if forces stay balanced. These rules describe ordinary motion as seen from a viewpoint that is not itself accelerating.",
+        "example": "A cart is moving at +3 m/s. A motor pulls it right with 8 N while a resistive force acts left with 8 N. What happens if these forces stay constant?",
+        "steps": [
+          "Draw both arrows on the cart. The rightward pull contributes +8 N. The leftward resistance contributes −8 N.",
+          "The net force is +8 + (−8) = 0 N. No change in velocity follows.",
+          "The cart keeps moving at +3 m/s. The initial velocity matters when predicting where it goes."
+        ]
+      },
+      {
+        "title": "How quickly does velocity change?",
+        "body": "Acceleration measures the change in velocity per unit time. An acceleration of +2 meters per second squared (m/s²) adds 2 m/s to velocity each second it lasts. A negative acceleration subtracts from the signed velocity. A cart moving right with a leftward acceleration initially slows down.\n\nMass, measured in kilograms (kg), tells how strongly an object resists a change in motion. For an object of constant mass, Newton’s second law gives acceleration = net force ÷ mass. One newton gives a 1 kg object an acceleration of 1 m/s² when it is the net force. Doubling the mass while keeping the same net force halves the change in velocity each second.",
+        "example": "A 3 kg cart moves at +5 m/s with a steady 4 N force right and 10 N force left. Predict its velocity after one second.",
+        "steps": [
+          "Combine the forces. +4 − 10 = −6 N.",
+          "Divide by mass. −6 ÷ 3 = −2 m/s². Each second the velocity changes by −2 m/s.",
+          "After one second the velocity is +5 − 2 = +3 m/s. The cart still moves to the right."
+        ]
+      },
+      {
+        "title": "Separate the two sides of an interaction",
+        "body": "Newton’s third law describes how two objects interact. When one pushes the other, the second simultaneously pushes the first with an equally strong force in the opposite direction. Each force acts on a different object. To calculate motion for just one object, keep only forces acting on that object.",
+        "example": "A spring pushes a 2 kg cart left with 6 N and the cart pushes the spring right with 6 N. Assume no other horizontal force on the cart. Find its acceleration.",
+        "steps": [
+          "Choose the cart. The spring’s force on it is −6 N.",
+          "The +6 N force belongs on a drawing of the spring. It cannot cancel the push on the cart.",
+          "The cart’s acceleration is −6 ÷ 2 = −3 m/s²."
+        ]
+      }
+    ],
+    "apply": "On paper, design two cart trials with the same net force but different masses. Predict the acceleration in each. Then find the force needed to give the heavier cart the same acceleration as the lighter one by multiplying its mass by the desired acceleration.",
+    "mistake": "The sign of acceleration tells which way velocity changes. A leftward acceleration can make a left-moving cart speed up or a right-moving cart slow down. Always check the starting direction.",
+    "practice": [
+      {
+        "q": "Right is positive. A cart is pulled 12 N right and 5 N left. Find the net force in newtons.",
+        "answer": 7,
+        "why": "Add +12 and −5 to get +7 N. Adding the sizes would count both pulls as rightward.",
+        "hint": "Attach a sign to each arrow before adding."
+      },
+      {
+        "q": "A 4 kg cart feels a net force of −12 N. Find its acceleration in m/s².",
+        "answer": -3,
+        "why": "Divide −12 N by 4 kg to get −3 m/s². The sign follows the net force.",
+        "hint": "Use the combined force once, then divide by mass."
+      },
+      {
+        "q": "A hand pushes a box. Where does the equal and opposite force from the box act?",
+        "answer": 1,
+        "why": "The push of the hand on the box pairs with the push of the box on the hand. Each acts on the other object.",
+        "hint": "Switch the object doing the pushing with the object receiving it.",
+        "options": [
+          "On the box",
+          "On the hand",
+          "On the floor only"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A cart moves left at a steady 2 m/s. Its net force remains zero for the next second. What happens?",
+        "answer": 2,
+        "why": "Zero net force preserves the starting velocity, including its direction.",
+        "options": [
+          "It stops.",
+          "It turns right.",
+          "It continues left at 2 m/s."
+        ]
+      },
+      {
+        "q": "A 2 kg cart has forces of 9 N right and 3 N left. Take right as positive. Find the acceleration in m/s².",
+        "answer": 3,
+        "why": "Combine the pulls first. (9 − 3) ÷ 2 = 3 m/s². Using only the larger force misses the resistance."
+      },
+      {
+        "q": "A cart begins at +6 m/s and has constant acceleration −4 m/s² for one second. What is its new velocity in m/s?",
+        "answer": 2,
+        "why": "The one-second change is −4 m/s. Adding it to +6 m/s leaves +2 m/s."
+      },
+      {
+        "q": "The same nonzero net force acts on two carts. Cart B has twice the mass of cart A. How does B’s acceleration compare with A’s?",
+        "answer": 0,
+        "why": "Dividing a fixed force by twice the mass gives half the acceleration.",
+        "options": [
+          "Half as large",
+          "Twice as large",
+          "The same"
+        ]
+      },
+      {
+        "q": "A magnet pulls a cart left. Which is the matching third-law force?",
+        "answer": 1,
+        "why": "Reverse the two interacting objects and the direction. The Earth and track are separate interactions.",
+        "options": [
+          "A downward pull of Earth on the cart",
+          "The cart pulling the magnet right",
+          "A track supporting the cart upward"
+        ]
+      }
+    ],
+    "summary": "Add forces on the chosen object and divide the result by its mass to find acceleration. Zero net force preserves velocity. The partner force in each interaction belongs to the other object.",
+    "review": "Draw a cart at rest and one already moving. Give both the same mass and net force. Explain why their accelerations can match even when their velocities differ.",
+    "refs": [
+      [
+        "NASA Glenn Research Center • Newton’s laws of motion",
+        "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/"
+      ],
+      [
+        "OpenStax • Newton’s second law of motion",
+        "https://openstax.org/books/college-physics-2e/pages/4-3-newtons-second-law-of-motion-concept-of-a-system"
+      ]
+    ],
+    "stage": 2,
+    "prereqs": [
+      "motion",
+      "force-map"
+    ]
+  },
+  {
+    "id": "formulas",
+    "subject": "Chemistry",
+    "course": "Chemical formulas",
+    "unit": "Chemical notation",
+    "topic": "Subscripts and coefficients",
+    "title": "Counting atoms in a formula",
+    "minutes": 17,
+    "difficulty": "Beginner",
+    "goals": [
+      "Read element symbols and subscripts.",
+      "Use coefficients to balance an equation while keeping each formula intact."
+    ],
+    "requires": "Multiply whole numbers and list their multiples.",
+    "intro": "In the formula Fe₂O₃, does the little 2 mean that pure iron comes in pairs? The answer lies in what the whole formula describes. We can settle it by keeping track of each kind of atom.",
+    "sections": [
+      {
+        "title": "Read one formula at a time",
+        "body": "An element is a type of atom. A symbol names it with a capital letter, sometimes followed by a lowercase letter. Fe means iron and O means oxygen. A small lower number, a subscript, counts the atoms of the preceding symbol in a simple formula. A missing subscript means one.\n\nO₂ describes a molecule, a bonded group of atoms, with two oxygen atoms. A molecule made of exactly two atoms is diatomic. A solid such as iron(III) oxide, Fe₂O₃, contains a repeating arrangement of charged particles called ions. Its formula unit gives the simplest whole-number ratio of iron to oxygen. In this model, the Roman numeral III in the name records the charge of +3 on each iron ion. The subscript 2 counts how many iron ions are represented. We can count these units on paper even though the crystal extends beyond a single unit.",
+        "example": "Read Fe, O₂ and Fe₂O₃ as they appear in a reaction equation.",
+        "steps": [
+          "Fe represents iron. Count one iron atom for each Fe shown without a multiplier.",
+          "O₂ represents two oxygen atoms in one oxygen molecule.",
+          "Fe₂O₃ represents two iron atoms for every three oxygen atoms in the compound. This ratio tells us nothing about iron forming separate pairs in the metal."
+        ]
+      },
+      {
+        "title": "Scale every count together",
+        "body": "A coefficient is a number in front of a formula. Treat that formula as one packet of counts. The coefficient says how many packets to count, so it multiplies every count inside. A missing coefficient means one. Changing a subscript would change what each packet contains.",
+        "example": "Compare 3O₂ with 3Fe₂O₃.",
+        "steps": [
+          "3O₂ counts three groups of two oxygen atoms. That is six oxygen atoms.",
+          "3Fe₂O₃ counts three groups with two iron atoms each, giving six iron atoms.",
+          "Those same three groups each contain three oxygen atoms, giving nine oxygen atoms and fifteen atoms overall."
+        ]
+      },
+      {
+        "title": "Balance by conserving each element",
+        "body": "In an ordinary chemical reaction atoms rearrange. A reaction equation puts starting substances (reactants) on the left of an arrow and resulting substances (products) on the right. A balanced equation has equal counts for each element on both sides. We adjust coefficients because rearranging atoms preserves the inventory of each kind.",
+        "example": "Balance the model Fe + O₂ → Fe₂O₃.",
+        "steps": [
+          "The oxygen counts come in twos on the left and threes on the right. The smallest positive number in both lists of multiples is six.",
+          "Use 3O₂ on the left and 2Fe₂O₃ on the right. Now the right side contains 2 × 2 = 4 iron atoms.",
+          "Write 4Fe + 3O₂ → 2Fe₂O₃. Both sides count four iron atoms and six oxygen atoms. This equation models formation of one specified oxide."
+        ]
+      }
+    ],
+    "apply": "Draw circles labeled Fe and O for each side of the balanced equation. Match each circle on the left to one circle of the same kind on the right. A mismatch shows exactly which element needs another look.",
+    "mistake": "In 2Fe₂O₃ the leading 2 multiplies the oxygen count too. Reading only three oxygen atoms counts just one of the two formula units.",
+    "practice": [
+      {
+        "q": "How many oxygen atoms are counted in 4Fe₂O₃?",
+        "answer": 12,
+        "why": "Each unit has three oxygen atoms. Four units give 4 × 3 = 12. The subscript on Fe counts iron only.",
+        "hint": "Find the small number directly after O. Multiply it by the number in front."
+      },
+      {
+        "q": "C means carbon. How many carbon atoms are represented by 6CO₂?",
+        "answer": 6,
+        "why": "C has an implicit count of one. Six groups of one carbon give six. The small 2 belongs to oxygen.",
+        "hint": "Use one where a subscript is missing."
+      },
+      {
+        "q": "A model needs eight oxygen atoms supplied as O₂ molecules. Which notation fits?",
+        "answer": 1,
+        "why": "Four groups of two supply eight atoms. O₈ changes the formula and 8O₂ supplies sixteen atoms.",
+        "hint": "Keep the oxygen molecule intact. Ask how many pairs fit into eight.",
+        "options": [
+          "O₈",
+          "4O₂",
+          "8O₂"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "How many iron atoms are counted in 5Fe₂O₃?",
+        "answer": 10,
+        "why": "Five formula units each count two iron atoms. Multiply 5 × 2 = 10."
+      },
+      {
+        "q": "Which claim follows directly from the formula Fe₂O₃?",
+        "answer": 2,
+        "why": "The subscripts describe the composition of this compound. The 2 follows Fe and the 3 follows O.",
+        "options": [
+          "Pure iron is always diatomic.",
+          "Each unit counts three iron atoms.",
+          "Iron and oxygen occur in a 2 to 3 ratio."
+        ]
+      },
+      {
+        "q": "H means hydrogen. How many atoms in total are counted in 3H₂O?",
+        "answer": 9,
+        "why": "There are two H and one O in each group. Three groups contain 3 × (2 + 1) = 9 atoms. Six counts only hydrogen."
+      },
+      {
+        "q": "With the other coefficients fixed, fill the blank in 2H₂ + __ O₂ → 2H₂O.",
+        "answer": 1,
+        "why": "Two water molecules count two oxygen atoms. One O₂ supplies exactly two. The four hydrogen atoms already match."
+      },
+      {
+        "q": "Why would replacing Fe₂O₃ with FeO be a problem when balancing the equation?",
+        "answer": 0,
+        "why": "FeO has one iron per oxygen. The required product has two per three. The symbols stay the same, but the substance changes.",
+        "options": [
+          "It changes the iron-to-oxygen ratio of the product.",
+          "It changes the symbol for iron.",
+          "It doubles every atom count."
+        ]
+      }
+    ],
+    "summary": "Subscripts describe one formula, coefficients count copies, and a balanced equation accounts for every atom of each element.",
+    "review": "Cover the completed iron oxide equation. Rebuild it from Fe, O₂ and Fe₂O₃ by matching oxygen first, then check the iron count separately.",
+    "refs": [
+      [
+        "OpenStax • Chemical nomenclature",
+        "https://openstax.org/books/chemistry-2e/pages/2-7-chemical-nomenclature"
+      ],
+      [
+        "OpenStax • Chemical formulas",
+        "https://openstax.org/books/chemistry-2e/pages/2-4-chemical-formulas"
+      ],
+      [
+        "Chemistry LibreTexts • Writing and balancing chemical equations",
+        "https://chem.libretexts.org/Courses/Metropolitan_State_University_of_Denver/CHE_1800_General_Chemistry_I/07%3A_Stoichiometry_of_Chemical_Reactions/7.2%3A_Writing_and_Balancing_Chemical_Equations"
+      ],
+      [
+        "Chemistry LibreTexts • Determining empirical formulas",
+        "https://chem.libretexts.org/Courses/Fresno_City_College/Introductory_Chemistry_Atoms_First_for_FCC/05%3A_The_Mole_and_Chemical_Formulas/5.07%3A_Determining_Empirical_Formulas"
+      ]
+    ],
+    "stage": 2,
+    "prereqs": [
+      "atoms",
+      "multiply-divide"
+    ]
+  },
+  {
+    "id": "food-webs",
+    "subject": "Biology",
+    "course": "Ecology",
+    "unit": "Ecosystem relationships",
+    "topic": "Energy flow",
+    "title": "Reading a food web",
+    "minutes": 13,
+    "difficulty": "Beginner",
+    "goals": [
+      "Trace a path of energy from a producer to a consumer.",
+      "Distinguish a direct effect from a possible indirect effect."
+    ],
+    "requires": "Read arrows from the tail toward the pointed end.",
+    "intro": "A pond loses some of its tiny floating algae. Why might a bird that never eats algae find less food? A food web lets us reason about connections that are hard to see from the shore.",
+    "sections": [
+      {
+        "title": "Follow the food",
+        "body": "An ecosystem includes living things and the physical surroundings they interact with. In our model pond, algae capture light energy and store some of it in food through photosynthesis. They are producers, organisms that make their own food. Consumers obtain food by eating other organisms. A consumer that eats a producer directly acts as a primary consumer.\n\nA food chain traces one path through these meals. Here an arrow points from the organism eaten toward the eater. It tracks the transfer of energy in food. In a feeding relationship between animals, the animal eaten is the prey and its hunter is the predator.",
+        "example": "In this model, we label tiny algae-eating crustaceans “grazers” for short. We count snails separately even though they can graze too. Small fish eat the grazers. Herons eat the fish. Which way do the arrows go?",
+        "steps": [
+          "Begin with the producer. Algae supply the grazers, giving algae → grazers.",
+          "Add the fish and bird. The complete path is algae → grazers → small fish → herons.",
+          "The grazers are primary consumers here. A small fish is a predator of grazers and prey for a heron."
+        ]
+      },
+      {
+        "title": "Trace more than one path",
+        "body": "A food web joins overlapping food chains. A change can affect a feeding partner directly or travel through another organism indirectly. An arrow shows a possible transfer, with no promise about the amount of food eaten or how many animals will survive. That makes a web useful for forming predictions we can test.\n\nImagine a second route in the same pond. Some snails eat algae, and the fish also eat those snails. The fish now have two possible food sources. We would need measurements to tell how much they rely on either one.",
+        "example": "What might happen if grazers become scarce while snails stay abundant?",
+        "steps": [
+          "The fish lose access to some prey directly. They may be able to eat more snails instead.",
+          "If fewer fish survive, the herons could have less to eat. That would be an indirect effect of the grazer decline.",
+          "Compare the fish diet and the number of fish before and after the change. A count of grazers alone cannot settle what happens to herons."
+        ]
+      }
+    ],
+    "apply": "Make a pond map using five labeled pieces of paper. Draw the two paths from algae to herons through grazers and snails. Cover the snails. Trace a route that remains, then cover the fish instead and explain why that removal interrupts both paths.",
+    "mistake": "An arrow pointing from the hunter to its prey might describe a chase. In this energy-flow model the direction runs from food to eater. Read the map’s key before interpreting arrows.",
+    "practice": [
+      {
+        "q": "In a feeding web, a frog eats a fly. Which arrow carries energy with this meal?",
+        "answer": 1,
+        "why": "Food moves into the frog. The frog’s movement to catch the fly is a different question.",
+        "hint": "Which organism receives the food?",
+        "options": [
+          "Frog → fly",
+          "Fly → frog",
+          "Both directions equally"
+        ]
+      },
+      {
+        "q": "A snail eats algae, and a fish eats the snail. Which organism acts as a primary consumer on this path?",
+        "answer": 0,
+        "why": "The snail eats the producer directly. The fish eats a consumer.",
+        "hint": "Start at the producer and move forward one arrow.",
+        "options": [
+          "Snail",
+          "Fish",
+          "Algae"
+        ]
+      },
+      {
+        "q": "The pond fish consume both grazers and snails. What measurement would best reveal which food currently contributes more to their diet?",
+        "answer": 2,
+        "why": "Comparing actual meals measures use of the two food sources. Surroundings alone cannot reveal what was eaten.",
+        "hint": "Identify the quantity missing from the arrows.",
+        "options": [
+          "Count trees surrounding the pond.",
+          "Measure the depth of the pond.",
+          "Compare amounts of grazers and snails eaten by the fish."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which organism is a producer in a meadow model?",
+        "answer": 1,
+        "why": "Grass captures light energy to make food. The other two obtain food by eating organisms.",
+        "options": [
+          "An owl eating a mouse",
+          "A grass plant making food with sunlight",
+          "A mouse eating grass seeds"
+        ]
+      },
+      {
+        "q": "Read grass → rabbit → fox. Which statement is supported?",
+        "answer": 0,
+        "why": "Follow the arrowhead from the rabbit to the fox. The rabbit receives food from grass in the other link.",
+        "options": [
+          "Foxes eat rabbits.",
+          "Grass eats rabbits.",
+          "Rabbits eat foxes."
+        ]
+      },
+      {
+        "q": "In leaves → caterpillar → bird, which would be an indirect effect of fewer leaves?",
+        "answer": 2,
+        "why": "The birds feel the change through caterpillars. The two other effects involve the organisms eating leaves directly.",
+        "options": [
+          "Caterpillars encounter fewer leaves.",
+          "Caterpillars lose part of their food supply.",
+          "Birds find fewer caterpillars after caterpillar numbers fall."
+        ]
+      },
+      {
+        "q": "In seeds → mice → owls and insects → mice → owls, seed supplies fall. Which conclusion is justified from the web alone?",
+        "answer": 1,
+        "why": "Insects feed mice too. The web gives no counts or amounts, so it cannot determine exact population changes.",
+        "options": [
+          "Mice must disappear.",
+          "Mice have another possible food source.",
+          "Owl numbers will stay constant."
+        ]
+      }
+    ],
+    "summary": "Food-web arrows follow the energy in food toward consumers. Multiple paths can link two species. Predictions about numbers need additional evidence.",
+    "review": "Tomorrow, draw two chains with a shared predator. Explain one direct and one possible indirect effect of removing a producer.",
+    "refs": [
+      [
+        "NOAA • Aquatic food webs",
+        "https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs"
+      ],
+      [
+        "NOAA • The salt marsh food web",
+        "https://repository.library.noaa.gov/view/noaa/38237/noaa_38237_DS1.pdf#page=77"
+      ]
+    ],
+    "stage": 2,
+    "prereqs": [
+      "living-systems"
+    ]
+  },
+  {
+    "id": "binary",
+    "subject": "Computer Science",
+    "course": "Binary",
+    "unit": "Data representation",
+    "topic": "Place value in base two",
+    "title": "How four bits hold a number",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "goals": [
+      "Convert four binary digits into a whole number.",
+      "Encode a number from 0 to 15 and explain the limit."
+    ],
+    "requires": "Add and subtract whole numbers. Understand ones and tens in ordinary decimal numbers.",
+    "intro": "A tiny display has four lamps. Each lamp can be on or off. If you and a friend agree on a rule first, you can send the score 13 with a single pattern of lights.",
+    "sections": [
+      {
+        "title": "Give each lamp a value",
+        "body": "A bit is a digit with two possible values, 0 or 1. Call off 0 and on 1. In binary, or base two, a position is worth twice as much as the one to its right. Two ones fill up a pair, two pairs make four, and two fours make eight. This is like carrying ten ones into the tens place in decimal. The difference comes from having only two digit choices before we carry.\n\nFor four lamps, label the positions 8, 4, 2, 1 from left to right. A 1 includes that position’s value and a 0 skips it. We are using unsigned whole numbers, so all the place values are positive. Other computer formats may give the same pattern a different meaning.",
+        "example": "Read the binary pattern 1011 as an ordinary decimal number.",
+        "steps": [
+          "Line up the digits from left to right with 8, 4, 2 and 1.",
+          "The first lamp contributes 8, the second contributes 0, the third contributes 2 and the last contributes 1.",
+          "Add 8 + 0 + 2 + 1 = 11. The zero holds the four’s place so the other lamps keep their positions."
+        ]
+      },
+      {
+        "title": "Build a pattern from a score",
+        "body": "Start with the largest place and ask if it fits the amount remaining. If it does, write a 1 and subtract the value. Otherwise write a 0. Repeat down to the ones place. This works because all the smaller places together are one short of the next place. For instance, 4 + 2 + 1 = 7, so any four-bit score of at least eight needs the eight lamp.\n\nFour independent on/off choices give 2 × 2 × 2 × 2 = 16 different patterns. The first, 0000, represents zero. The last, 1111, represents 8 + 4 + 2 + 1 = 15.",
+        "example": "Which four lamps display 13?",
+        "steps": [
+          "Eight fits. Start with 1 and keep 13 − 8 = 5.",
+          "Four fits. The pattern now begins 11 and 5 − 4 = 1 remains.",
+          "Two is too large, so write 0. One fits, so write 1. The result is 1101.",
+          "Read it back to check. The lit positions contribute 8 + 4 + 1 = 13."
+        ]
+      }
+    ],
+    "apply": "Draw four boxes labeled 8, 4, 2 and 1. Shade a pattern secretly and ask a partner to read it. Increase the score by one and see which boxes must switch as you go from 7 to 8.",
+    "mistake": "Counting sixteen patterns and naming sixteen as the largest value misses the pattern used for zero. A score of 16 would require a new place worth 16.",
+    "practice": [
+      {
+        "q": "Read binary 0101. Give its value in decimal.",
+        "answer": 5,
+        "why": "Only the 4 and 1 lamps are on, so 4 + 1 = 5. The leading zero skips eight.",
+        "hint": "Place 8, 4, 2 and 1 under the four digits."
+      },
+      {
+        "q": "Write decimal 10 using exactly four binary digits.",
+        "answer": [
+          "1010"
+        ],
+        "why": "Use 8, skip 4, use 2 and skip 1. That gives 8 + 2 = 10.",
+        "hint": "After using eight, two remains."
+      },
+      {
+        "q": "Which statement explains why the first lamp must be on to display 9?",
+        "answer": 0,
+        "why": "Without eight, the maximum is 4 + 2 + 1 = 7. Oddness depends on the last lamp.",
+        "hint": "Add the weights of the last three positions.",
+        "options": [
+          "The smaller three can reach only 7.",
+          "Every odd number starts with 1.",
+          "All four lamps have equal value."
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What decimal number does binary 1110 encode?",
+        "answer": 14,
+        "why": "The 8, 4 and 2 places are on. Add 8 + 4 + 2 = 14. The final zero contributes nothing."
+      },
+      {
+        "q": "Write 6 in exactly four binary digits.",
+        "answer": [
+          "0110"
+        ],
+        "why": "Six uses 4 + 2. Include the leading zero to show all four positions."
+      },
+      {
+        "q": "Which unsigned score cannot fit in four bits?",
+        "answer": 2,
+        "why": "Four bits range from 0000 to 1111, or 0 through 15. Counting zero uses one of the sixteen possible patterns.",
+        "options": [
+          "0",
+          "15",
+          "16"
+        ]
+      },
+      {
+        "q": "With three on/off lamps, how many different patterns are possible, including all off?",
+        "answer": 8,
+        "why": "Each lamp doubles the choices. Three lamps give 2 × 2 × 2 = 8 patterns. Seven is the highest score because the first pattern represents zero."
+      },
+      {
+        "q": "A four-bit score changes from 0011 to 0111. How much does its decimal value increase?",
+        "answer": 1,
+        "why": "Only the four’s place turns on. The right two places keep their values, so the score goes from 3 to 7.",
+        "options": [
+          "1",
+          "4",
+          "8"
+        ]
+      }
+    ],
+    "summary": "Binary place values double from right to left. Read a pattern by adding the selected places. Write a number by fitting places from largest to smallest.",
+    "review": "Make a four-bit display for 12, 3 and 0 from memory. Explain how a fifth lamp changes both the number of possible patterns and the highest score.",
+    "refs": [
+      [
+        "Computer Science Field Guide • Representing numbers",
+        "https://www.csfieldguide.org.nz/en/chapters/data-representation/numbers/"
+      ]
+    ],
+    "stage": 2,
+    "prereqs": [
+      "place-value"
+    ]
+  },
+  {
+    "id": "suffrage",
+    "subject": "Humanities and Social Sciences",
+    "course": "United States History",
+    "unit": "Voting and citizenship",
+    "topic": "Reading the 19th Amendment",
+    "title": "Voting rights in 1920",
+    "minutes": 18,
+    "difficulty": "Intermediate",
+    "goals": [
+      "Identify the legal claim supported by a short constitutional passage.",
+      "Choose additional evidence for a question about actual voting access."
+    ],
+    "requires": "Identify the main idea in a paragraph and distinguish a statement from evidence for it.",
+    "intro": "A museum draft says, “In 1920, every woman in the United States could finally cast a ballot without obstruction.” You have the amendment and a history of voting barriers. How should you edit the label?",
+    "sections": [
+      {
+        "title": "Read what the document changes",
+        "body": "A primary source comes directly from the event or period you are investigating. An amendment is a formal change to a constitution. The text of the 19th Amendment is primary evidence for a change in U.S. voting rights, often called suffrage. Congress approved the proposal in 1919. On August 18, 1920, enough states had ratified it, meaning they had given the formal approval required. These were distinct steps.\n\nRead this excerpt from the National Archives transcript. The right of U.S. citizens to vote “shall not be denied or abridged by the United States or by any State on account of sex.” To abridge a right is to limit it. Ask who is protected, who is restricted and which reason for restricting the vote is named.",
+        "example": "Would a state rule refusing a citizen a ballot solely because she is a woman conflict with the text?",
+        "steps": [
+          "Identify the protected group. The passage addresses U.S. citizens and their right to vote.",
+          "Identify the government actor. The words “any State” include the state in the example.",
+          "Identify the stated reason. The proposed rule denies the vote on the basis of sex, which the amendment prohibits."
+        ]
+      },
+      {
+        "title": "Test a claim about people’s experience",
+        "body": "A secondary source interprets evidence about the past. The National Park Service describes how intimidation and racial discrimination still obstructed Black women’s access to the polls after ratification. A historian can compare this account with records from the period. Checking a claim against independent evidence is called corroboration.\n\nThe wording of a rule establishes a legal protection. To investigate how the rule worked in one town, look for records from that place and time. A registration list can show who was recorded. A letter from someone refused registration may reveal a barrier the list leaves out. Each piece has limits. A single letter cannot establish how common an experience was nationwide.",
+        "example": "Revise the museum label using both the amendment and the historical account.",
+        "steps": [
+          "Keep the date and the new protection. In 1920 the Constitution barred governments from denying or limiting citizens’ voting rights on the basis of sex.",
+          "Remove the claim that every barrier disappeared. The historical evidence describes continuing discrimination.",
+          "Add a second sentence. Black women still encountered racial discrimination and intimidation at the polls."
+        ]
+      }
+    ],
+    "apply": "Make two columns on paper headed “Rule” and “Experience.” Put one supported claim and its source in each. Write a question that remains open about one town in 1920 and name a record that might help answer it.",
+    "mistake": "Calling a source primary does not make it sufficient for every question. The amendment is decisive evidence about its wording. A local record can be more informative about a particular voter’s experience.",
+    "practice": [
+      {
+        "q": "Which event completed the required state approval process in 1920?",
+        "answer": 1,
+        "why": "Ratification means formal approval by the required states. Congressional action came in 1919.",
+        "hint": "Separate the proposal from the required state approvals.",
+        "options": [
+          "Congress proposed the change.",
+          "Enough states ratified the amendment.",
+          "A museum published a label."
+        ]
+      },
+      {
+        "q": "What does “abridged” mean in this passage?",
+        "answer": 0,
+        "why": "A right can be restricted even if it has not been removed entirely. The text covers both denial and limitation.",
+        "hint": "Think about partial restriction of a right.",
+        "options": [
+          "Limited",
+          "Expanded",
+          "Described"
+        ]
+      },
+      {
+        "q": "What could a registration list from one town establish most directly?",
+        "answer": 2,
+        "why": "The register records names. It may omit people turned away, and its geographic reach is local.",
+        "hint": "Ask what information the record actually contains.",
+        "options": [
+          "Every reason for refusing registration",
+          "Voting patterns across the whole country",
+          "Whose names appear on the local register"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which source most directly establishes the exact constitutional wording adopted in 1920?",
+        "answer": 0,
+        "why": "The transcript preserves the language itself. A caption interprets it and a voter describes an experience.",
+        "options": [
+          "The amendment transcript",
+          "A later museum caption",
+          "An account of one voter’s visit"
+        ]
+      },
+      {
+        "q": "Which claim is supported by the amendment’s text?",
+        "answer": 2,
+        "why": "The text prohibits a particular ground for denial. Actual turnout and conduct require further evidence.",
+        "options": [
+          "Every citizen cast a ballot in 1920.",
+          "Every election was free of intimidation.",
+          "A state could not lawfully deny a citizen the vote on the basis of sex."
+        ]
+      },
+      {
+        "q": "Which evidence would best help investigate a reported refusal to register a voter in a particular town?",
+        "answer": 1,
+        "why": "The letter and local records concern the event. Comparing them could clarify what happened in that place and time.",
+        "options": [
+          "A national map showing state borders",
+          "A dated letter about the refusal and local registration records",
+          "A list of amendment numbers"
+        ]
+      },
+      {
+        "q": "An account reports racial intimidation after 1920. How should it affect the museum claim that all obstacles vanished?",
+        "answer": 1,
+        "why": "Evidence of continuing barriers contradicts a claim that all obstacles vanished. It cannot erase ratification or establish that every experience was identical.",
+        "options": [
+          "It proves the amendment was never ratified.",
+          "It challenges the claim about universal access.",
+          "It shows that every voter faced the same obstacle."
+        ]
+      }
+    ],
+    "summary": "The 19th Amendment barred sex-based restrictions on citizens’ voting rights. Evidence from voters and local records helps explain continued barriers after that constitutional change.",
+    "review": "Write a two-sentence museum label from memory. Underline the words supported by the amendment and circle the words that need historical evidence beyond its text.",
+    "refs": [
+      [
+        "National Archives • 19th Amendment, transcript and history",
+        "https://www.archives.gov/milestone-documents/19th-amendment"
+      ],
+      [
+        "Library of Congress • What is a primary source?",
+        "https://ask.loc.gov/faq/303148"
+      ],
+      [
+        "National Park Service • Who was excluded?",
+        "https://www.nps.gov/articles/who-was-excluded-women-s-suffrage.htm"
+      ],
+      [
+        "National Archives · Voting rights timeline",
+        "https://www.archives.gov/news/topics/voting-rights"
+      ],
+      [
+        "National Archives · Voting Rights Act",
+        "https://www.archives.gov/milestone-documents/voting-rights-act"
+      ]
+    ],
+    "stage": 2,
+    "prereqs": [
+      "critical-reading"
+    ]
+  },
+  {
+    "id": "seasons",
+    "subject": "Earth and Space Science",
+    "course": "Astronomy",
+    "unit": "Earth and the Sun",
+    "topic": "Axial tilt",
+    "title": "Why Earth has seasons",
+    "minutes": 14,
+    "difficulty": "Beginner",
+    "goals": [
+      "Connect Earth’s tilt and orbit to opposite seasons in the two hemispheres.",
+      "Explain how the angle and duration of sunlight affect energy received by the ground."
+    ],
+    "requires": "Understand that Earth is roughly spherical and moves around the Sun. Divide small whole numbers.",
+    "intro": "Imagine two friends comparing their longest days of the year. One lives far north of the equator, the other equally far south. Their answers are about six months apart. What could make one half of a planet bright for longer than the other?",
+    "sections": [
+      {
+        "title": "A tilted axis travels around the Sun",
+        "body": "The axis is an imaginary line through Earth’s poles. Earth spins around it about once each day. The equator circles Earth halfway between the poles, dividing it into northern and southern halves called hemispheres. An orbit is the path Earth follows around the Sun over a year.\n\nImagine that orbit drawn on a tabletop. Earth’s axis tilts about 23.5 degrees from straight up relative to the table. It keeps pointing in nearly the same direction in space throughout the year. As Earth moves to the other side of its orbit, the pole that leaned toward the Sun now leans away. Each solstice marks one of the two strongest seasonal leanings toward or away from the Sun.",
+        "example": "Compare the June and December solstices at locations roughly halfway from the equator to each pole.",
+        "steps": [
+          "In June the North Pole leans toward the Sun. A northern location spends more of each turn in daylight. This is its summer solstice.",
+          "The southern location spends less of its turn in daylight. It has its winter solstice.",
+          "In December, Earth is across its orbit. The South Pole now leans toward the Sun, and the daylight advantage switches hemispheres."
+        ]
+      },
+      {
+        "title": "Why the angle of light matters",
+        "body": "A high Sun sends light toward level ground more directly. When the Sun is low, a beam with the same energy spreads across a larger patch. Each equal piece of ground receives less energy. You can model this by shining a flashlight straight down on paper, then angling it so the light makes a longer patch.\n\nAt our example locations, summer combines more hours of daylight with a higher midday Sun. Both increase the energy available to warm each patch of ground. Clouds and local weather also affect temperatures on a particular day.",
+        "example": "Suppose 12 equal units of light energy fall evenly on three floor tiles. Tilting the beam spreads the same energy evenly across six tiles. What changes?",
+        "steps": [
+          "With direct light, 12 ÷ 3 gives 4 units per tile.",
+          "At the lower angle, 12 ÷ 6 gives 2 units per tile.",
+          "Each tile now receives half as much during the same interval. The total in the beam stayed constant."
+        ]
+      }
+    ],
+    "apply": "Draw the Sun in the middle of a sheet with Earth on either side. Make the two spin axes parallel and label the north ends. Identify which Earth has northern summer, then sketch the sunlight arriving at each hemisphere. Check that the southern season reverses too.",
+    "mistake": "Earth’s distance from the Sun changes slightly during its orbit. The whole planet shares nearly the same distance at any given time, so distance alone cannot explain opposite seasons at once.",
+    "practice": [
+      {
+        "q": "At the December solstice, which pole leans toward the Sun?",
+        "answer": 1,
+        "why": "December brings the strongest southern leaning toward the Sun. Northern days are shorter at this time.",
+        "hint": "Recall which hemisphere has summer in December.",
+        "options": [
+          "North Pole",
+          "South Pole",
+          "Neither pole"
+        ]
+      },
+      {
+        "q": "A beam delivers 24 energy units evenly across eight equal tiles. How many units reach each tile?",
+        "answer": 3,
+        "why": "Divide 24 by 8 for 3 units per tile. The total is shared among all eight.",
+        "hint": "Find the share of one tile."
+      },
+      {
+        "q": "A diagram shows Earth on opposite sides of the Sun. How should you draw its two spin axes for one year?",
+        "answer": 2,
+        "why": "Earth’s axis keeps nearly the same orientation as the planet orbits. If both north ends faced inward the model would lose the seasonal switch.",
+        "hint": "Separate Earth’s travel from the direction of its spin axis.",
+        "options": [
+          "Both north ends facing the Sun",
+          "The axes at right angles to each other",
+          "The north ends pointing nearly parallel in space"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which motion carries Earth from the June solstice to the December solstice?",
+        "answer": 0,
+        "why": "The solstices are roughly six months apart. One spin gives about a day and one orbit about a year.",
+        "options": [
+          "About half an orbit around the Sun",
+          "One spin about its axis",
+          "A full orbit around the Sun"
+        ]
+      },
+      {
+        "q": "What happens to a fixed beam of sunlight as it meets level ground at a lower angle?",
+        "answer": 2,
+        "why": "A slanted beam forms a longer patch. Sharing its energy across more ground reduces the energy per equal area.",
+        "options": [
+          "It covers less ground.",
+          "It gains energy.",
+          "It spreads over more ground."
+        ]
+      },
+      {
+        "q": "Which pairing helps explain summer at a location halfway between the equator and the North Pole?",
+        "answer": 1,
+        "why": "The higher Sun gives more direct light. More daylight gives more time to receive it.",
+        "options": [
+          "Shorter daylight and a lower midday Sun",
+          "Longer daylight and a higher midday Sun",
+          "Shorter daylight and the same midday Sun"
+        ]
+      },
+      {
+        "q": "Which observation most challenges a distance-only explanation for the seasons?",
+        "answer": 1,
+        "why": "Both halves share nearly the same distance at once. Tilt explains how their sunlight can differ in opposite ways.",
+        "options": [
+          "Earth moves around the Sun.",
+          "One hemisphere has summer while the other has winter.",
+          "The same place experiences day and night."
+        ]
+      }
+    ],
+    "summary": "Earth’s tilted axis maintains its orientation as the planet orbits. The resulting shifts in daylight duration and sunlight angle drive opposite seasons across the equator.",
+    "review": "Without your notes, explain both the flashlight model and the two-Earth drawing. Identify the different question each one answers.",
+    "refs": [
+      [
+        "NASA Space Place • What causes the seasons?",
+        "https://spaceplace.nasa.gov/seasons/en/"
+      ],
+      [
+        "OpenStax • The seasons",
+        "https://openstax.org/books/astronomy-2e/pages/4-2-the-seasons"
+      ]
+    ],
+    "stage": 2,
+    "prereqs": [
+      "observations"
+    ]
+  },
+  {
+    "id": "moon-phases",
+    "subject": "Earth and Space Science",
+    "course": "Astronomy",
+    "unit": "Earth and the Moon",
+    "topic": "Phases and eclipses",
+    "title": "Why the Moon changes shape",
+    "minutes": 15,
+    "difficulty": "Beginner",
+    "goals": [
+      "Relate the visible bright part of the Moon to its position around Earth.",
+      "Use a sequence of observations to distinguish waxing from waning.",
+      "Explain why a lunar eclipse requires a special alignment."
+    ],
+    "requires": "Know that sunlight travels in straight lines in this model, and recognize halves and quarters of a circle.",
+    "intro": "Two sketches show half of the Moon’s round face lit up. One was taken on the way to a full Moon and one on the way back to a new Moon. How can the same amount of light describe two different phases?",
+    "sections": [
+      {
+        "title": "Find the overlap",
+        "body": "Moonlight is sunlight reflected from the Moon. Outside an eclipse, sunlight illuminates roughly half the lunar sphere. From Earth we also see about half the sphere, the near side. The overlap between the near side and the sunlit side changes as the Moon orbits, or travels around, Earth. A phase describes the appearance of the bright part seen from Earth.\n\nAt new Moon, the Moon lies roughly in the direction of the Sun. Its lit side faces mostly away from Earth. At full Moon, the Moon lies in roughly the opposite direction from the Sun in our sky. The sunlit side then faces us. Halfway between these appearances, the directions from Earth to the Sun and Moon are about 90° apart, making half the disk look bright.",
+        "example": "Draw Earth at the center of a page and imagine sunlight coming from the right. Where would you put the Moon to model a half-lit disk?",
+        "steps": [
+          "Draw the Moon above Earth on the page. Its right half faces the light. The bottom half in this drawing faces Earth.",
+          "The overlap is the lower right quarter of the circle in this overhead drawing. That is half the side facing Earth.",
+          "A second position below Earth works too. The Earth-facing half now points upward, with half of it still sunlit."
+        ]
+      },
+      {
+        "title": "Put the observations in order",
+        "body": "The phase cycle from one new Moon to the next takes about 29.5 days. Waxing means the bright share of the disk is growing. Waning means it is shrinking. A crescent shows less than half the disk bright. A gibbous Moon shows more than half but less than full.\n\nFollow the cycle from new Moon through waxing crescent, first quarter, waxing gibbous and full Moon. The return path runs through waning gibbous, last quarter and waning crescent before new Moon. Quarter refers to progress through the cycle. At both quarter phases about half the visible disk is lit.",
+        "example": "On three evenings a sketch shows a thin crescent, then half a disk bright, then more than half. Which quarter did the middle sketch capture?",
+        "steps": [
+          "The visible bright share increases across the sketches. The Moon is waxing.",
+          "The half-lit point on the growing part of the cycle is first quarter.",
+          "The final sketch is waxing gibbous if the disk has yet to reach full."
+        ]
+      },
+      {
+        "title": "Separate phases from eclipses",
+        "body": "A lunar eclipse occurs when the Moon passes through Earth’s shadow. This requires a close alignment near full Moon, with Earth between the Sun and the Moon. The Moon’s orbit tilts relative to the plane of Earth’s path around the Sun. At most full Moons the Moon passes above or below the shadow. Ordinary phases continue even when the Moon misses it.",
+        "example": "If the Moon is a thin crescent, could its dark part be caused by a lunar eclipse?",
+        "steps": [
+          "A thin crescent puts the Moon roughly toward the Sun from Earth.",
+          "A lunar eclipse requires the Moon to be on the opposite side of Earth from the Sun.",
+          "The positions conflict. We are seeing mostly the Moon’s own night side."
+        ]
+      }
+    ],
+    "apply": "Use a ball near a stationary room lamp to model the Moon. Keep your head in one spot and move the ball around you, keeping it slightly above your head’s shadow. Sketch the part of the ball that appears lit at four positions. Label which position models each quarter by noting whether the bright share grows or shrinks.",
+    "mistake": "Calling a half-lit Moon “first quarter” can sound like only a quarter of its face is bright. The name locates it about one quarter of the way from one new Moon to the next.",
+    "practice": [
+      {
+        "q": "From Earth the visible bright share grows from a thin sliver to just under half. Which phase fits?",
+        "answer": 1,
+        "why": "Growing means waxing. Less than half lit means crescent.",
+        "hint": "First determine the direction of change, then the amount lit.",
+        "options": [
+          "Waning gibbous",
+          "Waxing crescent",
+          "Last quarter"
+        ]
+      },
+      {
+        "q": "The Moon appears full. Which way does the sunlit half mostly face?",
+        "answer": 0,
+        "why": "At full Moon we see nearly the whole day side. The opposite arrangement gives new Moon.",
+        "hint": "Think about how much of the lit side overlaps the near side.",
+        "options": [
+          "Toward Earth",
+          "Away from Earth",
+          "At a right angle to Earth"
+        ]
+      },
+      {
+        "q": "A half-lit disk is followed several days later by a thinner crescent. Which phase came first in these observations?",
+        "answer": 2,
+        "why": "The bright share shrank after the half-lit disk. That places the observation on the waning side of the cycle.",
+        "hint": "Track the trend after the half-lit view.",
+        "options": [
+          "New Moon",
+          "First quarter",
+          "Last quarter"
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Where does the familiar brightness of the Moon mainly come from?",
+        "answer": 0,
+        "why": "Sunlight lights the day side. A shadow blocks light, and the Moon’s surface reflects the light we see.",
+        "options": [
+          "Sunlight reflected from its surface",
+          "Earth’s shadow",
+          "Light made by the Moon’s surface"
+        ]
+      },
+      {
+        "q": "Which observation describes a waning gibbous Moon?",
+        "answer": 1,
+        "why": "Gibbous describes more than half but less than full. Waning says the bright share decreases.",
+        "options": [
+          "Less than half bright and growing",
+          "More than half bright and shrinking",
+          "A fully bright disk"
+        ]
+      },
+      {
+        "q": "Why can two quarter phases both look half lit?",
+        "answer": 2,
+        "why": "At one quarter the lit share grows. At the other it shrinks. Both positions expose about half a bright disk.",
+        "options": [
+          "Earth covers half of the Moon twice each cycle.",
+          "The Moon shines only half as brightly on those days.",
+          "The same amount of overlap occurs at two different orbital positions."
+        ]
+      },
+      {
+        "q": "Why does Earth’s shadow usually miss the Moon at full Moon?",
+        "answer": 0,
+        "why": "A lunar eclipse requires close alignment. Passing on the far side of Earth from the Sun is only part of that requirement.",
+        "options": [
+          "The Moon’s tilted orbit usually carries it above or below the shadow.",
+          "Earth stops casting a shadow at full Moon.",
+          "The Moon lies between Earth and the Sun at full Moon."
+        ]
+      }
+    ],
+    "summary": "We see changing portions of the Moon’s day side. Waxing and waning describe the direction of change. A lunar eclipse needs Earth’s shadow to reach the Moon.",
+    "review": "Draw four views in order from new Moon to last quarter. For each view, explain how much of the near side is bright and what will happen next.",
+    "refs": [
+      [
+        "NASA Science • Moon phases",
+        "https://science.nasa.gov/moon/moon-phases/"
+      ],
+      [
+        "NASA Science • Eclipses and the Moon",
+        "https://science.nasa.gov/moon/eclipses/"
+      ]
+    ],
+    "stage": 2,
+    "prereqs": [
+      "observations"
+    ]
+  }
+]

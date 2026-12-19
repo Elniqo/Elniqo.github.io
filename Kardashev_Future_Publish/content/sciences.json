@@ -1,0 +1,1095 @@
+[
+  {
+    "id": "units",
+    "stage": 2,
+    "subject": "Physics",
+    "course": "Measurement and units",
+    "unit": "Making measurements comparable",
+    "topic": "Unit conversion",
+    "title": "Can both measurements be right?",
+    "difficulty": "Beginner",
+    "minutes": 17,
+    "prereqs": [
+      "measure-shapes",
+      "ratios"
+    ],
+    "requires": "Read decimals, multiply and divide, and interpret a fraction as a ratio.",
+    "goals": [
+      "Convert a length without changing the physical distance.",
+      "Convert a speed by tracking the units above and below the fraction bar."
+    ],
+    "intro": "One map shows a trail of 2.4 km. A surveyor records 2,400 m. A third record says the trail took 30 minutes. Decide whether the distances agree, then find a speed in meters per second.",
+    "sections": [
+      {
+        "title": "Pair each number with a unit",
+        "body": "A measurement compares a quantity with a chosen standard, called a unit. A meter (m) measures length and a second (s) measures time. A centimeter (cm) is one hundredth of a meter. One kilometer (km) contains 1,000 m. One minute (min) contains 60 s and one hour (h) contains 60 min.\n\nTo add or compare lengths, express them in the same unit. Smaller units take more copies to cover a fixed distance. This gives you a quick way to predict which way the number should change.",
+        "example": "Is a 160 cm shelf longer than a 1.5 m shelf?",
+        "steps": [
+          "Choose centimeters for both. Each meter contains 100 cm, so 1.5 m covers 1.5 × 100 = 150 cm.",
+          "Now compare 160 with 150. The first shelf is 10 cm longer.",
+          "Check in meters. The difference is 0.10 m, a tenth of one meter."
+        ]
+      },
+      {
+        "title": "Multiply by a carefully chosen one",
+        "body": "A conversion factor is a ratio of two expressions for the same quantity. The ratio (1 km)/(1,000 m) equals one because the distances agree. Its reciprocal, the fraction turned upside down, also equals one.\n\nMultiplying by either ratio preserves the length. Choose the order that puts the starting unit on opposite sides of the fraction bar. Matching units divide to one, leaving the desired unit visible.",
+        "example": "Check whether 2,400 m describes the same trail as 2.4 km.",
+        "steps": [
+          "Start with 2,400 m. Place m below the fraction bar and km above it.",
+          "Multiply 2,400 m × (1 km / 1,000 m). The m units cancel. Divide 2,400 by 1,000 to get 2.4 km.",
+          "The records agree in value. The conversion by itself tells us nothing about how carefully the trail was measured."
+        ]
+      },
+      {
+        "title": "Change both parts of a rate",
+        "body": "A rate compares two quantities by dividing one by another. Average speed is total distance divided by elapsed time. The unit m/s means meters per second. To convert an existing rate, cancel each unwanted unit separately. A time unit already below the bar must meet a matching unit above it.\n\nThe trail time is 30 × 60 = 1,800 s. Its average speed is 2,400 m ÷ 1,800 s = 4/3 m/s. The fraction gives an exact result for the supplied values.",
+        "example": "Convert 18 km/h to m/s.",
+        "steps": [
+          "Replace each kilometer by 1,000 meters. The rate becomes 18,000 m/h.",
+          "An hour contains 60 × 60 = 3,600 s. Multiply by 1 h / 3,600 s to cancel hours and put seconds below the bar.",
+          "The result is 18,000 ÷ 3,600 = 5 m/s. Check by covering 5 m in each of 3,600 seconds."
+        ]
+      }
+    ],
+    "apply": "Design a trail sign for two audiences. Give a 900 m route in both meters and kilometers. For a 15 min trip, calculate the average speed. A self-check should give 0.9 km and 1 m/s.",
+    "mistake": "Converting the distance alone leaves the old time unit in place. Read the final unit aloud before you report a speed.",
+    "practice": [
+      {
+        "q": "How many meters are in 3.2 km?",
+        "why": "Each kilometer contributes 1,000 m. Multiply 3.2 by 1,000 to get 3,200. Dividing would shrink the number as the units get smaller.",
+        "hint": "Predict whether meters require more or fewer copies. Enter digits without a comma.",
+        "answer": 3200
+      },
+      {
+        "q": "Which ratio converts a length in cm to m?",
+        "why": "The cm belongs below the bar. The first ratio has it above the bar, and the last ratio compares unequal lengths.",
+        "hint": "Cancel the original unit.",
+        "options": [
+          "100 cm / 1 m",
+          "1 m / 100 cm",
+          "1 m / 1 cm"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Find the total length in cm of pieces measuring 0.8 m and 45 cm.",
+        "why": "Convert 0.8 m to 80 cm and add 45 cm to obtain 125 cm. Adding the raw numbers would mix units.",
+        "hint": "Use a common unit before adding.",
+        "answer": 125
+      },
+      {
+        "q": "A toy travels 90 m in 3 min. What is its average speed in m/s?",
+        "why": "Three minutes is 180 s. Divide 90 by 180 to get 1/2 m/s. A result of 30 describes meters per minute.",
+        "hint": "Convert the denominator to seconds.",
+        "answer": 0.5
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A board measures 275 cm. Enter its length in meters.",
+        "why": "A hundred centimeters fit into each meter, giving 275 ÷ 100 = 2.75 m. A meter is larger than a centimeter, so the count falls.",
+        "answer": 2.75
+      },
+      {
+        "q": "Which equality makes a valid conversion factor?",
+        "why": "One minute lasts 60 seconds. The kilometer requires 1,000 meters and minutes do not follow a base-ten scale.",
+        "options": [
+          "1 km = 100 m",
+          "60 s = 1 min",
+          "100 s = 1 min"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which unit remains after (km/h) × (m/km) × (h/s)?",
+        "why": "The kilometer and hour each occur above and below a bar. Cancel both pairs, leaving m over s.",
+        "options": [
+          "m/h",
+          "km/s",
+          "m/s"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "A cart covers 1.2 km in 10 min. Find the average speed in m/s.",
+        "why": "Convert to 1,200 m and 600 s. Dividing gives 2 m/s. The result 120 would still use minutes.",
+        "answer": 2
+      },
+      {
+        "q": "Convert 27 km/h to m/s.",
+        "why": "Write 27,000 m per 3,600 s. The quotient is 7.5 m/s. Dividing by only 60 stops at meters per minute.",
+        "answer": 7.5
+      }
+    ],
+    "summary": "Multiply by ratios equal to one. Cancel matching units and check whether the new count makes sense.",
+    "review": "Tomorrow convert 7.5 m/s back to km/h using two written conversion factors. Expect 27 km/h.",
+    "refs": [
+      [
+        "OpenStax · Unit conversion",
+        "https://openstax.org/books/university-physics-volume-1/pages/1-3-unit-conversion"
+      ],
+      [
+        "OpenStax · Physical quantities and units",
+        "https://openstax.org/books/college-physics/pages/1-2-physical-quantities-and-units"
+      ]
+    ]
+  },
+  {
+    "id": "force-map",
+    "stage": 2,
+    "subject": "Physics",
+    "course": "Forces",
+    "unit": "Interactions on one object",
+    "topic": "Free-body diagrams",
+    "title": "Which forces belong on the drawing?",
+    "difficulty": "Beginner",
+    "minutes": 16,
+    "prereqs": [
+      "motion",
+      "negative-numbers"
+    ],
+    "requires": "Read signed numbers and understand velocity as speed with a direction.",
+    "goals": [
+      "Build a force diagram for one object.",
+      "Add horizontal and vertical forces separately and use balance to infer an unknown support force."
+    ],
+    "intro": "A book rests on a desk while a finger presses down on it. The book stays still. What has to change when the finger presses harder?",
+    "sections": [
+      {
+        "title": "Choose the object first",
+        "body": "A force is a push or pull measured in newtons (N). A free-body diagram represents one chosen object as a dot or box. For each force acting on that object, draw an arrow pointing in the direction of the force and name the source. Use longer arrows for larger forces if drawing to scale.\n\nWeight is the gravitational pull of Earth on an object near its surface. It points downward. A surface in contact can push perpendicular to itself, meaning at a right angle. This support is called a normal force. On a horizontal desk it points upward.",
+        "example": "Sketch the book at rest before the finger presses.",
+        "steps": [
+          "Choose the book and represent it with a dot. Earth pulls the book down, so label a downward arrow “Earth on book.”",
+          "The desk supports the book. Add an upward arrow labeled “desk on book.”",
+          "The book also pushes on the desk. Save that arrow for a separate diagram of the desk because the force acts there."
+        ]
+      },
+      {
+        "title": "Read balance one direction at a time",
+        "body": "Net force is the combined force on the chosen object. When forces balance, velocity stays constant, including the special case of staying at rest. Work in a frame such as a stationary classroom. Take upward as positive and downward as negative. For balance the sum must be zero.\n\nAn object resting on a horizontal surface may have several downward forces. The support adjusts to the total when the object stays in vertical balance and the surface supplies the only upward force.",
+        "example": "The book weighs 8 N. A finger presses down with 3 N. What force does the desk exert?",
+        "steps": [
+          "Draw the positive support arrow and two downward arrows. Their signed contribution is −8 − 3 = −11 N.",
+          "The support must provide +11 N, giving +11 − 8 − 3 = 0.",
+          "Without the finger the support would be 8 N. Changing the external push changed the support while the weight stayed fixed."
+        ]
+      },
+      {
+        "title": "Check sideways forces separately",
+        "body": "Friction is a force along a contact surface that resists relative sliding or its tendency. For a box sliding right across a stationary surface, sliding friction on the box points left. Tension is a pull along a taut cord.\n\nUse right as positive for horizontal forces. The upward support and downward weight contribute no horizontal force. If a sideways sum is nonzero, the velocity changes in the direction of that sum. The box can still be moving the other way at that instant.",
+        "example": "A sliding box is pulled right with 6 N while friction acts left with 9 N. The vertical forces balance. What changes?",
+        "steps": [
+          "Draw the two horizontal arrows on the box. Keep the vertical pair on a separate line of the calculation.",
+          "Add +6 − 9 = −3 N. The net force points left.",
+          "A right-moving box initially slows. The direction of the net force describes the change in velocity."
+        ]
+      }
+    ],
+    "apply": "Draw separate diagrams for a book and a desk. Use “source on object” labels to show where the two contact forces belong. Add a downward hand force to the book and redraw the support.",
+    "mistake": "The normal force can differ from weight. It depends on the whole set of forces and whether there is vertical acceleration.",
+    "practice": [
+      {
+        "q": "Which force belongs on the free-body diagram of a cup?",
+        "why": "Only the table-on-cup arrow ends its description with the chosen object. The other two act on the table and Earth.",
+        "hint": "Read the object after “on.”",
+        "options": [
+          "Cup on table",
+          "Table on cup",
+          "Cup on Earth"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A box weighs 18 N and stays at rest as you add a downward 7 N push. Find the upward support in N, assuming no other forces.",
+        "why": "The downward forces total 25 N, so the upward force must be 25 N. Using 18 N omits the push.",
+        "hint": "Set the signed vertical total equal to zero.",
+        "answer": 25
+      },
+      {
+        "q": "A rope pulls a sled right with 13 N. Friction acts left with 5 N. Find the signed horizontal total in N. Right is positive.",
+        "why": "The total is 13 + (−5) = +8 N. Adding magnitudes would treat opposite arrows as aligned.",
+        "hint": "Assign a sign to each arrow.",
+        "answer": 8
+      },
+      {
+        "q": "A block slides left across a fixed floor. Which way does sliding friction on the block point?",
+        "why": "Friction acts along the floor and resists the block’s leftward sliding. Downward is the direction of weight.",
+        "hint": "Choose the direction that resists sliding.",
+        "options": [
+          "Down",
+          "Left",
+          "Right"
+        ],
+        "answer": 2
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A free-body diagram shows a rope pulling a crate. Where should the crate’s pull on the rope go?",
+        "why": "The crate pulls the rope. Only the rope’s diagram receives this force. The rope’s pull on the crate is a separate force.",
+        "options": [
+          "On the crate’s diagram",
+          "On a diagram of the rope",
+          "On both diagrams as the same arrow"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A parcel weighs 24 N. A hand lifts upward with 6 N while it remains at rest on a table. Find the table’s support in N.",
+        "why": "Both the hand and table support the parcel. Subtract the hand’s 6 N from 24 N to get 18 N. Adding would describe a downward push.",
+        "answer": 18
+      },
+      {
+        "q": "Which way does a horizontal floor’s normal force point on a standing person?",
+        "why": "The normal points perpendicular to the horizontal surface, away from it and into the supported person. Downward describes weight.",
+        "options": [
+          "Along the floor",
+          "Downward",
+          "Upward"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "A cart feels 4 N right, 7 N left and 2 N left. Find its signed horizontal net force in N with right positive.",
+        "why": "Count both leftward forces as negative. The total is 4 − 7 − 2 = −5 N. A positive answer would point right.",
+        "answer": -5
+      },
+      {
+        "q": "A box moves right with constant velocity. Which statement follows in a stationary classroom?",
+        "why": "Constant velocity means zero net force. Multiple forces can cancel, and motion by itself does not require a rightward net force.",
+        "options": [
+          "Its forces balance.",
+          "Its net force points right.",
+          "No forces act on it."
+        ],
+        "answer": 0
+      }
+    ],
+    "summary": "Select one object, label every force by its source, and total each axis separately. Balance means zero net force.",
+    "review": "Draw the 24 N parcel again tomorrow. Try the lifting force at 0, 6 and 12 N and explain the trend in support.",
+    "refs": [
+      [
+        "OpenStax · Common forces",
+        "https://openstax.org/books/university-physics-volume-1/pages/5-6-common-forces"
+      ],
+      [
+        "OpenStax · Drawing free-body diagrams",
+        "https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams"
+      ],
+      [
+        "OpenStax · Newton’s laws of motion",
+        "https://openstax.org/books/university-physics-volume-1/pages/5-summary"
+      ]
+    ]
+  },
+  {
+    "id": "kinetic",
+    "stage": 2,
+    "subject": "Physics",
+    "course": "Work and energy",
+    "unit": "Energy transfers",
+    "topic": "The work–energy theorem",
+    "title": "How does a push change a cart’s energy?",
+    "difficulty": "Intermediate",
+    "minutes": 18,
+    "prereqs": [
+      "forces",
+      "operation-order"
+    ],
+    "requires": "Add signed forces, interpret displacement, square numbers and use the order of operations.",
+    "goals": [
+      "Decide whether a force does positive, negative or zero work.",
+      "Connect total work to a change in kinetic energy for straight motion."
+    ],
+    "intro": "Two people push identical carts with the same force. One cart moves twice as far. To compare the energy transferred, you need the force, its direction and the displacement.",
+    "sections": [
+      {
+        "title": "Track the part of the push along the path",
+        "body": "Energy is a quantity we track when objects change or interact. Work measures energy transferred by a force acting through a displacement. Use a simple model in which the entire object moves along a straight line without turning or changing shape.\n\nFor a constant force along the motion, work equals force times distance. A force opposing the motion gives negative work. A force at a right angle to the path gives zero work because it contributes no push along the path. With no displacement, the work on the stationary object is also zero. A newton times a meter is one joule (J).",
+        "example": "A cart moves 3 m right. A person pushes right with 10 N and friction acts left with 4 N. Find the work by each force.",
+        "steps": [
+          "The push acts along the motion, so its work is 10 × 3 = 30 J.",
+          "Friction acts against the motion, giving −4 × 3 = −12 J. Weight and support are vertical and do zero work on this horizontal trip.",
+          "Add all contributions. The net work is 30 − 12 = 18 J."
+        ]
+      },
+      {
+        "title": "Measure motion energy",
+        "body": "Kinetic energy, written K, is the energy of motion. For an object of mass m in kilograms moving at an ordinary speed v in m/s, K = (1/2)mv² in joules. The small 2 means multiply the speed by itself. This formula measures the motion of the object as a whole.\n\nWhy a square? For a steady net force on a fixed mass starting from rest, reaching twice the speed takes twice the time. Average speed also doubles. Distance, the product of average speed and time, then becomes four times as large. The same force over four times the distance does four times the work.",
+        "example": "Compare a 2 kg cart at 3 m/s and at 6 m/s.",
+        "steps": [
+          "At 3 m/s, K = (1/2) × 2 × 3² = 9 J.",
+          "At 6 m/s, K = (1/2) × 2 × 6² = 36 J.",
+          "The ratio is 36 ÷ 9 = 4. Doubling speed quadrupled the energy. Reversing direction at the same speed would preserve K."
+        ]
+      },
+      {
+        "title": "Compare the first and last frames",
+        "body": "The work–energy theorem connects the two methods. Net work equals final kinetic energy minus initial kinetic energy. Combine every force’s work before using this rule. A positive sum adds motion energy. A negative sum removes it.\n\nThe change can be negative even though kinetic energy itself cannot be negative. In our model, if a proposed opposing force removes more motion energy than the object has, the object must stop before finishing the assumed one-way trip.",
+        "example": "A cart begins with 24 J of motion energy. A constant 3 N braking force opposes its motion. How far until it stops if other forces do zero work?",
+        "steps": [
+          "The final K is zero. Required net work is 0 − 24 = −24 J.",
+          "The braking force removes 3 J for each meter. Divide 24 J by 3 N to find 8 m.",
+          "Check the sign and total. The work is −3 × 8 = −24 J, leaving exactly zero."
+        ]
+      }
+    ],
+    "apply": "Sketch two motion frames of a 2 kg cart traveling at 2 m/s and then 4 m/s. Add a label showing the net work between them. Your answer should be 16 − 4 = 12 J.",
+    "mistake": "Holding a bag still can feel tiring. With no displacement, the force from your hand does zero mechanical work on the bag. Your body can still use energy internally.",
+    "practice": [
+      {
+        "q": "A steady 7 N push moves a cart 5 m in the push direction. Find its work in J.",
+        "why": "Work is 7 × 5 = 35 J. Dividing by distance would give the wrong unit.",
+        "hint": "One joule is one newton times one meter.",
+        "answer": 35
+      },
+      {
+        "q": "A force acts upward while displacement is entirely horizontal. What work does that force do?",
+        "why": "The upward force has no part along the displacement. Its size alone cannot set a nonzero work value.",
+        "hint": "Look for a push along the path.",
+        "options": [
+          "Positive",
+          "Negative",
+          "Zero"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Find the kinetic energy in J of a 4 kg cart at 3 m/s.",
+        "why": "Square the speed first. Half of 4 times 9 is 18 J. Using 3 only once would give 6.",
+        "hint": "Use half the mass times speed squared.",
+        "answer": 18
+      },
+      {
+        "q": "A cart has 10 J of motion energy. A push does 16 J and friction does −6 J. Find final K in J if no other work is done.",
+        "why": "Net work is 16 − 6 = 10 J. Add that change to the initial 10 J to obtain 20 J.",
+        "hint": "Separate the energy change from the starting value.",
+        "answer": 20
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A steady 12 N push acts on a stationary wall with zero displacement. Enter the work on the wall in J.",
+        "why": "The distance is zero, so the work on the wall is 12 × 0 = 0 J. The size of the push alone does not measure work.",
+        "answer": 0
+      },
+      {
+        "q": "Friction acts left with 6 N as a cart moves 2.5 m right. Find the signed friction work in J.",
+        "why": "The force opposes the displacement. Work is −6 × 2.5 = −15 J. A positive sign would add motion energy.",
+        "answer": -15
+      },
+      {
+        "q": "A 3 kg toy moves at 4 m/s. What is its kinetic energy in J?",
+        "why": "The speed squared is 16. Multiplying 16 by half of 3 gives 24 J. Omitting the half doubles the result.",
+        "answer": 24
+      },
+      {
+        "q": "A cart’s speed triples while its mass stays fixed. How does K change?",
+        "why": "Replacing v with 3v gives (3v)² = 9v². The square produces two factors of three.",
+        "options": [
+          "It multiplies by 3.",
+          "It multiplies by 9.",
+          "It stays fixed."
+        ],
+        "answer": 1
+      },
+      {
+        "q": "K decreases from 32 J to 8 J. Find the signed net work in J.",
+        "why": "Final minus initial gives 8 − 32 = −24 J. The final energy alone is not the work done.",
+        "answer": -24
+      }
+    ],
+    "summary": "The sign of work follows the direction of a force relative to displacement. Add all work to find the change in kinetic energy.",
+    "review": "Write a stopping calculation for a 2 kg cart at 4 m/s with 4 N of resistance. Check that 16 J of energy is removed over 4 m.",
+    "refs": [
+      [
+        "OpenStax · Work in physics",
+        "https://openstax.org/books/college-physics-2e/pages/7-1-work-the-scientific-definition"
+      ],
+      [
+        "OpenStax · Kinetic energy and the work–energy theorem",
+        "https://openstax.org/books/college-physics/pages/7-2-kinetic-energy-and-the-work-energy-theorem"
+      ]
+    ]
+  },
+  {
+    "id": "momentum",
+    "stage": 2,
+    "subject": "Physics",
+    "course": "Momentum",
+    "unit": "Changes during interactions",
+    "topic": "Impulse and total momentum",
+    "title": "Predict where two carts go after they meet",
+    "difficulty": "Intermediate",
+    "minutes": 19,
+    "prereqs": [
+      "forces",
+      "variables"
+    ],
+    "requires": "Multiply and divide signed numbers, evaluate formulas and read velocities along a line.",
+    "goals": [
+      "Use signs to calculate momentum and its change.",
+      "Predict a shared velocity after a collision when external effects are negligible."
+    ],
+    "intro": "Two carts approach one another on a straight track and latch together. One is twice as heavy. Can the lighter one still determine which way the pair moves?",
+    "sections": [
+      {
+        "title": "Give mass and motion a sign convention",
+        "body": "Momentum describes motion using both mass and velocity. For ordinary speeds, momentum p = mass × velocity. Its unit is the kilogram meter per second (kg·m/s). Set right positive. Mass stays positive, while the sign of velocity gives the sign of momentum.\n\nA system is the set of objects you choose to study together. To find its total momentum, add each object’s signed momentum. Opposite motions can cancel even when both objects are moving.",
+        "example": "A 4 kg cart travels right at 1 m/s and a 2 kg cart travels left at 3 m/s. Find the pair’s total momentum.",
+        "steps": [
+          "First cart contributes 4 × (+1) = +4 kg·m/s.",
+          "Second cart contributes 2 × (−3) = −6 kg·m/s.",
+          "The sum is −2 kg·m/s. The lighter cart has the larger momentum magnitude because it moves three times as fast."
+        ]
+      },
+      {
+        "title": "Ask what changes momentum",
+        "body": "Impulse measures the effect of a force over time. For a steady net force, multiply force by the time it acts. This gives the change in momentum, final minus initial. One newton second (N·s) equals one kg·m/s.\n\nTo see why, multiply mass by the change in velocity. For a constant net force, that velocity change is acceleration times time. Newton’s second law says mass times acceleration is net force. The same calculation therefore gives net force times time.",
+        "example": "A cart has momentum +3 kg·m/s. A steady net force of −10 N acts for 0.5 s. What happens?",
+        "steps": [
+          "Multiply −10 × 0.5 = −5 N·s. The minus sign means a leftward change.",
+          "Add the change to the starting value. Final momentum is +3 − 5 = −2 kg·m/s.",
+          "Momentum crossed zero. The cart ends moving left."
+        ]
+      },
+      {
+        "title": "Choose a boundary around both carts",
+        "body": "Internal forces act between members of a system. When carts collide, each pushes the other equally and oppositely for the same time. Their internal impulses cancel in the total. If the net impulse from outside the pair is zero, total momentum is conserved, meaning its value stays the same.\n\nWhen the carts latch, they share one final velocity. Multiply their combined mass by this velocity to recover the total momentum. To find that velocity, divide total momentum by combined mass. For carts that bounce apart, one shared velocity would be the wrong model.",
+        "example": "The 4 kg and 2 kg carts from the first example latch. Neglect outside impulse. Predict their shared velocity.",
+        "steps": [
+          "Their total remains −2 kg·m/s. Add the masses to obtain 6 kg.",
+          "Divide −2 by 6. The pair moves at −1/3 m/s, or one third of a meter per second left.",
+          "Check by multiplying 6 × (−1/3) = −2. Individual momenta can change while the sum stays fixed."
+        ]
+      }
+    ],
+    "apply": "Make a paper table for a 1 kg cart moving right at 4 m/s and a 2 kg cart moving left at 2 m/s. Show the separate momenta and the total. If they latch with no outside impulse, their shared velocity is zero.",
+    "mistake": "A zero total can hide opposite motion. A single cart can also change momentum while the pair’s total stays constant.",
+    "practice": [
+      {
+        "q": "A 5 kg cart has velocity −2 m/s. Find its signed momentum in kg·m/s.",
+        "why": "Multiply 5 by −2 to get −10 kg·m/s. Using speed alone loses direction.",
+        "hint": "Preserve the velocity sign.",
+        "answer": -10
+      },
+      {
+        "q": "A net force of 8 N acts for 0.25 s. Find the impulse in N·s.",
+        "why": "Multiply 8 by one quarter to get 2 N·s. Dividing would give a rate of change of force units.",
+        "hint": "Use the duration as a multiplier.",
+        "answer": 2
+      },
+      {
+        "q": "Two carts in a system exert opposite forces on one another. Why do their internal impulses cancel?",
+        "why": "The product of signed force and duration cancels for the two carts. The masses and speeds can differ.",
+        "hint": "Recall how impulse is computed.",
+        "options": [
+          "Their masses must match",
+          "Equal force sizes, opposite directions, equal times",
+          "Both speeds must be zero"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A pair latches with total momentum +12 kg·m/s and mass 8 kg. Neglect outside impulse. Find shared velocity in m/s.",
+        "why": "Divide the conserved 12 by the combined 8 kg to get +1.5 m/s. Multiplying would introduce a second mass factor.",
+        "hint": "What velocity times 8 gives 12?",
+        "answer": 1.5
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Choose right positive. A 3 kg cart heads left at 5 m/s. What is p in kg·m/s?",
+        "why": "Left gives a velocity of −5 m/s. The product 3 × (−5) is −15 kg·m/s.",
+        "answer": -15
+      },
+      {
+        "q": "A cart goes from −4 to +6 kg·m/s of momentum. Find the signed impulse in N·s.",
+        "why": "Subtract the initial momentum from the final one. The result is 6 − (−4) = 10 N·s. Both parts of the reversal count.",
+        "answer": 10
+      },
+      {
+        "q": "Which condition ensures a pair’s momentum stays fixed over an interval?",
+        "why": "Internal forces cancel in the total. An outside push could change the sum even for equal carts that latch.",
+        "options": [
+          "The two masses match",
+          "The carts latch",
+          "Zero net outside impulse throughout"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "A 2 kg cart at +6 m/s latches to a stationary 4 kg cart. Outside impulse is zero. Find shared velocity in m/s.",
+        "why": "Total momentum is 12 kg·m/s and total mass is 6 kg. Divide to get 2 m/s. The stationary cart adds mass.",
+        "answer": 2
+      },
+      {
+        "q": "A 6 kg cart at +1 m/s and a 2 kg cart at −4 m/s latch. Outside impulse is zero. Find shared velocity in m/s.",
+        "why": "The signed total is 6 − 8 = −2 kg·m/s. Divide by 8 kg to obtain −1/4 m/s. The lighter cart dominates here.",
+        "answer": -0.25
+      }
+    ],
+    "summary": "Use signed velocity in p = mv. Net impulse changes momentum. Internal pushes cancel in the system total.",
+    "review": "Reverse both incoming velocities in the last check. Explain why the shared direction changes but its speed stays the same.",
+    "refs": [
+      [
+        "OpenStax · Momentum, impulse and collisions",
+        "https://openstax.org/books/college-physics/pages/8-section-summary"
+      ],
+      [
+        "OpenStax · Conservation of momentum",
+        "https://openstax.org/books/college-physics/pages/8-3-conservation-of-momentum"
+      ]
+    ]
+  },
+  {
+    "id": "waves",
+    "stage": 2,
+    "subject": "Physics",
+    "course": "Waves",
+    "unit": "Repeating disturbances",
+    "topic": "Frequency and wavelength",
+    "title": "How fast does a wave travel?",
+    "difficulty": "Beginner",
+    "minutes": 17,
+    "prereqs": [
+      "units",
+      "ratios"
+    ],
+    "requires": "Divide, multiply and read metres and seconds in measurements.",
+    "goals": [
+      "Distinguish motion of the pattern from motion of one point.",
+      "Measure a cycle in space or time and calculate wave speed."
+    ],
+    "intro": "A ribbon tied to a long cord bobs up and down as a ripple moves right. Which journey would you measure to find how fast the ripple travels?",
+    "sections": [
+      {
+        "title": "Follow one point",
+        "body": "A wave carries a disturbance and can transfer energy. For a mechanical wave the material carrying the disturbance is called the medium. Think of tiny sections of a cord pulling on their neighbors. A lifted section moves the next one, and each section eventually returns toward its resting place.\n\nIn a transverse wave each section moves across the direction the pattern travels. In a longitudinal wave each section moves along the direction of travel and back. A line of spring coils can carry a traveling patch of closely spaced coils called a compression.",
+        "example": "A pulse moves left. One marked section of cord moves down and then up. Which type is it?",
+        "steps": [
+          "Draw a horizontal arrow pointing left for the pulse.",
+          "Draw a vertical double arrow at the marked section.",
+          "These directions meet at a right angle, so the pulse is transverse."
+        ]
+      },
+      {
+        "title": "Count repeats in time",
+        "body": "For a repeating wave, one full cycle brings a point back to the same position moving in the same way. The period T measures seconds per cycle. Frequency f counts cycles per second. One cycle per second is one hertz (Hz).\n\nIf N cycles take t seconds, f = N/t and T = t/N. These ratios are reciprocals, so f = 1/T. Passing through the resting position on the way up and then on the way down represents only part of a cycle.",
+        "example": "The ribbon makes 12 complete cycles in 3 seconds. How long does one cycle take?",
+        "steps": [
+          "Divide 12 cycles by 3 s to get 4 Hz.",
+          "Share those 3 s equally among 12 cycles. Each takes 3/12 s = 0.25 s.",
+          "Check by multiplying 4 cycles per second by 0.25 second per cycle. The result is 1."
+        ]
+      },
+      {
+        "title": "Count repeats in space",
+        "body": "Freeze a traveling wave in a picture. A crest is a high point. The distance between neighboring crests is the wavelength λ (lambda). The vertical distance from rest to a crest is the amplitude for a simple symmetric wave.\n\nDuring one period each crest advances one wavelength. Speed equals distance divided by time, so v = λ/T = λf. Multiplying metres per cycle by cycles per second leaves metres per second. The speed describes the moving pattern.",
+        "example": "Crests lie at 1 m, 4 m and 7 m. Two crests pass a fixed mark each second. Find the speed.",
+        "steps": [
+          "Subtract neighboring positions to find λ = 4 − 1 = 3 m. The span of 6 m covers two gaps.",
+          "The passing rate gives f = 2 Hz.",
+          "Multiply 3 m × 2 per second to get 6 m/s."
+        ]
+      }
+    ],
+    "apply": "Draw five evenly spaced peaks on graph paper, one every 2 cm. Draw the next frame half a second later with each peak shifted 1 cm right. Track one peak and predict when the pattern first matches the initial drawing away from the edges.",
+    "mistake": "Five peaks mark four intervening wavelengths. Count intervals between corresponding points before dividing the full distance.",
+    "practice": [
+      {
+        "q": "A row of coils carries a compression to the right. Coils move left and right. Which type?",
+        "why": "Coils move along the same line as the disturbance. Sideways motion across that line would be transverse.",
+        "hint": "Compare the two lines of motion.",
+        "options": [
+          "Transverse",
+          "Longitudinal",
+          "No wave"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A point completes 18 cycles in 6 seconds. Find frequency in Hz.",
+        "why": "Frequency counts cycles per second. Divide 18 by 6 to get 3 Hz. The reverse ratio gives seconds per cycle.",
+        "hint": "Place cycles above seconds.",
+        "answer": 3
+      },
+      {
+        "q": "Find the period in seconds for a 5 Hz wave.",
+        "why": "Five cycles share a second. Each takes 1/5 s or 0.2 s. Five seconds per cycle would be much slower.",
+        "hint": "Divide a second into equal parts.",
+        "answer": 0.2
+      },
+      {
+        "q": "Four consecutive crests span 12 m from first to last. Find the wavelength in metres.",
+        "why": "Four crests enclose three equal gaps. The distance across one gap is 12/3 = 4 m.",
+        "hint": "Sketch four peaks and mark the gaps.",
+        "answer": 4
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A cord carries a transverse wave to the right. How can a marked section move?",
+        "why": "Up and down is across the direction of travel. Back and forth along the cord would describe a longitudinal wave.",
+        "options": [
+          "Only right",
+          "Left and right",
+          "Up and down"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "A sensor records 21 full cycles in 7 seconds. Find the period in seconds. Enter an exact fraction.",
+        "why": "Divide elapsed time by cycles. The answer is 7/21 = 1/3 s. Three is the frequency in Hz.",
+        "answer": 0.3333333333333333
+      },
+      {
+        "q": "Neighboring crests are 0.5 m apart and 8 pass each second. Find speed in m/s.",
+        "why": "Each cycle advances 0.5 m. Eight cycles advance 4 m in a second. Dividing would mix up frequency and period.",
+        "answer": 4
+      },
+      {
+        "q": "A wave travels at 15 m/s with frequency 5 Hz. How long is one wavelength in metres?",
+        "why": "Five wavelengths span 15 m. Divide speed by frequency to get 3 m. Multiplying would count the cycles twice.",
+        "answer": 3
+      },
+      {
+        "q": "A wave keeps the same speed while its frequency doubles. What happens to its wavelength?",
+        "why": "Speed equals wavelength times frequency. Doubling one factor requires halving the other for a constant product.",
+        "options": [
+          "It halves",
+          "It doubles",
+          "It stays fixed"
+        ],
+        "answer": 0
+      }
+    ],
+    "summary": "The period measures one repeat in time. Wavelength measures one repeat in space. A traveling pattern covers one wavelength per period.",
+    "review": "Draw two neighboring crests and label wavelength and amplitude. Explain why knowing the period alone cannot give you a speed.",
+    "refs": [
+      [
+        "OpenStax · Traveling waves",
+        "https://openstax.org/books/university-physics-volume-1/pages/16-summary"
+      ]
+    ]
+  },
+  {
+    "id": "mirrors",
+    "stage": 2,
+    "subject": "Physics",
+    "course": "Optics",
+    "unit": "Reflection",
+    "topic": "Plane mirrors",
+    "title": "Trace a reflection in a flat mirror",
+    "difficulty": "Beginner",
+    "minutes": 15,
+    "prereqs": [
+      "measure-shapes"
+    ],
+    "requires": "Measure lengths, subtract angles and recognize a right angle of 90 degrees.",
+    "goals": [
+      "Measure angles from a perpendicular line.",
+      "Construct the location of an image behind a flat mirror."
+    ],
+    "intro": "A mirror across a narrow hallway makes the space seem twice as deep. A simple pencil sketch can explain where the extra space appears.",
+    "sections": [
+      {
+        "title": "Start where light arrives",
+        "body": "A ray is an arrow that models the direction light travels. An incident ray arrives at a surface and a reflected ray leaves it. For a smooth flat surface, draw a line perpendicular to the mirror exactly where the ray meets it. This reference line is called the normal.\n\nThe incident angle is the smaller angle between the incoming line and the normal. Because the normal and surface make a right angle, the angle measured from the surface and the incident angle add to 90°.",
+        "example": "A ray arrives 20° above a horizontal mirror. What is its incident angle?",
+        "steps": [
+          "Draw a vertical normal at the point of contact.",
+          "Split the 90° corner into the 20° angle and the unknown angle.",
+          "Subtract 20° from 90° to find 70° from the normal."
+        ]
+      },
+      {
+        "title": "Draw the outgoing ray",
+        "body": "The law of reflection says that the reflected angle equals the incident angle. The two rays and normal lie in one plane, which you can represent with your page. Place the outgoing ray on the other side of the normal in front of the mirror. Draw its arrow pointing away from the surface.\n\nThe angle between the two ray segments at the mirror is the sum of the two angles from the normal. A ray arriving straight along the normal returns along its original path.",
+        "example": "The incoming segment lies 32° left of the normal. What angle separates the incoming and outgoing segments?",
+        "steps": [
+          "Mark the reflected ray 32° to the right of the normal.",
+          "Read across the normal to include both angles.",
+          "The segments enclose 32° + 32° = 64°."
+        ]
+      },
+      {
+        "title": "Locate a virtual image",
+        "body": "Light from one point spreads in many directions. When some of those rays reflect into your eyes, their paths appear to lead back to a point behind the mirror. Extend the reflected lines backward with a dashed pencil line. These extensions meet at the virtual image. Actual reflected light stays on the front side.\n\nA plane mirror has a flat surface. Each image point sits the same perpendicular distance behind this surface as the object point sits in front. Equal reflection angles make the construction symmetric. This preserves the height of the object.",
+        "example": "A sticker stands 15 cm in front of a plane mirror. Where does it appear relative to the sticker itself?",
+        "steps": [
+          "Draw a perpendicular line from the sticker to the mirror, 15 cm long.",
+          "Extend that line another 15 cm behind the mirror to mark the image.",
+          "Sticker and image are 15 + 15 = 30 cm apart."
+        ]
+      }
+    ],
+    "apply": "Draw a mirror line and two points in front representing a lamp and an eye. Reflect the lamp point behind the line. Join the eye to this image with a ruler. Mark where that line crosses the mirror and draw the actual path from lamp to crossing to eye. Check both angles at the crossing.",
+    "mistake": "A 10° angle with the mirror surface gives an 80° angle with its normal. Mark the reference line beside each angle before using the reflection rule.",
+    "practice": [
+      {
+        "q": "Where should the normal cross the mirror?",
+        "why": "The ray and normal must share the same point on the mirror to define the incident angle.",
+        "hint": "Locate the point of reflection.",
+        "options": [
+          "Always at the middle",
+          "Where the ray hits",
+          "At the eye"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A ray meets a surface at 35° to the surface. Find its incident angle in degrees.",
+        "why": "The surface and normal form 90°. The remaining angle is 90° − 35° = 55°.",
+        "hint": "Split a right angle.",
+        "answer": 55
+      },
+      {
+        "q": "An incident angle is 23°. Find the reflected angle from the normal in degrees.",
+        "why": "Both angles use the same reference. The reflected angle is 23°. The 67° complement uses the surface.",
+        "hint": "Use equal angles about the normal.",
+        "answer": 23
+      },
+      {
+        "q": "An object stands 8 cm from a plane mirror. Find the object-to-image separation in cm.",
+        "why": "Count 8 cm in front plus 8 cm behind. Eight alone measures only one side.",
+        "hint": "Draw the mirror halfway between the two points.",
+        "answer": 16
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A ray reaches a plane mirror along its normal. Find its reflected angle in degrees.",
+        "why": "The incident angle is zero because the ray lies on the normal. It returns along that line, so its reflected angle is zero too.",
+        "answer": 0
+      },
+      {
+        "q": "A ray arrives at 12° to the surface. Find its reflected angle from the normal in degrees.",
+        "why": "Change reference first. The incident angle is 90° − 12° = 78°. Reflection preserves the 78° angle.",
+        "answer": 78
+      },
+      {
+        "q": "An incoming segment lies 41° from the normal. How many degrees separate the two ray segments at the mirror?",
+        "why": "Each side contributes 41°. Their sum is 82°. A single 41° measures only half the opening.",
+        "answer": 82
+      },
+      {
+        "q": "An object and its plane mirror image are 26 cm apart. How many cm behind the mirror is the image?",
+        "why": "The mirror lies halfway between them, so each half spans 13 cm. The full 26 cm crosses the mirror line.",
+        "answer": 13
+      },
+      {
+        "q": "What meets at the virtual image?",
+        "why": "The outgoing light reaches the observer. Only the constructed lines extend behind the mirror to locate the image.",
+        "options": [
+          "Actual reflected rays behind the mirror",
+          "Backward extensions of reflected rays",
+          "All the incoming rays on the mirror"
+        ],
+        "answer": 1
+      }
+    ],
+    "summary": "Use equal angles from the normal. Place a virtual image at the matching perpendicular distance behind the mirror.",
+    "review": "Sketch a ray at 25° to the mirror. Label both angles from the normal, then mark the actual path with arrows and its extension with dashes.",
+    "refs": [
+      [
+        "OpenStax · The law of reflection",
+        "https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection"
+      ],
+      [
+        "OpenStax · Images formed by plane mirrors",
+        "https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors"
+      ]
+    ]
+  },
+  {
+    "id": "matter",
+    "stage": 2,
+    "subject": "Chemistry",
+    "course": "Matter",
+    "unit": "How chemists classify samples",
+    "topic": "Composition and physical state",
+    "title": "What changes when ice melts?",
+    "difficulty": "Beginner",
+    "minutes": 15,
+    "prereqs": [
+      "observations"
+    ],
+    "requires": "Describe what you observe separately from what you infer.",
+    "goals": [
+      "Distinguish a change in state from a change in composition.",
+      "Use particle descriptions to classify elements, compounds and mixtures."
+    ],
+    "intro": "Two clear liquids can look identical even if one contains salt. An ice cube and a puddle can look different and consist of exactly the same substance. What evidence would help us tell?",
+    "sections": [
+      {
+        "title": "State describes the arrangement",
+        "body": "Matter has mass and occupies space. Think of it as made of tiny particles. In an ordinary solid, neighboring particles keep about the same positions while vibrating. A solid keeps its shape and volume. In a liquid, particles stay close and can move past one another. The liquid keeps about the same volume and takes the shape of its container. A gas spreads throughout the available space.\n\nMelting turns a solid into a liquid. This is a physical change because the chemical identity of each substance stays the same. A chemical change produces a different substance.",
+        "example": "A drawing shows identical water particles arranged in fixed rows, then moving past one another while remaining close. What changed?",
+        "steps": [
+          "Fixed positions suggest solid water, or ice.",
+          "The moving, closely packed particles describe liquid water.",
+          "The particles still represent water. The change is melting, a physical change."
+        ]
+      },
+      {
+        "title": "Identify the ingredients",
+        "body": "An atom is a tiny building block of matter. An element contains a single kind of atom. Chemists give elements symbols such as H for hydrogen and O for oxygen. A molecule is a distinct group of atoms held together by chemical bonds, the attractions that join them.\n\nA pure substance has a fixed chemical composition. It may be an element or a compound. A compound has two or more elements chemically joined in fixed proportions. The small lowered number after a symbol counts atoms of that kind in a molecule. With no number, count one.",
+        "example": "Compare a pure sample of oxygen molecules O₂ with a pure sample of water molecules H₂O.",
+        "steps": [
+          "Every O₂ molecule has two atoms, both oxygen. One kind of atom makes this an element.",
+          "H₂O has two hydrogen atoms joined to one oxygen atom. Two kinds of atoms make this a compound.",
+          "Each sample contains one type of molecule, so both samples are pure substances."
+        ]
+      },
+      {
+        "title": "Ask whether composition varies",
+        "body": "A mixture combines substances whose relative amounts can vary. In a homogeneous mixture, the composition is uniform across ordinary small samples. Sugar fully dissolved and evenly distributed in water gives a homogeneous mixture. A heterogeneous mixture has regions with different compositions, like sand mixed with pebbles.\n\nA uniform appearance alone cannot prove purity. Water and a sugar solution may both look clear. You need information about the ingredients. Seeing two physical states also leaves composition open. Pure water can exist as liquid and ice together.",
+        "example": "A sealed drawing contains O₂ and another kind of molecule, N₂, evenly spread as gases. How should you classify it?",
+        "steps": [
+          "Read N as nitrogen. Each molecule contains just one kind of atom.",
+          "The drawing contains both molecule types, which remain separate. It represents a mixture of two elements.",
+          "The gases are distributed evenly, so the mixture is homogeneous."
+        ]
+      }
+    ],
+    "apply": "Make three particle diagrams using two colors. Draw only identical pairs of one color, only identical pairs with both colors, and a mixture of both kinds of pairs. Label each sample and explain how the joined dots affected your choice.",
+    "mistake": "Counting particles in a group cannot by itself distinguish an element from a compound. Check how many kinds of atoms are joined.",
+    "practice": [
+      {
+        "q": "A sample keeps its volume but flows to match the shape of a cup. Which state fits?",
+        "why": "A liquid flows and keeps its volume. A gas would spread throughout the available space. A solid holds its own shape.",
+        "hint": "Compare both volume and shape.",
+        "options": [
+          "Solid",
+          "Gas",
+          "Liquid"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "All particles are O₂. How many kinds of atoms are present?",
+        "why": "Both atoms in each pair are oxygen. The 2 counts atoms per molecule, so only one kind is present.",
+        "hint": "Count different element symbols.",
+        "answer": 1
+      },
+      {
+        "q": "Every molecule has one carbon atom joined to two oxygen atoms. What is the sample?",
+        "why": "All molecules are identical and two elements are joined in fixed proportions. A mixture would contain more than one substance.",
+        "hint": "Check the kinds of atoms and the kinds of molecules separately.",
+        "options": [
+          "Pure element",
+          "Pure compound",
+          "Mixture"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A sample contains distinct layers of oil and water. How should you classify it?",
+        "why": "Two substances occupy different regions. A uniform mixture would have the same composition throughout.",
+        "hint": "Compare a portion taken from each layer.",
+        "options": [
+          "Heterogeneous mixture",
+          "Homogeneous mixture",
+          "Pure compound"
+        ],
+        "answer": 0
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Particles spread throughout every part of a larger closed container. Which state does this describe?",
+        "why": "Gas expands into the available space. A liquid could spread across the bottom while keeping nearly the same volume.",
+        "options": [
+          "Liquid",
+          "Gas",
+          "Solid"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Pure ice and pure liquid water occupy the same cup. What do they form?",
+        "why": "Every molecule remains H₂O in both regions. The state changes while the composition stays fixed.",
+        "options": [
+          "Two elements",
+          "Two compounds",
+          "One substance in two states"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "All molecules in a sample are N₂. Which classification fits?",
+        "why": "The two atoms are both nitrogen. A compound requires more than one element.",
+        "options": [
+          "Element",
+          "Compound",
+          "Mixture"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Sugar is fully dissolved and evenly distributed in water. What do you have?",
+        "why": "Two ingredients remain present and the composition is uniform. Transparency does not establish purity.",
+        "options": [
+          "Pure substance",
+          "Homogeneous mixture",
+          "Heterogeneous mixture"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which observation directly establishes a chemical change?",
+        "why": "A chemical change alters identity. Melting changes the state and crushing changes the size.",
+        "options": [
+          "A different substance formed",
+          "The sample melted",
+          "The sample was crushed"
+        ],
+        "answer": 0
+      }
+    ],
+    "summary": "State describes how particles are arranged and move. Composition tells us which substances are present and how their atoms are joined.",
+    "review": "Sketch the same six water molecules as a solid and a gas. Then add two oxygen molecules to the gas and explain which classification changes.",
+    "refs": [
+      [
+        "OpenStax · Phases and classification of matter",
+        "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter"
+      ],
+      [
+        "OpenStax · Physical and chemical properties",
+        "https://openstax.org/books/chemistry-atoms-first/pages/1-3-physical-and-chemical-properties"
+      ]
+    ]
+  },
+  {
+    "id": "atoms",
+    "stage": 2,
+    "subject": "Chemistry",
+    "course": "Atomic structure",
+    "unit": "Counting particles",
+    "topic": "Elements, isotopes and ions",
+    "title": "Read an atom’s identity and charge",
+    "difficulty": "Beginner",
+    "minutes": 18,
+    "prereqs": [
+      "matter",
+      "negative-numbers"
+    ],
+    "requires": "Recognize element symbols and subtract signed whole numbers.",
+    "goals": [
+      "Recover particle counts from atomic number and mass number.",
+      "Explain how changes in neutrons and electrons affect the label of an atom."
+    ],
+    "intro": "Two carbon atoms can have different masses. A sodium atom can lose an electron and still be sodium. Which count decides the name of the element?",
+    "sections": [
+      {
+        "title": "Find the nucleus",
+        "body": "A tiny central nucleus contains protons with positive charge and, in most atoms, neutrons with zero charge. Electrons occupy the space around the nucleus. Each electron carries a negative charge equal in size to the positive charge of a proton.\n\nAtomic number Z counts protons and identifies the element. For example, every carbon nucleus has six protons. Every nucleus with seven protons belongs to nitrogen. In a neutral atom, the positive and negative charges cancel, so electron count equals proton count.",
+        "example": "A neutral oxygen atom has atomic number 8. How many protons and electrons does it have?",
+        "steps": [
+          "The atomic number directly gives 8 protons.",
+          "Eight positive charges need eight negative charges to cancel.",
+          "The neutral atom therefore has 8 electrons. The neutron count still needs more information."
+        ]
+      },
+      {
+        "title": "Use the mass number",
+        "body": "Mass number A counts protons plus neutrons in one nucleus. Nearly all the mass of an atom is concentrated there. Subtract the known proton count from the total to find neutrons, N = A − Z. The number after the element name in carbon-14 is its mass number.\n\nIsotopes are atoms of one element with different neutron counts. The decimal atomic mass you may see on a periodic table usually reflects a weighted average over isotopes. Use the whole mass number supplied for the individual atom when counting neutrons.",
+        "example": "Compare carbon-12 and carbon-14. How many neutrons are in each?",
+        "steps": [
+          "Carbon always has 6 protons.",
+          "Carbon-12 has 12 − 6 = 6 neutrons. Carbon-14 has 14 − 6 = 8.",
+          "The second nucleus has two more neutrons. Both still have six protons, so these are isotopes of carbon."
+        ]
+      },
+      {
+        "title": "Account for missing or extra electrons",
+        "body": "An ion is a particle with a net electric charge. For a single atom, calculate charge in elementary charge units with Q = protons − electrons. Neutral neutrons contribute zero. Removing a negatively charged electron increases Q by one. Adding an electron decreases Q by one.\n\nA raised sign shows an ion’s charge. Na⁺ means +1, while O²⁻ means −2. To recover an electron count, rearrange the subtraction as electrons = protons − Q. Check the sign by asking which type of charge must be more numerous.",
+        "example": "An oxygen-16 ion has 8 protons and charge −2. Find all three counts.",
+        "steps": [
+          "Protons = 8. Neutrons = 16 − 8 = 8.",
+          "Electrons = 8 − (−2) = 10. A negative ion needs extra electrons.",
+          "Check by adding charges. Eight positives and ten negatives leave two negatives, as required."
+        ]
+      }
+    ],
+    "apply": "Create a paper inventory with columns for protons, neutrons, electrons, mass number and charge. Fill a row for neutral carbon-12. Copy it twice, adding one neutron in the second row and removing one electron in the third. Circle only the entries that change.",
+    "mistake": "A positive ion has lost negative charge. Adding an electron would make the net charge more negative. Keep the proton count fixed for a given element.",
+    "practice": [
+      {
+        "q": "A neutral atom has 11 protons. How many electrons does it have?",
+        "why": "Neutrality requires the same count of positive and negative charges. Eleven electrons cancel 11 protons.",
+        "hint": "Pair each proton with an electron.",
+        "answer": 11
+      },
+      {
+        "q": "A nucleus has mass number 23 and atomic number 11. How many neutrons does it hold?",
+        "why": "The 23 includes 11 protons. Removing their count leaves 12 neutrons. Adding would count protons twice.",
+        "hint": "Subtract the known part from the total.",
+        "answer": 12
+      },
+      {
+        "q": "A particle has 12 protons and 10 electrons. Give its signed charge in elementary units.",
+        "why": "Subtract negatives from positives by counting 12 − 10 = 2. Two unmatched positives give charge +2.",
+        "hint": "Each electron cancels one proton’s charge.",
+        "answer": 2
+      },
+      {
+        "q": "Which change produces a different isotope of the same element?",
+        "why": "A neutron changes the mass number and preserves atomic number. A proton changes the element and an electron changes its charge.",
+        "hint": "Keep proton count fixed and change the nucleus.",
+        "options": [
+          "Add a proton",
+          "Add a neutron",
+          "Remove an electron"
+        ],
+        "answer": 1
+      }
+    ],
+    "quiz": [
+      {
+        "q": "An atom has 9 protons, 10 neutrons and 9 electrons. Find its mass number.",
+        "why": "Only particles in the nucleus count. Add 9 protons and 10 neutrons to get 19. Electrons contribute to charge.",
+        "answer": 19
+      },
+      {
+        "q": "A chlorine-37 nucleus has atomic number 17. How many neutrons are present?",
+        "why": "The 37 counts all nuclear particles. Subtract 17 protons to leave 20 neutrons.",
+        "answer": 20
+      },
+      {
+        "q": "An ion has 13 protons and charge +3. Find its electron count.",
+        "why": "Three positive charges remain unmatched. The electron count is 13 − 3 = 10. Adding three would give a negative ion.",
+        "answer": 10
+      },
+      {
+        "q": "A particle has 9 protons, 10 neutrons and 10 electrons. Give its signed charge in elementary units.",
+        "why": "Compute 9 − 10 = −1. One extra electron supplies the negative sign. The ten neutrons add zero charge.",
+        "answer": -1
+      },
+      {
+        "q": "Two nuclei each contain 8 protons. One has 8 neutrons, the other 10. Which description follows?",
+        "why": "Matching proton counts fix the element. Different neutron counts give different mass numbers and therefore different isotopes.",
+        "options": [
+          "Different elements",
+          "Identical nuclei",
+          "Different isotopes of one element"
+        ],
+        "answer": 2
+      }
+    ],
+    "summary": "Atomic number counts protons. Mass number counts protons plus neutrons. Charge compares protons and electrons.",
+    "review": "Write the three counts for oxygen-16 with charge −2. Then predict which count changes in neutral oxygen-18 and check both mass and charge.",
+    "refs": [
+      [
+        "OpenStax · Atomic structure and symbolism",
+        "https://openstax.org/books/chemistry/pages/2-3-atomic-structure-and-symbolism"
+      ],
+      [
+        "OpenStax · Periodic table",
+        "https://openstax.org/books/chemistry-2e/pages/a-the-periodic-table"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,1145 @@
+[
+  {
+    "id": "common-factors",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Pre-Algebra",
+    "unit": "Structure of whole numbers",
+    "topic": "Greatest common factor",
+    "title": "How many identical kits can we make?",
+    "minutes": 16,
+    "difficulty": "Beginner",
+    "prereqs": [
+      "multiply-divide"
+    ],
+    "requires": "Multiply and divide positive whole numbers and recognize remainders.",
+    "goals": [
+      "List all positive factors using pairs.",
+      "Find the greatest common factor by comparing lists.",
+      "Tell the number of groups from the size of each group."
+    ],
+    "intro": "The art room has 18 blue tiles and 30 gold tiles. Every team needs the same number of each color. How many teams can get a kit if every tile must be used?",
+    "sections": [
+      {
+        "title": "Make a list that you can trust",
+        "body": "A positive factor of a whole number divides it evenly. Every factor comes with a partner because division with no remainder gives a multiplication fact. If 15 ÷ 3 = 5, then 3 × 5 = 15. Both 3 and 5 are factors.\n\nTest possible smaller partners in order starting with 1. Once your trial number times itself exceeds the target, any remaining partner would have to be smaller, so you would have tested it already.",
+        "example": "Find every positive factor of 16.",
+        "steps": [
+          "Write 1 × 16 and 2 × 8. Three leaves a remainder of 1.",
+          "Four pairs with itself. Five times five would be too large for 5 to be a smaller partner.",
+          "Read both sides of the pairs. The distinct factors are 1, 2, 4, 8 and 16. Count 4 once."
+        ]
+      },
+      {
+        "title": "Find the overlap",
+        "body": "A common factor divides every number on the list. The greatest common factor, or GCF, is the largest of those shared values. The number 1 always works for positive whole numbers. Sometimes it is the only one that does.",
+        "example": "Which factors do 18 and 30 share?",
+        "steps": [
+          "18 has pairs 1 × 18, 2 × 9 and 3 × 6. Its factors are 1, 2, 3, 6, 9, 18.",
+          "30 has pairs 1 × 30, 2 × 15, 3 × 10 and 5 × 6. Its factors are 1, 2, 3, 5, 6, 10, 15, 30.",
+          "The shared list is 1, 2, 3, 6. Its largest member is 6."
+        ]
+      },
+      {
+        "title": "Return to the question",
+        "body": "Think of the number of kits as a possible divisor. Each color must divide evenly among that many kits. Every common factor gives a possible plan, so choosing the greatest one gives the maximum number of kits. Divide each supply by that number to get the contents.",
+        "example": "Compare plans for three teams and six teams.",
+        "steps": [
+          "Three teams each get 18 ÷ 3 = 6 blue and 30 ÷ 3 = 10 gold.",
+          "Six teams each get 18 ÷ 6 = 3 blue and 30 ÷ 6 = 5 gold. No larger common factor exists.",
+          "Check the totals. Six copies of a kit give 6 × 3 = 18 blue and 6 × 5 = 30 gold."
+        ]
+      }
+    ],
+    "apply": "Design identical welcome packs with 20 pencils and 28 stickers. Draw the maximum number of packs, label each and check your totals by multiplication.",
+    "mistake": "A large divisor can still fail. Nine divides 18, but 30 ÷ 9 leaves three tiles. A candidate number of kits must work for each color separately.",
+    "practice": [
+      {
+        "q": "Which pair belongs in a factor list for 24?",
+        "why": "Only 3 × 8 gives 24. The other products are 20 and 26.",
+        "answer": 1,
+        "options": [
+          "4 and 5",
+          "3 and 8",
+          "2 and 13"
+        ],
+        "hint": "Multiply each pair and compare the product with 24."
+      },
+      {
+        "q": "How many distinct positive factors does 9 have?",
+        "why": "The pairs 1 × 9 and 3 × 3 supply 1, 3 and 9. The repeated 3 counts once.",
+        "answer": 3,
+        "hint": "Use factor pairs. Look carefully at the square pair."
+      },
+      {
+        "q": "Find the GCF of 12 and 20.",
+        "why": "12 has factors 1, 2, 3, 4, 6, 12. Among them 1, 2 and 4 divide 20, so 4 wins.",
+        "answer": 4,
+        "hint": "Start with the factors of 12."
+      },
+      {
+        "q": "Twenty pencils and 28 stickers fill four equal packs. How many stickers per pack?",
+        "why": "Use the sticker count. The quotient 28 ÷ 4 = 7 counts stickers per pack. Five would count pencils.",
+        "answer": 7,
+        "hint": "Divide the matching supply by the number of packs."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which number divides both 14 and 21 evenly?",
+        "why": "14 = 2 × 7 and 21 = 3 × 7. The 2 and 3 each work for just one supply.",
+        "answer": 2,
+        "options": [
+          "2",
+          "3",
+          "7"
+        ]
+      },
+      {
+        "q": "How many distinct positive factors does 25 have?",
+        "why": "The pairs 1 × 25 and 5 × 5 supply three distinct values, 1, 5 and 25.",
+        "answer": 3
+      },
+      {
+        "q": "What is the GCF of 8 and 15?",
+        "why": "The factors of 8 are 1, 2, 4 and 8. Of these only 1 divides 15. A shared factor of 1 still counts.",
+        "answer": 1
+      },
+      {
+        "q": "What is the maximum number of identical packs using all 24 pins and 36 labels?",
+        "why": "The shared factors are 1, 2, 3, 4, 6 and 12. Each of 12 packs holds two pins and three labels.",
+        "answer": 12
+      },
+      {
+        "q": "A team shares 42 beads and 30 ribbons among six equal kits. How many total items go into each kit?",
+        "why": "42 ÷ 6 = 7 beads and 30 ÷ 6 = 5 ribbons. Add them to count all 12 items in one kit. Six counts kits.",
+        "answer": 12
+      }
+    ],
+    "summary": "Factor pairs reveal possible group counts. The greatest shared factor maximizes the number of identical groups. Dividing the supplies then tells you what goes inside.",
+    "review": "Tomorrow try 16 cards and 24 envelopes. Explain why six packs fail and why eight packs work.",
+    "refs": [
+      [
+        "Burzynski and Ellis · The greatest common factor",
+        "https://math.libretexts.org/Bookshelves/PreAlgebra/Fundamentals_of_Mathematics_%28Burzynski_and_Ellis%29/03%3A_Exponents_Roots_and_Factorization_of_Whole_Numbers/3.04%3A_The_Greatest_Common_Factor"
+      ]
+    ]
+  },
+  {
+    "id": "slope",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Algebra I",
+    "unit": "Linear relationships",
+    "topic": "Slope and rate of change",
+    "title": "How steep is a straight line?",
+    "minutes": 18,
+    "difficulty": "Beginner",
+    "prereqs": [
+      "negative-numbers",
+      "ratios",
+      "variables"
+    ],
+    "requires": "Subtract signed numbers, divide fractions and read a variable as a quantity.",
+    "goals": [
+      "Measure horizontal and vertical change in a consistent direction.",
+      "Compute and interpret a signed slope with units.",
+      "Distinguish a flat line from a vertical one."
+    ],
+    "intro": "A tank holds 20 liters at minute 2 and 8 liters at minute 6. What would a straight line between those readings tell you about the water lost each minute?",
+    "sections": [
+      {
+        "title": "Two coordinates locate a point",
+        "body": "On a coordinate grid, the horizontal axis measures x and the vertical axis measures y. A point written (x, y) gives the horizontal reading first. Positive movement goes right or up. For each coordinate, change means end value minus start value. The symbol Δ, read “delta,” stands for a change.\n\nPicture a right-angled path between two points. The signed horizontal step is the run, Δx. The signed vertical step is the rise, Δy. A downward step has a negative rise.",
+        "example": "Find both steps from (−2, 5) to (4, 2).",
+        "steps": [
+          "Start at x = −2. Moving right to 4 gives a run of 4 − (−2) = 6.",
+          "Start at y = 5. Moving down to 2 gives a rise of 2 − 5 = −3.",
+          "Check the endpoint by adding each step. The result is (−2 + 6, 5 − 3) = (4, 2)."
+        ]
+      },
+      {
+        "title": "Turn the rise into a rate",
+        "body": "Slope, often written m, measures the change in y per unit increase in x. Divide the rise by the run to get m = Δy / Δx. On a straight line, doubling the run doubles the rise because the little right triangles have the same angles and shape. The ratio stays constant. Reversing both steps changes both signs and gives the same quotient.",
+        "example": "Find the signed rate for the tank readings (2, 20) and (6, 8).",
+        "steps": [
+          "The volume changes by 8 − 20 = −12 liters over 6 − 2 = 4 minutes.",
+          "The slope is −12 ÷ 4 = −3 liters per minute. The minus sign means the level falls.",
+          "Moving in reverse gives 12 ÷ (−4) = −3 again. With only two readings this is an average. Steady loss between readings would be an extra assumption."
+        ]
+      },
+      {
+        "title": "Zero on top or zero below",
+        "body": "A horizontal line has no vertical change. Its slope is zero because zero divided by a nonzero number gives zero. A vertical line has no horizontal change. Its slope is undefined because dividing by zero cannot give a valid rate.",
+        "example": "Compare the lines from A = (1, 4) to B = (7, 4) and from A to C = (1, 9).",
+        "steps": [
+          "From A to B the slope is (4 − 4) / (7 − 1) = 0 / 6 = 0.",
+          "From A to C the slope calculation would give 5 / 0.",
+          "No number multiplied by zero produces 5. The second slope is undefined."
+        ]
+      }
+    ],
+    "apply": "Use a short audio clip with a time display. Plot elapsed seconds against seconds remaining at two moments during normal playback. Label both axes and explain the sign of your slope.",
+    "mistake": "Swapping only the numerator’s order changes the sign. Name the start and end points and use end minus start in both places.",
+    "practice": [
+      {
+        "q": "From (1, 9) to (5, 3), what is the signed rise?",
+        "why": "Rise uses y, so 3 − 9 = −6. The horizontal change is 4.",
+        "answer": -6,
+        "hint": "Use only the second coordinate in each pair."
+      },
+      {
+        "q": "Find the slope from (1, 9) to (5, 3).",
+        "why": "The rise is −6 over a run of 4. Dividing gives −6/4 = −1.5.",
+        "answer": -1.5,
+        "hint": "Use the signed rise above and a run of 5 − 1."
+      },
+      {
+        "q": "A line through (−3, −1) and (1, 1) has what slope?",
+        "why": "The rise is 1 − (−1) = 2. Run is 1 − (−3) = 4. Dividing 2 by 4 gives 1/2.",
+        "answer": 0.5,
+        "hint": "A subtraction of a negative adds its opposite."
+      },
+      {
+        "q": "What does a slope of +4 pages per day mean on a straight-line chart of total pages read?",
+        "why": "The vertical page count rises by four per one day. The inverse units reverse the comparison and the total depends on time.",
+        "answer": 1,
+        "options": [
+          "Four days per page",
+          "The total page count rises by four each day",
+          "Four pages in total"
+        ],
+        "hint": "Read the units from numerator to denominator."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "What is the signed run from (−5, 1) to (2, 4)?",
+        "why": "Subtract the starting x from the ending x. The result is 2 − (−5) = 7. Three is the rise.",
+        "answer": 7
+      },
+      {
+        "q": "Calculate the slope from (2, 4) to (6, 14).",
+        "why": "Rise = 14 − 4 = 10 and run = 6 − 2 = 4. The rate is 10/4 = 5/2.",
+        "answer": 2.5
+      },
+      {
+        "q": "The charge display drops from 45 units at hour 1 to 27 at hour 4. What is its signed average change per hour?",
+        "why": "There are three hours between the readings. Divide 27 − 45 = −18 by 3 for −6 units per hour.",
+        "answer": -6
+      },
+      {
+        "q": "What is the slope between (0, −2) and (4, −2)?",
+        "why": "The rise is zero and the run is 4. A horizontal line has slope 0/4 = 0.",
+        "answer": 0
+      },
+      {
+        "q": "Which two points give an undefined slope?",
+        "why": "Equal x values mean zero run. The second pair has zero rise and the third has a run of 2.",
+        "answer": 0,
+        "options": [
+          "(3, 1) and (3, 7)",
+          "(1, 3) and (7, 3)",
+          "(1, 3) and (3, 7)"
+        ]
+      }
+    ],
+    "summary": "Slope tells how much y changes for each unit of x. Use the same direction for both differences, keep units and check the run before dividing.",
+    "review": "Sketch a rising line, a falling line, a horizontal line and a vertical line. Choose two points on each and justify each result by division.",
+    "refs": [
+      [
+        "OpenStax · Linear functions",
+        "https://math.libretexts.org/Bookshelves/Precalculus/Precalculus_2e_%28OpenStax%29/02%3A_Linear_Functions/2.02%3A_Linear_Functions"
+      ]
+    ]
+  },
+  {
+    "id": "vertex-form",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Algebra II",
+    "unit": "Quadratic functions",
+    "topic": "Vertex form",
+    "title": "Find the turning point of a parabola",
+    "minutes": 20,
+    "difficulty": "Intermediate",
+    "prereqs": [
+      "variables",
+      "negative-numbers"
+    ],
+    "requires": "Substitute values in expressions and multiply signed numbers. Squaring a number means multiplying it by itself.",
+    "goals": [
+      "Identify the vertex of a quadratic in vertex form.",
+      "Explain how a square creates symmetry.",
+      "Determine the greatest or least output of a quadratic model."
+    ],
+    "intro": "A designer draws an arch with the rule y = 9 − (x − 3)². Where should the tallest support go? You can answer without drawing every point.",
+    "sections": [
+      {
+        "title": "Read a rule as a machine",
+        "body": "A function gives one output for each allowed input. The notation f(x) means the output at x. A quadratic function can be written f(x) = a(x − h)² + k for fixed numbers a, h and k, with a different from zero. This is vertex form. The graph is a curve called a parabola.\n\nEvaluate the parentheses first. Square that entire result, multiply by a, then add k. Unless a context restricts the input, we allow all real numbers, meaning every point on the number line.",
+        "example": "For f(x) = 2(x − 1)² + 3, find f(−1).",
+        "steps": [
+          "Put −1 in place of x. The inside becomes −1 − 1 = −2.",
+          "Squaring gives (−2) × (−2) = 4.",
+          "Multiply by 2 and add 3. The output is 2 × 4 + 3 = 11."
+        ]
+      },
+      {
+        "title": "Why the curve turns",
+        "body": "A real number squared is always zero or positive. The square (x − h)² reaches zero exactly at x = h. When a is positive, the output can only climb from k. When a is negative, the output can only fall from k. The turning point (h, k) is called the vertex. It marks a minimum in the first case or a maximum in the second.",
+        "example": "In the arch y = 9 − (x − 3)², find the highest point for 0 ≤ x ≤ 6.",
+        "steps": [
+          "The coefficient of the square is −1, so subtracting any positive square lowers the height.",
+          "At x = 3 the square vanishes and y = 9. This input lies on the arch.",
+          "The vertex is (3, 9). Place the tallest support at horizontal position 3."
+        ]
+      },
+      {
+        "title": "Find matching heights",
+        "body": "At equal distances on either side of h, the quantity x − h has opposite signs but the same square. The line x = h is therefore the axis of symmetry, an imaginary vertical mirror. To identify h when the bracket contains a plus sign, find the input that makes the bracket zero.",
+        "example": "Compare y = (x + 2)² − 5 at x = −5 and x = 1.",
+        "steps": [
+          "The bracket vanishes at x = −2. The vertex is (−2, −5).",
+          "The inputs lie three units left and right of −2. They give −3 and 3 inside.",
+          "Both heights are 9 − 5 = 4. The axis is x = −2."
+        ]
+      }
+    ],
+    "apply": "Sketch a stage arch with height 16 − (x − 4)² from x = 0 to x = 8. Mark its vertex, evaluate at 0, 2 and 3, then reflect the points to complete the other side.",
+    "mistake": "In (x + 7)², the input that erases the bracket is −7. Test the proposed horizontal coordinate before copying a sign.",
+    "practice": [
+      {
+        "q": "Which x makes (x − 6)² vanish?",
+        "why": "At 6 the inside is 6 − 6 = 0. At −6 it would be −12.",
+        "answer": 6,
+        "hint": "Set the inside equal to zero."
+      },
+      {
+        "q": "Find f(0) if f(x) = 3(x − 2)² − 1.",
+        "why": "Square −2 to get 4. The rest is 3 × 4 − 1 = 11.",
+        "answer": 11,
+        "hint": "Keep the factor 3 outside the square."
+      },
+      {
+        "q": "What is the vertex of y = −2(x + 4)² + 1?",
+        "why": "The bracket vanishes at −4 and leaves 1. The −2 controls the direction and vertical scale.",
+        "answer": 2,
+        "options": [
+          "(4, 1)",
+          "(−4, −2)",
+          "(−4, 1)"
+        ],
+        "hint": "Find x that makes x + 4 zero."
+      },
+      {
+        "q": "For y = (x − 5)², which other input gives the same output as x = 2?",
+        "why": "Two lies three to the left of 5. Three to the right is 8. Each square equals 9.",
+        "answer": 8,
+        "hint": "Locate the mirror line first."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which point is the vertex of y = (x − 7)² − 2?",
+        "why": "The square is zero at 7. The outside term is −2, which fixes the height.",
+        "answer": 1,
+        "options": [
+          "(−7, −2)",
+          "(7, −2)",
+          "(7, 2)"
+        ]
+      },
+      {
+        "q": "What is the minimum value of 4(x + 1)² + 8?",
+        "why": "Four times a square is at least zero. At x = −1 it is zero, leaving the output 8.",
+        "answer": 8
+      },
+      {
+        "q": "What is the maximum value of y = −3(x − 2)² − 5?",
+        "why": "The square is smallest at 2. Multiplying by −3 makes every other contribution negative, so the highest output is −5.",
+        "answer": -5
+      },
+      {
+        "q": "For f(x) = −(x + 2)² + 6, evaluate f(1).",
+        "why": "The bracket is 3. Square to get 9, apply the outside minus, then add 6. The result is −9 + 6 = −3.",
+        "answer": -3
+      },
+      {
+        "q": "On y = 2(x + 3)², what input other than −7 gives the height at −7?",
+        "why": "The mirror is x = −3. Four units left gives −7 and four units right gives 1. Each height is 32.",
+        "answer": 1
+      }
+    ],
+    "summary": "Vertex form makes the turning point visible because a square reaches its least value at zero. The coefficient decides which way the curve opens. Inputs mirrored around h have equal heights.",
+    "review": "Design a rule whose highest point is (−2, 5). Check the peak and a pair of mirrored points by substitution.",
+    "refs": [
+      [
+        "OpenStax · Quadratic functions",
+        "https://math.libretexts.org/Bookshelves/Algebra/College_Algebra_1e_%28OpenStax%29/05%253A_Polynomial_and_Rational_Functions/502%253A_Quadratic_Functions"
+      ]
+    ]
+  },
+  {
+    "id": "trig-ratios",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Trigonometry",
+    "unit": "Right triangles",
+    "topic": "Side ratios",
+    "title": "Measure a height with a triangle",
+    "minutes": 18,
+    "difficulty": "Intermediate",
+    "prereqs": [
+      "ratios",
+      "measure-shapes"
+    ],
+    "requires": "Compare ratios, work with fractions and identify a right angle, the 90° corner of a rectangle.",
+    "goals": [
+      "Name the three sides relative to a chosen acute angle.",
+      "Calculate sine, cosine and tangent from lengths.",
+      "Scale a right triangle to recover a missing length."
+    ],
+    "intro": "Two drawings of a ramp have different sizes, yet the ramps make the same angle with the ground. Which measurements can you carry from one drawing to the other?",
+    "sections": [
+      {
+        "title": "Choose a viewpoint",
+        "body": "A right triangle has one 90° angle and two acute angles, which are smaller than 90°. The longest side, opposite the right angle, is the hypotenuse. The other two sides are the legs.\n\nMark one acute angle and call it θ, the Greek letter theta. The leg across from θ is opposite. The leg touching θ is adjacent. The hypotenuse also touches θ but keeps its own name.",
+        "example": "On a ramp drawing, the floor run is 4 cm, vertical rise is 3 cm and sloping length is 5 cm. Mark the angle at the foot of the ramp.",
+        "steps": [
+          "The floor and vertical meet at 90°. The sloping side across from them is the 5 cm hypotenuse.",
+          "The floor touches the chosen angle. The adjacent leg measures 4 cm.",
+          "The vertical leg lies across from that angle. The opposite side measures 3 cm."
+        ]
+      },
+      {
+        "title": "Three ratios for one angle",
+        "body": "The sine of θ, written sin θ, is opposite divided by hypotenuse. Cosine, cos θ, is adjacent divided by hypotenuse. Tangent, tan θ, is opposite divided by adjacent. Use the same unit for both lengths so the units cancel. Each ratio is a number.\n\nTwo right triangles sharing an acute angle have the same shape. Their corresponding lengths scale by a common factor. Multiplying numerator and denominator by that same factor leaves each ratio unchanged.",
+        "example": "Compare the drawing with a second drawing twice as large.",
+        "steps": [
+          "The first gives sin θ = 3/5, cos θ = 4/5 and tan θ = 3/4.",
+          "The enlarged drawing has opposite 6, adjacent 8 and hypotenuse 10.",
+          "Its ratios are 6/10, 8/10 and 6/8. Simplifying recovers the original three numbers."
+        ]
+      },
+      {
+        "title": "Choose the ratio containing both lengths",
+        "body": "Write down what you know and the side you want. Choose the ratio containing those two sides. If a length divided by a known length equals a ratio, multiplying both sides by the known length isolates the unknown.",
+        "example": "A model ramp has the same foot angle as the drawing. Its horizontal run measures 28 cm. Find its vertical rise.",
+        "steps": [
+          "The run is adjacent and the rise is opposite. Use tangent.",
+          "The ratio is rise / 28 = 3/4. Multiply both sides by 28.",
+          "The rise is 28 × 3/4 = 21 cm. A scale factor of 7 from the original drawing confirms this."
+        ]
+      }
+    ],
+    "apply": "Draw a right triangle with legs 6 and 8 grid squares and a hypotenuse of 10. Mark each acute angle in turn and make a table of the three ratios for both.",
+    "mistake": "The opposite and adjacent legs swap when you switch acute angles. Keep the hypotenuse fixed and relabel the legs before dividing.",
+    "practice": [
+      {
+        "q": "A right triangle has sides 5, 12 and 13. Which length is its hypotenuse?",
+        "why": "The longest side is 13. The other lengths are the legs.",
+        "answer": 13,
+        "hint": "Find the longest length."
+      },
+      {
+        "q": "For opposite 5, adjacent 12 and hypotenuse 13, which expression is sin θ?",
+        "why": "Sine uses the opposite side over the hypotenuse. The other fractions give tangent and cosine.",
+        "answer": 1,
+        "options": [
+          "5/12",
+          "5/13",
+          "12/13"
+        ],
+        "hint": "The denominator is the longest side."
+      },
+      {
+        "q": "With opposite 6 and adjacent 8, find tan θ.",
+        "why": "Tangent gives 6/8 = 3/4. Reversing the sides gives the tangent for the other angle.",
+        "answer": 0.75,
+        "hint": "Divide the opposite leg by the adjacent leg."
+      },
+      {
+        "q": "If cos θ = 0.8 and the hypotenuse is 25 cm, how long is the adjacent leg in cm?",
+        "why": "Adjacent / 25 = 0.8. Multiplying gives 25 × 0.8 = 20.",
+        "answer": 20,
+        "hint": "Write cosine as a ratio with 25 below."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Which side always lies across from the right angle?",
+        "why": "The hypotenuse sits across from 90°. The two legs together form that corner.",
+        "answer": 0,
+        "options": [
+          "Hypotenuse",
+          "Adjacent leg",
+          "Opposite leg"
+        ]
+      },
+      {
+        "q": "With opposite 9, adjacent 12 and hypotenuse 15, find sin θ.",
+        "why": "Sine divides 9 by 15, giving 3/5. Using 12 below would give tangent.",
+        "answer": 0.6
+      },
+      {
+        "q": "For opposite 8, adjacent 6 and hypotenuse 10, find cos θ.",
+        "why": "Cosine is 6/10. The opposite side would give the sine in this ratio.",
+        "answer": 0.6
+      },
+      {
+        "q": "A line of sight has tan θ = 1.5 above the horizontal. The horizontal distance is 12 m. What is the rise in meters?",
+        "why": "Rise divided by 12 equals 1.5. Multiplying gives 18. A tangent greater than one means a steeper rise than run.",
+        "answer": 18
+      },
+      {
+        "q": "What happens to sin θ when every side length triples and θ stays fixed?",
+        "why": "Both the opposite side and the hypotenuse triple. The factors of 3 cancel in the ratio.",
+        "answer": 2,
+        "options": [
+          "It triples",
+          "It shrinks to one third",
+          "It stays the same"
+        ]
+      }
+    ],
+    "summary": "Mark the angle first. Sine and cosine compare a leg with the hypotenuse. Tangent compares the legs. All three survive a uniform change in scale.",
+    "review": "Draw a ramp twice, once from the foot angle and once marking the top angle instead. Explain why the sine for one equals the cosine for the other.",
+    "refs": [
+      [
+        "Lippman and Rasmussen · Right triangle trigonometry",
+        "https://math.libretexts.org/Bookshelves/Precalculus/Book%3A_Precalculus__An_Investigation_of_Functions_%28Lippman_and_Rasmussen%29/05%3A_Trigonometric_Functions_of_Angles/5.05%3A_Right_Triangle_Trigonometry"
+      ]
+    ]
+  },
+  {
+    "id": "composition",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Precalculus",
+    "unit": "Function operations",
+    "topic": "Composition and domain",
+    "title": "When one output becomes the next input",
+    "minutes": 17,
+    "difficulty": "Intermediate",
+    "prereqs": [
+      "variables",
+      "operation-order"
+    ],
+    "requires": "Substitute numbers and expressions, distribute multiplication over addition and recognize that division by zero is undefined.",
+    "goals": [
+      "Trace the order of a composition.",
+      "Build a single rule for two successive operations.",
+      "Check inputs at both stages."
+    ],
+    "intro": "A camera program crops a strip of six pixels from the total width and then doubles the remaining width. Will the same steps in reverse produce the same image size?",
+    "sections": [
+      {
+        "title": "Follow the input",
+        "body": "A function assigns each allowed input exactly one output. We name it with a letter and put its input inside parentheses. If c(x) = x − 6, then c(20) means the width after cropping a 20-pixel image.\n\nA composition sends the output of one function into another. Both d(c(x)) and (d ∘ c)(x) mean apply c first, then d. The inner parentheses tell you where to start.",
+        "example": "Let d(x) = 2x. Compare d(c(20)) with c(d(20)).",
+        "steps": [
+          "Crop first. The width becomes c(20) = 14. Then d(14) = 28.",
+          "Double first. The width becomes d(20) = 40. Then c(40) = 34.",
+          "Cropping before doubling removes six original pixels’ worth of width. That is twelve pixels in the doubled image."
+        ]
+      },
+      {
+        "title": "Substitute a whole expression",
+        "body": "When the inside output still contains a variable, keep that entire expression together. Replace every input slot of the outer function with a parenthesized copy. You can simplify afterward, checking with a sample input.",
+        "example": "If f(t) = t² + 1 and g(x) = x + 3, find f(g(x)) and evaluate at −1.",
+        "steps": [
+          "The input t becomes (x + 3). The rule is (x + 3)² + 1.",
+          "At x = −1 the bracket gives 2. Squaring and adding 1 gives 5.",
+          "Check in two steps. First g(−1) = 2, then f(2) = 5."
+        ]
+      },
+      {
+        "title": "Guard both doors",
+        "body": "A function’s domain is its set of allowed inputs. For a composition, the starting value must work in the inner function. Its result must also belong to the outer function’s domain. In a physical example the context can add further limits, such as requiring a positive whole number of pixels.",
+        "example": "Take r(u) = 1/u and p(x) = x − 4. Which real input is forbidden for r(p(x))?",
+        "steps": [
+          "The inner subtraction works for every real number.",
+          "The outer function requires a nonzero input. Substituting gives 1/(x − 4).",
+          "The denominator becomes zero at 4. Every real number except 4 is allowed, including 0, which gives −1/4."
+        ]
+      }
+    ],
+    "apply": "Plan a photo resizing tool that doubles a width and then adds a frame two pixels wide on each side. Write both possible orders and compare them at 80 pixels.",
+    "mistake": "The small circle in f ∘ g means composition. Multiplying f(x) by g(x) performs a different operation. Trace the intermediate output to decide which you need.",
+    "practice": [
+      {
+        "q": "In a(b(7)), which operation happens first?",
+        "why": "The inside value b(7) becomes the input to a. There is no product here.",
+        "answer": 2,
+        "options": [
+          "a(7)",
+          "a × b",
+          "b(7)"
+        ],
+        "hint": "Look inside the innermost brackets."
+      },
+      {
+        "q": "If f(x) = x + 5 and g(x) = 3x, evaluate f(g(2)).",
+        "why": "The inner rule triples 2 to get 6. Then add 5 to reach 11.",
+        "answer": 11,
+        "hint": "Begin with 3 × 2."
+      },
+      {
+        "q": "For the same rules f(x) = x + 5 and g(x) = 3x, find g(f(2)).",
+        "why": "Adding first gives 7. Tripling that whole result gives 21.",
+        "answer": 21,
+        "hint": "The inner function changed."
+      },
+      {
+        "q": "What input breaks 1/(x + 8)?",
+        "why": "The denominator vanishes at −8 because −8 + 8 = 0.",
+        "answer": -8,
+        "hint": "Find the input making the bottom zero."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Given f(x) = 2x − 1 and g(x) = x², what is f(g(−3))?",
+        "why": "Square −3 first to get 9. Then 2 × 9 − 1 = 17.",
+        "answer": 17
+      },
+      {
+        "q": "If a(x) = x − 4 and b(x) = x², which expression is b(a(x))?",
+        "why": "The full output of a is squared. Squaring first and subtracting 4 reverses the order.",
+        "answer": 1,
+        "options": [
+          "x² − 4",
+          "(x − 4)²",
+          "x − 16"
+        ]
+      },
+      {
+        "q": "For h(t) = 1/t and k(x) = 2x − 6, which single input is excluded from h(k(x))?",
+        "why": "The outer denominator is 2x − 6. The input 3 makes it zero. Input 0 would give −6 in the denominator.",
+        "answer": 3
+      },
+      {
+        "q": "For p(t) = t + 2 and r(x) = 1/x, which real input fails in p(r(x))?",
+        "why": "The first operation is 1/x, which fails at zero. Adding 2 later cannot repair the undefined first step.",
+        "answer": 0
+      },
+      {
+        "q": "A tool adds 3 units to a length and then triples the result. What output comes from 10?",
+        "why": "First 10 + 3 = 13, then 3 × 13 = 39. Doing the steps backward gives 33.",
+        "answer": 39
+      }
+    ],
+    "summary": "Composition works from the inside out. Preserve the entire intermediate value and verify that each function can accept what reaches it.",
+    "review": "Use “subtract two” and “square” as rules. Find one input where the two orders give different results and check it both ways.",
+    "refs": [
+      [
+        "OpenStax · Composition of functions",
+        "https://math.libretexts.org/Bookshelves/Precalculus/Precalculus_1e_%28OpenStax%29/01%3A_Functions/1.04%3A_Composition_of_Functions"
+      ]
+    ]
+  },
+  {
+    "id": "derivative",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Calculus",
+    "unit": "Rates and limits",
+    "topic": "Derivative at a point",
+    "title": "How fast at this instant?",
+    "minutes": 24,
+    "difficulty": "Advanced",
+    "prereqs": [
+      "slope",
+      "distribution",
+      "composition"
+    ],
+    "requires": "Find a slope between points, substitute into a function, expand products using distribution and divide signed numbers.",
+    "goals": [
+      "Distinguish average and instantaneous rates.",
+      "Derive a slope rule for f(x) = x².",
+      "Interpret the sign and units of a derivative."
+    ],
+    "intro": "A simulated cart follows the position rule s(t) = t² meters, with t in seconds. We can measure its average rate over a second. How can we describe its motion at exactly three seconds?",
+    "sections": [
+      {
+        "title": "Begin with a visible interval",
+        "body": "Choose two different points on a curve. The straight line through them is a secant line. Its slope gives the average change in output per unit of input over that interval. For position versus time this is average velocity, a signed rate that includes direction.\n\nCall the starting time a and the step in time h. The second time is a + h. The change in position divided by the change in time is [s(a + h) − s(a)] / h. We need h different from zero.",
+        "example": "Compare the cart’s average velocities from 3 to 4 and from 3 to 3.1 seconds.",
+        "steps": [
+          "At 3, 4 and 3.1 seconds the positions are 9, 16 and 9.61 meters.",
+          "Over the full second the average is (16 − 9) / 1 = 7 meters per second.",
+          "Over the shorter interval the average is (9.61 − 9) / 0.1 = 6.1 meters per second. The answer depends on the interval."
+        ]
+      },
+      {
+        "title": "Shrink the step without dividing by zero",
+        "body": "The derivative at a is the number approached by the secant slopes as h gets arbitrarily close to zero, when that limit exists. For a point inside the domain, steps from both directions must approach the same finite value. The line through the point with this slope is the tangent line. We write the derivative as f′(a), read “f prime at a.”",
+        "example": "For f(x) = x², simplify the slope starting at x = 3.",
+        "steps": [
+          "The quotient is [(3 + h)² − 9] / h. Multiply (3 + h)(3 + h) to get 9 + 6h + h².",
+          "Subtract 9. The numerator is 6h + h² = h(6 + h). For every nonzero h the quotient equals 6 + h.",
+          "For h = −0.01 and 0.01 the results are 5.99 and 6.01. More generally the gap from 6 is exactly the size of h. It can be made as small as we wish. Thus f′(3) = 6."
+        ]
+      },
+      {
+        "title": "Turn one point into a rule",
+        "body": "For a general input a, expand (a + h)² into a² + 2ah + h². Subtract a² and divide by nonzero h to get 2a + h. As h approaches zero this approaches 2a. This argument proves the rule f′(a) = 2a specifically for f(x) = x². A number added to every output also cancels when you subtract the two outputs.",
+        "example": "Find the slope of y = x² + 4 at x = −2. Then return to the cart at t = 3.",
+        "steps": [
+          "The +4 adds the same amount to both heights. Their difference is unchanged.",
+          "At x = −2, twice the input is −4. The graph is falling there as x increases.",
+          "For the cart, s′(3) = 2 × 3 = 6 meters per second. Its position at that instant is 9 meters. These describe different quantities."
+        ]
+      }
+    ],
+    "apply": "Make a table with h = 1, 0.1, 0.01 and their negatives for y = x² at x = 2. Calculate each average rate using 4 + h. Record how far each is from the tangent slope.",
+    "mistake": "Putting h = 0 into the original quotient gives 0/0, which is undefined. Cancel common factors only for nonzero steps and then study what the resulting values approach.",
+    "practice": [
+      {
+        "q": "For f(x) = x², find the average rate between x = 2 and x = 5.",
+        "why": "Outputs are 4 and 25. The quotient is (25 − 4)/(5 − 2) = 21/3 = 7.",
+        "answer": 7,
+        "hint": "Calculate the two outputs before taking differences."
+      },
+      {
+        "q": "For f(x) = x² at a = 2, what is the secant slope for h = −0.1?",
+        "why": "The exact secant expression is 2a + h, so 4 − 0.1 = 3.9.",
+        "answer": 3.9,
+        "hint": "Keep the negative sign of the step."
+      },
+      {
+        "q": "Find f′(2) for f(x) = x².",
+        "why": "As h approaches zero, 4 + h approaches 4. Here the value f(2) also happens to be 4.",
+        "answer": 4,
+        "hint": "Use twice the input."
+      },
+      {
+        "q": "What is the tangent slope for y = x² + 7 at x = −3?",
+        "why": "The +7 cancels between outputs, so the result is 2 × (−3) = −6.",
+        "answer": -6,
+        "hint": "Think of what happens to a difference when both terms increase equally."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "For s(t) = t², what is the average velocity from 1 to 3 seconds in meters per second?",
+        "why": "The displacement is 9 − 1 = 8 meters over two seconds. Dividing gives 4.",
+        "answer": 4
+      },
+      {
+        "q": "Which step cannot be used in the original secant quotient at x = 4 for y = x²?",
+        "why": "Both small nonzero steps are valid. At 0 the denominator is zero and the points coincide.",
+        "answer": 1,
+        "options": [
+          "−0.001",
+          "0",
+          "0.001"
+        ]
+      },
+      {
+        "q": "For f(x) = x² at a = 5 and h = 0.25, find the secant slope.",
+        "why": "Before taking a limit the slope is 2a + h = 10 + 0.25 = 10.25. Ten is the tangent slope.",
+        "answer": 10.25
+      },
+      {
+        "q": "What is f′(−4) if f(x) = x² + 10?",
+        "why": "The constant cancels. Twice −4 is −8. The output 26 is the height of the point.",
+        "answer": -8
+      },
+      {
+        "q": "For s(t) = t² meters with t in seconds, which quantity equals s′(4)?",
+        "why": "The derivative gives twice the input, 8, and its units are position divided by time. Sixteen meters gives position alone.",
+        "answer": 2,
+        "options": [
+          "16 meters",
+          "8 meters",
+          "8 meters per second"
+        ]
+      }
+    ],
+    "summary": "A secant slope measures an interval. Its limit as the interval shrinks can describe an instant. For the square function the exact secant slope 2a + h approaches 2a.",
+    "review": "Recreate the expansion for a = 4 without looking. Explain aloud why dropping h in the final limit differs from putting zero in the denominator.",
+    "refs": [
+      [
+        "OpenStax · Defining the derivative",
+        "https://math.libretexts.org/Bookshelves/Calculus/Calculus_%28OpenStax%29/03%3A_Derivatives/3.01%3A_Defining_the_Derivative"
+      ]
+    ]
+  },
+  {
+    "id": "sample-space",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Probability",
+    "unit": "Counting outcomes",
+    "topic": "Equally likely outcomes",
+    "title": "Which outcomes belong together?",
+    "minutes": 16,
+    "difficulty": "Beginner",
+    "prereqs": [
+      "fractions"
+    ],
+    "requires": "Read a fraction as a part of a whole and subtract fractions with the same denominator.",
+    "goals": [
+      "List separate outcomes in a sample space.",
+      "Compute the probability of an event when the outcomes are equally likely.",
+      "Use the complement to count an event indirectly."
+    ],
+    "intro": "A classroom program chooses a planet icon and a background for a notebook. Could an icon appear more often than a background color even when every complete design is equally likely?",
+    "sections": [
+      {
+        "title": "Name every possible result",
+        "body": "An outcome is one specific result of a process with uncertain results. The sample space is the set of all possible outcomes. An event is a collection of outcomes that satisfy a condition. Make your list complete and count each outcome once.",
+        "example": "The icons are Earth or Mars. The background is blue, green or gray. List the complete designs.",
+        "steps": [
+          "With Earth, the designs are Earth-blue, Earth-green and Earth-gray.",
+          "With Mars, the designs are Mars-blue, Mars-green and Mars-gray.",
+          "Each of the two icons pairs with three colors. There are 2 × 3 = 6 distinct designs."
+        ]
+      },
+      {
+        "title": "Count only after checking the model",
+        "body": "A probability is a number from 0 to 1 describing how likely an event is. In this finite model, 0 means impossible and 1 means certain. When each outcome has the same chance, divide the number of outcomes in the event by the total number of outcomes. This works because all equal shares together must sum to 1.",
+        "example": "Assume the program selects each of the six designs with equal chance. Compare the probabilities of Mars and gray.",
+        "steps": [
+          "Each complete design has probability 1/6.",
+          "Three designs have Mars, so the probability is 3/6 = 1/2.",
+          "Two designs are gray. Their probability is 2/6 = 1/3. A particular icon is more likely than a particular color here."
+        ]
+      },
+      {
+        "title": "Count what is left out",
+        "body": "The complement of an event contains all outcomes outside it. Exactly one of an event and its complement occurs, so their probabilities add to 1. For a condition using the inclusive word “or,” an outcome meeting both conditions counts just once.",
+        "example": "Find the probability of Earth or blue, including Earth-blue.",
+        "steps": [
+          "Outside the event are the designs with neither Earth nor blue. These are Mars-green and Mars-gray.",
+          "The outside probability is 2/6. Subtract it from 1 to get 4/6 = 2/3.",
+          "Check directly. Take the three Earth designs and one extra, Mars-blue. Counting Earth-blue twice would inflate the result."
+        ]
+      }
+    ],
+    "apply": "Create a grid of two shapes and four colors. Label all eight cells. If a program chooses each cell equally often in the long run, compare the chances of a square and a red icon, including the overlap.",
+    "mistake": "Two named categories can contain different numbers of outcomes. A uniform choice among six designs does not make “gray” and “any other color” equally likely.",
+    "practice": [
+      {
+        "q": "Four icons each pair with two colors. How many designs are possible?",
+        "why": "Each icon gives two distinct pairings. Four sets of two make eight.",
+        "answer": 8,
+        "hint": "List both colors for each icon."
+      },
+      {
+        "q": "From eight equally likely designs, three have a star. What is the probability of a star?",
+        "why": "Each design contributes 1/8. Three such shares give 3/8.",
+        "answer": 0.375,
+        "hint": "Use the number of star designs over the total."
+      },
+      {
+        "q": "An icon has a 1/4 chance of being yellow. What is the probability it is any other color?",
+        "why": "The complement has probability 1 − 1/4 = 3/4.",
+        "answer": 0.75,
+        "hint": "Subtract the event probability from one."
+      },
+      {
+        "q": "What information justifies dividing the count of matches by the count of outcomes?",
+        "why": "Equal shares justify counting. A pair of categories could have very different probabilities.",
+        "answer": 0,
+        "options": [
+          "Every listed outcome is equally likely and the list is complete with no repeats",
+          "The event has a short name",
+          "There are exactly two categories"
+        ],
+        "hint": "Think about the size of each share."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Three icons each pair with five colors. How many different designs can appear?",
+        "why": "Five distinct designs per icon give 5 + 5 + 5 = 15.",
+        "answer": 15
+      },
+      {
+        "q": "One of 12 equally likely designs is selected. Three are green. Find the probability of green.",
+        "why": "Three of the twelve shares qualify. This gives 3/12 = 1/4.",
+        "answer": 0.25
+      },
+      {
+        "q": "A background has a probability of 0.2 of being dark. What is the probability of any background outside that event?",
+        "why": "The two probabilities add to 1. Subtract 0.2 to get 0.8.",
+        "answer": 0.8
+      },
+      {
+        "q": "Each of eight designs is equally likely. Four show a moon, two are blue, and one is a blue moon. What is the probability of a moon or blue, including the blue moon?",
+        "why": "The four moon designs already include the blue moon. Add only the other blue design. Five distinct matches give 5/8.",
+        "answer": 0.625
+      },
+      {
+        "q": "The program favors certain designs. Can simply counting the designs guarantee the right probability for every event?",
+        "why": "A complete list still leaves unequal shares. Even numbers also give no guarantee that all shares match.",
+        "answer": 1,
+        "options": [
+          "Yes, because the list is complete",
+          "No, some outcomes carry more probability",
+          "Yes, if the number of designs is even"
+        ]
+      }
+    ],
+    "summary": "List the possible results first. When each is equally likely, divide the count that qualifies by the total. A complement can be quicker to count than the event itself.",
+    "review": "Sketch a grid of six designs. Shade one row and one column and count their union, the cells shaded at least once. Check your answer using the cells left unshaded.",
+    "refs": [
+      [
+        "OpenStax · Probability terminology",
+        "https://stats.libretexts.org/Bookshelves/Introductory_Statistics/Introductory_Statistics_1e_%28OpenStax%29/03%3A_Probability_Topics/3.02%3A_Terminology"
+      ]
+    ]
+  },
+  {
+    "id": "matrix-vector",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Linear Algebra",
+    "unit": "Linear combinations",
+    "topic": "Matrix and vector products",
+    "title": "One table, several totals",
+    "minutes": 20,
+    "difficulty": "Intermediate",
+    "prereqs": [
+      "variables",
+      "negative-numbers"
+    ],
+    "requires": "Multiply signed numbers, add terms and substitute into expressions.",
+    "goals": [
+      "Read the rows, columns and dimensions of a matrix.",
+      "Compute a matrix times a vector by rows or columns.",
+      "Check whether the input length fits the matrix."
+    ],
+    "intro": "One small poster kit contains two sheets and one clip. A large kit contains five sheets and three clips. A single table can turn a request for any number of kits into both supply totals.",
+    "sections": [
+      {
+        "title": "Keep the order visible",
+        "body": "A matrix is a rectangular table of numbers. Rows run across and columns run down. The dimensions give rows first and columns second. Here we write the table as a list of rows. A vector is an ordered list of numbers. In this lesson a vector written (3, 2) stands for a column with 3 above 2.\n\nChoose a meaning for every position. Use one column for each type of kit and one row for each supply. Use that same kit order in your input vector.",
+        "example": "Represent the poster kits and an order of three small and two large kits.",
+        "steps": [
+          "Put small first and large second. The row for sheets is [2, 5]. The row for clips is [1, 3].",
+          "The matrix A = [[2, 5], [1, 3]] has two rows and two columns. Its second column (5, 3) lists a large kit’s contents.",
+          "The input vector is (3, 2). Switching its entries would describe a different order."
+        ]
+      },
+      {
+        "title": "Calculate one row at a time",
+        "body": "For a matrix-vector product, multiply each row entry by the input entry occupying the matching position. Add those products to obtain one output per row. The input needs one entry for every column. A 3 by 2 matrix therefore takes two inputs and produces three outputs.",
+        "example": "Find A times (3, 2) for the order.",
+        "steps": [
+          "Sheets use the first row. Compute 2 × 3 + 5 × 2 = 6 + 10 = 16.",
+          "Clips use the second row. Compute 1 × 3 + 3 × 2 = 3 + 6 = 9.",
+          "Write the output (16, 9). Each total combines contributions of one kind, so sheets and clips stay separate."
+        ]
+      },
+      {
+        "title": "Calculate by columns to check",
+        "body": "A linear combination means multiplying vectors by individual numbers, called weights, then adding their matching entries. Each whole column is one contribution. Scaling columns by the inputs and adding them reproduces the row calculation. Negative weights can model a change such as removing a kit.",
+        "example": "The order changes by two additional small kits and one fewer large kit. What changes in the supply totals?",
+        "steps": [
+          "Use the change vector (2, −1). Two small kits add 2 × (2, 1) = (4, 2).",
+          "Removing a large kit contributes −1 × (5, 3) = (−5, −3).",
+          "Combine matching positions. The change is (4 − 5, 2 − 3) = (−1, −1). Both supplies fall by one."
+        ]
+      }
+    ],
+    "apply": "Invent two snack boxes with different quantities of three items. Make a 3 by 2 table, calculate the shopping list for four of each box and check it by adding eight separate lists.",
+    "mistake": "Multiplying the first row by only the first input loses the second kit type’s contribution. Use every input once per row and keep the same column order throughout.",
+    "practice": [
+      {
+        "q": "How many columns are in [[2, 5, 1], [4, 0, 9]]?",
+        "why": "Count the three entries across either row. The two inner lists are the rows.",
+        "answer": 3,
+        "hint": "Read one row horizontally."
+      },
+      {
+        "q": "A row [4, 3] meets input (2, 5). What is its output?",
+        "why": "Multiply matching positions to obtain 4 × 2 + 3 × 5 = 8 + 15 = 23.",
+        "answer": 23,
+        "hint": "Form two products, then add."
+      },
+      {
+        "q": "For [[1, 0], [3, 2]] times (5, −1), find the second output.",
+        "why": "The second row gives 3 × 5 + 2 × (−1) = 15 − 2 = 13.",
+        "answer": 13,
+        "hint": "Start with the row [3, 2]."
+      },
+      {
+        "q": "Which input fits a 4 by 2 matrix?",
+        "why": "The two columns need two input entries. The four rows determine the output length.",
+        "answer": 1,
+        "options": [
+          "(3, 1, 4, 2)",
+          "(3, 1)",
+          "(3, 1, 4)"
+        ],
+        "hint": "Count columns to match input positions."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "A matrix has five rows and three columns. How many entries belong in its input vector?",
+        "why": "Each row has three entries. A matching input supplies one weight for each column.",
+        "answer": 3
+      },
+      {
+        "q": "A 2 by 4 matrix multiplies a vector of length four. How many outputs result?",
+        "why": "Each of the two rows produces one total. Four is the required input length.",
+        "answer": 2
+      },
+      {
+        "q": "Find the first output of [[2, 7], [1, 1]] times (4, 3).",
+        "why": "Use [2, 7] and the input. The sum is 2 × 4 + 7 × 3 = 8 + 21 = 29.",
+        "answer": 29
+      },
+      {
+        "q": "What is [[3, 1], [0, 2]] times (2, −4)?",
+        "why": "Row one gives 3 × 2 − 4 = 2. Row two gives 0 × 2 + 2 × (−4) = −8. Keep the negative input in both rows.",
+        "answer": 2,
+        "options": [
+          "(10, 8)",
+          "(6, −8)",
+          "(2, −8)"
+        ]
+      },
+      {
+        "q": "Two column vectors are (1, 5) and (3, 2). Their weights are 4 and 0 respectively. Find the second entry of the combination.",
+        "why": "The second entries combine as 4 × 5 + 0 × 2 = 20. A zero weight removes the entire second contribution.",
+        "answer": 20
+      }
+    ],
+    "summary": "Inputs weight columns. Rows collect totals. These two views express the same multiplication because every output adds the same matching products.",
+    "review": "Use A = [[2, 5], [1, 3]] with inputs (1, 0) and (0, 1). Predict which column appears each time and explain why.",
+    "refs": [
+      [
+        "Georgia Tech · Matrix equations",
+        "https://www.textbooks.math.gatech.edu/ila/matrix-equations.html"
+      ]
+    ]
+  },
+  {
+    "id": "degree-sum",
+    "stage": 2,
+    "subject": "Mathematics",
+    "course": "Discrete Mathematics",
+    "unit": "Networks and graphs",
+    "topic": "Degrees and the handshake lemma",
+    "title": "Count connections from both ends",
+    "minutes": 17,
+    "difficulty": "Beginner",
+    "prereqs": [
+      "multiply-divide",
+      "add-subtract"
+    ],
+    "requires": "Count, add, subtract and divide whole numbers. An even number divides evenly by two. An odd number leaves one over.",
+    "goals": [
+      "Represent a network with vertices and undirected edges.",
+      "Compute the degree of a vertex.",
+      "Use the sum of degrees to find missing information and flag impossible records."
+    ],
+    "intro": "Four rooms share a network of direct passageways. Each room posts a sign listing the number of exits to other rooms. Can the signs alone tell you how many passageways exist?",
+    "sections": [
+      {
+        "title": "Draw only what matters",
+        "body": "A graph in discrete mathematics is a set of points called vertices and connections called edges. A single point is a vertex. In an undirected graph a connection works both ways. The edge AB joins A and B, and BA names that same edge.\n\nWe use simple graphs, with no edge from a point to itself and at most one edge per pair. The drawing can change shape. A crossing of two drawn edges creates a junction only if a vertex is explicitly marked there.",
+        "example": "Draw rooms A, B, C and D with passages AB, AC, BC and CD.",
+        "steps": [
+          "Place three dots A, B and C and connect them in a triangle.",
+          "Add D with one line to C. There are four vertices and four edges.",
+          "Trace BA. You follow AB in reverse, so it adds no extra passage."
+        ]
+      },
+      {
+        "title": "Count each endpoint",
+        "body": "The degree of a vertex is the number of edges touching it. A vertex alone with no edges has degree zero. If you add all the degrees, every edge contributes one count at each end. This is the handshake lemma. The degree sum equals twice the number of edges.",
+        "example": "Check the four-room drawing.",
+        "steps": [
+          "A has AB and AC for degree 2. B has AB and BC for degree 2.",
+          "C touches AC, BC and CD for degree 3. D touches CD for degree 1.",
+          "The degree sum is 2 + 2 + 3 + 1 = 8. Divide by 2 to recover the four passages."
+        ]
+      },
+      {
+        "title": "Spot impossible data",
+        "body": "Twice a whole number is even, so an odd degree sum always signals a problem. An even sum passes this test but can still fail another rule. In a simple graph with n vertices, each vertex can reach at most n − 1 different neighbors directly because it cannot be its own neighbor.",
+        "example": "Can a four-room simple graph have degrees 3, 2, 2, 2? What about 4, 2, 2, 2?",
+        "steps": [
+          "The first sum is 9. This would require 4.5 edges, which is impossible.",
+          "The second sum is 10, which would require five edges.",
+          "A room cannot have four different neighbors among just three other rooms. The second list is impossible too."
+        ]
+      }
+    ],
+    "apply": "Draw a fictional footpath network joining five gardens. Record the degree at each garden, hide the drawing and calculate the number of paths. Uncover it to verify your total.",
+    "mistake": "A degree of three counts connections at one vertex. Adding degrees across a graph counts each undirected edge twice. Divide by two just once at the end.",
+    "practice": [
+      {
+        "q": "In a graph with edges AB, AD and BC, what is the degree of A?",
+        "why": "AB and AD touch A. BC connects two other vertices.",
+        "answer": 2,
+        "hint": "Mark every edge containing A."
+      },
+      {
+        "q": "Six edges contribute what total degree?",
+        "why": "Each edge contributes two ends. Six times two is twelve.",
+        "answer": 12,
+        "hint": "Consider the two endpoints of one edge."
+      },
+      {
+        "q": "A graph has degrees 2, 2, 2, 1 and 1. How many edges does it have?",
+        "why": "The sum is 8. Dividing by two gives four edges.",
+        "answer": 4,
+        "hint": "Add all five numbers before dividing."
+      },
+      {
+        "q": "A simple graph has six vertices. What is the largest possible degree of one vertex?",
+        "why": "One vertex has five possible neighbors. A self-connection is excluded.",
+        "answer": 5,
+        "hint": "Leave out the vertex itself."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "The only edges are PQ, PR, QR and RS. Find the degree of R.",
+        "why": "PR, QR and RS reach R. PQ does not. That gives three incident edges.",
+        "answer": 3
+      },
+      {
+        "q": "A graph has nine undirected edges. What is its degree sum?",
+        "why": "Each edge supplies two endpoints. Nine times two is 18.",
+        "answer": 18
+      },
+      {
+        "q": "A graph’s degree sum is 22. How many edges are there?",
+        "why": "Divide the sum by two to undo the double count. Twenty-two divided by two is 11.",
+        "answer": 11
+      },
+      {
+        "q": "A graph with four vertices has five edges. Three vertices have degrees 2, 3 and 2. Find the fourth degree.",
+        "why": "Five edges give ten ends. Seven are already counted, leaving 10 − 7 = 3.",
+        "answer": 3
+      },
+      {
+        "q": "Which degree list is impossible for a simple graph on four vertices?",
+        "why": "The middle sum is seven, an odd number. Two separate pairs realize the first list and a square realizes the last.",
+        "answer": 1,
+        "options": [
+          "1, 1, 1, 1",
+          "2, 2, 2, 1",
+          "2, 2, 2, 2"
+        ]
+      }
+    ],
+    "summary": "An undirected edge contributes two endpoints. Count the endpoints locally with degrees and globally with twice the edge count. An impossible total can reveal a recording mistake.",
+    "review": "Draw a square with one diagonal. Predict how adding the second diagonal changes the four degrees and their sum. Check by drawing it with no center vertex.",
+    "refs": [
+      [
+        "Oscar Levin · Graph theory and the handshake lemma",
+        "https://discrete.openmathbooks.org/dmoi3/sec_gt-intro.html"
+      ]
+    ]
+  }
+]
